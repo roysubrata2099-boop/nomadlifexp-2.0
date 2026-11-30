@@ -1,4 +1,4 @@
-﻿// src/lib/ontology/articles.ts
+// src/lib/ontology/articles.ts
 
 export type ArticlePillar =
     | "discipline"
@@ -660,4 +660,3 @@ export const articleOntology: Record<
         ],
     },
 };
-

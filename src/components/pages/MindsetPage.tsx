@@ -58,7 +58,7 @@ export const metadata: Metadata = {
         "Build mental clarity, focus, attention, and mental resilience. Learn how to stop overthinking, rebuild your attention span, improve concentration, and develop a stronger mindset with NomadLifeXP.",
 
     alternates: {
-        canonical: "https://www.nomadlifexp.com/mindset",
+        canonical: "https://www.nomadlifexp.com/blog/category/mindset",
     },
 
     robots: {
@@ -1423,7 +1423,3 @@ export default function MindsetPage() {
         </main>
     );
 }
-
-
-
-

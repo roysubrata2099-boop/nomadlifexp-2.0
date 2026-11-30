@@ -250,25 +250,6 @@ export const entities: Record<string, OntologyEntity> = {
         linkable: true,
     },
 
-    recalibration: {
-        id: "recalibration",
-        type: "support",
-        name: "Recalibration",
-        aliases: [
-            "recalibration",
-            "recalibrate",
-        ],
-        summary:
-            "A supporting practice for stepping back, reassessing, and restoring alignment.",
-        keywords: [
-            "reset",
-            "realignment",
-            "reflection",
-        ],
-        linkable: true,
-        pageRole: "support",
-    },
-
     "start-here": {
         id: "start-here",
         type: "utility",

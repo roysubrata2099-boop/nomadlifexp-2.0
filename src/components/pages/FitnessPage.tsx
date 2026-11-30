@@ -16,7 +16,7 @@ interface SystemPost {
 }
 
 const SITE_URL = "https://www.nomadlifexp.com";
-const PAGE_URL = `${SITE_URL}/fitness`;
+const PAGE_URL = `${SITE_URL}/blog/category/fitness`;
 
 export const metadata: Metadata = {
     title: "Fitness: Build Strength, Mobility & Physical Resilience | NomadLifeXP",
@@ -861,4 +861,3 @@ export default function FitnessPage() {
         </main>
     );
 }
-

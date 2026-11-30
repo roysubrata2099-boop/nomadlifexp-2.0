@@ -37,7 +37,7 @@ function runAuditAndRecovery() {
         process.exit(0);
     }
 
-    const files = fs.readdirSync(POSTS_DIR).filter(file => file.endsWith('.md') || file.endsWith('.html'));
+    const files = fs.readdirSync(POSTS_DIR).filter(file => /\.(md|mdx|html)$/i.test(file));
     let structuralFailures = 0;
     let totalFixedFiles = 0;
 

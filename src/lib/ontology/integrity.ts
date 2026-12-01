@@ -1,4 +1,4 @@
-﻿
+
 
 import { getAllMDXPosts } from "@/lib/mdx-reader";
 import { articleOntology } from "./articles";
@@ -202,4 +202,3 @@ export function auditArticleOntology(): OntologyAudit {
         healthy: issues.every(issue => issue.severity !== "error"),
     };
 }
-

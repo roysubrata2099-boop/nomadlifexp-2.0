@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/SEO/BreadcrumbJsonLd";
 
@@ -159,7 +159,7 @@ export default function DisciplineSystemPage() {
                         <div
                             className="absolute inset-0 w-full h-full bg-cover bg-center bg-no-repeat"
                             style={{
-                                backgroundImage: "url('/images/System.jpg')",
+                                backgroundImage: "url('/images/discipline-system-hero.webp')",
                             }}
                             aria-hidden="true"
                         />
@@ -499,5 +499,6 @@ export default function DisciplineSystemPage() {
         </>
     );
 }
+
 
 

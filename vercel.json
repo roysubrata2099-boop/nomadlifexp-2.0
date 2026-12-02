@@ -1,6 +1,16 @@
 {
     "redirects":  [
                       {
+                          "source":  "/blog/posts/how-to-build-self-discipline",
+                          "destination":  "/blog/posts/self-discipline-comprehensive-guide",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/insights/how-to-build-self-discipline",
+                          "destination":  "/blog/posts/self-discipline-comprehensive-guide",
+                          "permanent":  true
+                      },
+                      {
                           "source":  "/index.html",
                           "destination":  "/",
                           "permanent":  true
@@ -120,5 +130,31 @@
                           "destination":  "/yoga",
                           "permanent":  true
                       }
-                  ]
+                  ],
+    "headers":  [
+                    {
+                        "source":  "/knowledge-index",
+                        "has":  [
+                                    {
+                                        "type":  "query",
+                                        "key":  "cat"
+                                    }
+                                ],
+                        "headers":  [
+                                        {
+                                            "key":  "X-Robots-Tag",
+                                            "value":  "noindex, follow"
+                                        }
+                                    ]
+                    },
+                    {
+                        "source":  "/sitemap.xml",
+                        "headers":  [
+                                        {
+                                            "key":  "X-Robots-Tag",
+                                            "value":  "noindex, follow"
+                                        }
+                                    ]
+                    }
+                ]
 }

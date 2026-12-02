@@ -1,5 +1,5 @@
-﻿import { redirect } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 
 export default function FitnessForDigitalNomadsPage() {
-    redirect("/blog/posts/fitness-for-digital-nomads");
+    permanentRedirect("/blog/posts/fitness-for-digital-nomads");
 }

@@ -329,17 +329,11 @@ export default function HomePage() {
       <main className="pt-20 flex-grow">
         {/* HERO SECTION */}
         <section className="relative overflow-hidden py-24 px-4 text-center border-b border-white/10">
-          <video
+          <img
+            src="/images/yoga-mind-body-awareness.jpg"
+            alt="Yoga mind and body awareness"
             className="absolute inset-0 h-full w-full object-cover object-center opacity-40 pointer-events-none"
-            poster="/images/yoga-mind-body-awareness.jpg"
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-          >
-            <source src="/videos/yoga-mind-body-awareness.mp4" type="video/mp4" />
-          </video>
+          />
           <div
             className="absolute inset-0 bg-gradient-to-b from-[#050816]/80 via-[#050816]/65 to-[#050816]/90 pointer-events-none"
             aria-hidden="true"

@@ -330,7 +330,7 @@ export default function HomePage() {
         {/* HERO SECTION */}
         <section className="relative overflow-hidden py-24 px-4 text-center border-b border-white/10">
           <img
-            src="/images/yoga-mind-body-awareness.jpg"
+            src="/images/knowledge.jpg"
             alt="Yoga mind and body awareness"
             className="absolute inset-0 h-full w-full object-cover object-center opacity-100 pointer-events-none"
           />

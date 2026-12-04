@@ -332,10 +332,10 @@ export default function HomePage() {
           <img
             src="/images/yoga-mind-body-awareness.jpg"
             alt="Yoga mind and body awareness"
-            className="absolute inset-0 h-full w-full object-cover object-center opacity-40 pointer-events-none"
+            className="absolute inset-0 h-full w-full object-cover object-center opacity-100 pointer-events-none"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-b from-[#050816]/80 via-[#050816]/65 to-[#050816]/90 pointer-events-none"
+            className="absolute inset-0 bg-gradient-to-b from-[#050816]/45 via-[#050816]/25 to-[#050816]/65 pointer-events-none"
             aria-hidden="true"
           />
           <div className="relative z-10 max-w-4xl mx-auto">

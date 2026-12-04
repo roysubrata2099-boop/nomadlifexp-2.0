@@ -146,7 +146,7 @@ export default async function KnowledgeIndexPage(props: PageProps) {
                 >
                     <div className="relative w-screen overflow-hidden bg-[#03060f]">
                         <Image
-                            src="/images/Knowledge.jpg"
+                            src="/images/knowledge.jpg"
                             alt="NomadLifeXP Human Optimization Knowledge Library"
                             width={1920}
                             height={1080}

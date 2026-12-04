@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 
 import ClientSiteProtection from "@/components/ClientSiteProtection";
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/images/hero.webp",
+        url: "/images/yoga-mind-body-awareness.jpg",
         width: 1200,
         height: 630,
         alt: "NomadLifeXP - Human Optimization Platform",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     title: "Discipline, Fitness, Yoga & Mindset for Personal Growth",
     description:
       "Build discipline, improve fitness, practice yoga, strengthen your mindset, and develop habits for intentional living.",
-    images: ["/images/hero.webp"],
+    images: ["/images/yoga-mind-body-awareness.jpg"],
   },
 
   robots: {
@@ -229,28 +229,28 @@ const OUTCOMES: readonly OutcomeItem[] = [
 const KNOWLEDGE_CATEGORIES: readonly KnowledgeCard[] = [
   {
     title: "DISCIPLINE",
-    focus: "Habits • Focus • Consistency",
+    focus: "Habits · Focus · Consistency",
     description:
       "Practical approaches to building discipline, creating better routines, improving focus, and becoming more consistent.",
     href: "/blog/category/discipline",
   },
   {
     title: "FITNESS",
-    focus: "Training • Strength • Recovery",
+    focus: "Training · Strength · Recovery",
     description:
       "Guides for developing strength, physical capacity, mobility, conditioning, performance, and recovery.",
     href: "/blog/category/fitness",
   },
   {
     title: "YOGA",
-    focus: "Movement • Breath • Mobility",
+    focus: "Movement · Breath · Mobility",
     description:
       "Explore yoga, mobility, breathing, body awareness, balance, recovery, and mindful movement.",
     href: "/yoga",
   },
   {
     title: "MINDSET",
-    focus: "Resilience • Confidence • Growth",
+    focus: "Resilience · Confidence · Growth",
     description:
       "Develop a stronger mindset through resilience, self awareness, confidence, growth, and intentional thinking.",
     href: "/mindset",
@@ -328,8 +328,23 @@ export default function HomePage() {
 
       <main className="pt-20 flex-grow">
         {/* HERO SECTION */}
-        <section className="py-24 px-4 text-center border-b border-white/10">
-          <div className="max-w-4xl mx-auto">
+        <section className="relative overflow-hidden py-24 px-4 text-center border-b border-white/10">
+          <video
+            className="absolute inset-0 h-full w-full object-cover object-center opacity-40 pointer-events-none"
+            poster="/images/yoga-mind-body-awareness.jpg"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+          >
+            <source src="/videos/yoga-mind-body-awareness.mp4" type="video/mp4" />
+          </video>
+          <div
+            className="absolute inset-0 bg-gradient-to-b from-[#050816]/80 via-[#050816]/65 to-[#050816]/90 pointer-events-none"
+            aria-hidden="true"
+          />
+          <div className="relative z-10 max-w-4xl mx-auto">
             <p className="text-xs font-mono uppercase tracking-[0.3em] text-cyan-400 mb-4">
               Human Optimization & Personal Growth
             </p>
@@ -341,7 +356,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-xs md:text-sm font-mono tracking-widest uppercase text-slate-300 mb-6">
-              Discipline • Fitness • Yoga • Mindset
+              Discipline · Fitness · Yoga · Mindset
             </p>
 
             <p className="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
@@ -372,7 +387,7 @@ export default function HomePage() {
         <section className="relative w-full py-24 px-4 overflow-hidden border-b border-white/10">
           <div className="max-w-5xl mx-auto relative z-20 text-center mb-12">
             <p className="text-xs font-mono uppercase tracking-[0.3em] text-cyan-400 mb-2">
-              Movement • Breath • Control
+              Movement · Breath · Control
             </p>
 
             <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tight">

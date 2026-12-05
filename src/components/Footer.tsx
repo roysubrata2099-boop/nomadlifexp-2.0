@@ -39,7 +39,7 @@ export default function Footer() {
                             href="/connect"
                             className="text-neutral-300 transition-colors hover:text-cyan-400 hover:underline underline-offset-4"
                         >
-                            Official Links & Profiles
+                            Official Links &amp; Profiles
                         </Link>
                     </div>
                 </div>
@@ -47,15 +47,29 @@ export default function Footer() {
                 <div className="mx-auto my-10 max-w-md border-t border-neutral-800" />
 
                 <p className="text-sm font-mono font-semibold uppercase tracking-[0.15em] text-neutral-300">
-                    Discipline • Fitness • Yoga • Mindset
+                    Discipline &bull; Fitness &bull; Yoga &bull; Mindset
                 </p>
 
                 <div className="mt-8 space-y-3">
-                    <a href="/connect" className="text-sm font-mono text-cyan-400 transition-colors hover:text-cyan-300 hover:underline underline-offset-4">Get in touch &rarr;</a>
+                    <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-mono">
+                        <a
+                            href="mailto:roy@nomadlifexp.com"
+                            className="text-cyan-400 transition-colors hover:text-cyan-300 hover:underline underline-offset-4"
+                        >
+                            roy@nomadlifexp.com
+                        </a>
+                        <span className="text-neutral-600" aria-hidden="true">|</span>
+                        <Link
+                            href="/connect"
+                            className="text-neutral-300 transition-colors hover:text-cyan-400 hover:underline underline-offset-4"
+                        >
+                            Get in touch &rarr;
+                        </Link>
+                    </div>
 
                     <div className="border-t border-neutral-800 pt-6">
                         <p className="text-base font-mono font-bold tracking-wide text-white">
-                            © 2026 NomadLifeXP. All rights reserved.
+                            &copy; 2026 NomadLifeXP. All rights reserved.
                         </p>
                     </div>
                 </div>
@@ -64,5 +78,3 @@ export default function Footer() {
         </footer>
     );
 }
-
-

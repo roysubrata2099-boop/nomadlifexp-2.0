@@ -8,7 +8,7 @@ import BreadcrumbJsonLd from "@/components/SEO/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
     title: "Human Optimization Knowledge Library | Discipline, Fitness, Mindset & Yoga",
-    description: "Explore the NomadLifeXP Human Optimization Knowledge Library. Learn self discipline, mental clarity, fitness consistency, yoga practices, habit systems, and personal development frameworks.",
+    description: "Explore the NomadLifeXP Knowledge Library across self-discipline, mental clarity, fitness consistency, yoga, habit systems, and personal growth.",
     alternates: {
         canonical: "https://www.nomadlifexp.com/knowledge-index",
     },

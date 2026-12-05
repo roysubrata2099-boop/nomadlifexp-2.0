@@ -9,7 +9,7 @@ const SITE_URL = "https://www.nomadlifexp.com";
 export const metadata: Metadata = {
     title: "Somatic Recalibration for Breath, Movement & Recovery",
     description:
-        "Explore a practical somatic recalibration system using breath, gentle movement, visual rest, awareness, and yoga-based recovery after screen time, cognitive overload, and prolonged inactivity.",
+        "Reset after screen fatigue, cognitive overload, and long sitting using breath, gentle movement, visual rest, awareness, and yoga-based recovery.",
     keywords: [
         "somatic recalibration",
         "recalibration",

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: 'Digital Nomad Lifestyle: Human Optimization',
 
     description:
-        'Build a better digital nomad lifestyle with human optimization for health, fitness, mindset, productivity, discipline, yoga, and adaptable routines that work anywhere.',
+        'Build a sustainable digital nomad lifestyle with adaptable systems for discipline, fitness, yoga, mindset, health, and focus that work anywhere.',
 
     keywords: [
         'digital nomad lifestyle',
@@ -232,7 +232,7 @@ function JsonLd() {
                 url: PAGE_URL,
                 name: 'Digital Nomad Lifestyle: Human Optimization | NomadLifeXP',
                 description:
-                    'Build a better digital nomad lifestyle with human optimization for health, fitness, mindset, productivity, discipline, yoga, and adaptable routines that work anywhere.',
+                    'Build a sustainable digital nomad lifestyle with adaptable systems for discipline, fitness, yoga, mindset, health, and focus that work anywhere.',
                 isPartOf: {
                     '@id': `${SITE_URL}/#website`,
                 },

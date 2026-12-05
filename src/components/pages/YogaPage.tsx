@@ -183,7 +183,7 @@ function createYogaStructuredData(
         {
             "@context": "https://schema.org",
             "@type": "Organization",
-            "@id": `${SITE_URL}#organization`,
+            "@id": `${SITE_URL}/#organization`,
             name: "NomadLifeXP",
             url: SITE_URL,
             logo: {

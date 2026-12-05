@@ -3,6 +3,7 @@ import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/SEO/BreadcrumbJsonLd";
 import Image from "next/image";
 import type { Metadata } from "next";
+import { officialProfiles } from "@/data/officialProfiles";
 
 export const metadata: Metadata = {
     title: "Operational Directive // Mission & Foundation",
@@ -32,14 +33,26 @@ export default function AboutPage() {
                 "description": "The mission, operational philosophy, human optimization methodology, and foundational origin of NomadLifeXP."
             },
             {
+                "@type": "Organization",
+                "@id": "https://www.nomadlifexp.com/#organization",
+                "name": "NomadLifeXP",
+                "url": "https://www.nomadlifexp.com",
+                "founder": {
+                    "@id": "https://www.nomadlifexp.com/about/#subrata-roy"
+                },
+                "sameAs": officialProfiles.map((profile) => profile.url)
+            },
+            {
                 "@type": "Person",
                 "@id": "https://www.nomadlifexp.com/about/#subrata-roy",
                 "name": "Subrata Roy",
+                "url": "https://www.nomadlifexp.com/about",
                 "jobTitle": "Founder & Creator of NomadLifeXP",
                 "worksFor": {
                     "@id": "https://www.nomadlifexp.com/#organization"
                 },
-                "image": "https://www.nomadlifexp.com/images/about/subrata-roy-founder-nomadlifexp.webp"
+                "image": "https://www.nomadlifexp.com/images/about/subrata-roy-founder-nomadlifexp.webp",
+                "sameAs": officialProfiles.map((profile) => profile.url)
             },
 
         ]

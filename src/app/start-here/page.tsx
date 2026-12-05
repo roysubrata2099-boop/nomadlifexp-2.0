@@ -176,9 +176,11 @@ export default function StartHerePage() {
             },
             {
                 "@type": "Person",
-                "@id": "https://www.nomadlifexp.com/#author",
-                name: "NomadLifeXP Editorial Team",
+                "@id": "https://www.nomadlifexp.com/about/#subrata-roy",
+                name: "Subrata Roy",
+                jobTitle: "Founder & Creator of NomadLifeXP",
                 url: "https://www.nomadlifexp.com/about",
+                worksFor: { "@id": "https://www.nomadlifexp.com/#organization" },
             },
             {
                 "@type": "WebPage",
@@ -188,7 +190,7 @@ export default function StartHerePage() {
                 description:
                     "Start with NomadLifeXP - a practical system for self-discipline, habit building, fitness, mindset, and daily routines that hold up anywhere.",
                 isPartOf: { "@type": "WebSite", "@id": "https://www.nomadlifexp.com/#website" },
-                author: { "@id": "https://www.nomadlifexp.com/#author" },
+                author: { "@id": "https://www.nomadlifexp.com/about/#subrata-roy" },
                 inLanguage: "en-US",
                 datePublished: "2026-01-10T08:00:00+00:00",
                 dateModified: "2026-07-29T00:00:00+00:00",

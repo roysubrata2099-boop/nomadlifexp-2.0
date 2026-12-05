@@ -303,6 +303,7 @@ export default function YogaPage() {
     return (
         <main className="min-h-screen bg-black text-white antialiased">
             <PillarHero
+                as="h1"
                 image="/images/yoga.jpg"
                 imageWidth={1024}
                 imageHeight={1536}

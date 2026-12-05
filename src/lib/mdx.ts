@@ -1,5 +1,6 @@
-﻿import "server-only";
+import "server-only";
 
+import { createElement, type ComponentPropsWithoutRef } from "react";
 import { compileMDX } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import YouTubeShort from "@/components/YouTubeShort";
@@ -29,6 +30,8 @@ export async function getMDXPostBySlug(slug: string) {
         },
         components: {
             YouTubeShort,
+            h1: (props: ComponentPropsWithoutRef<"h2">) =>
+                createElement("h2", props),
         },
     });
 

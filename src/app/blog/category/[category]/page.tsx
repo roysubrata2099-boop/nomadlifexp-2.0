@@ -1,4 +1,4 @@
-﻿import "server-only";
+import "server-only";
 
 import FitnessPage from "@/components/pages/FitnessPage";
 import DisciplinePage from "@/components/pages/DisciplinePage";
@@ -47,7 +47,7 @@ export async function generateMetadata(
 
     const seo: Record<string, { title: string; description: string }> = {
         yoga: {
-            title: "Yoga for Flexibility, Focus & Mind-Body Awareness",
+            title: "Yoga Articles, Mobility & Mind-Body Guides",
             description: "Explore yoga for flexibility, mobility, breath awareness, mental focus, and mind-body connection with practical guides from NomadLifeXP.",
         },
         fitness: {

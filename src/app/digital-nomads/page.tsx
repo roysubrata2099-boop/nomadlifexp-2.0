@@ -8,7 +8,7 @@ const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),
 
-    title: 'Digital Nomad Lifestyle: Human Optimization | NomadLifeXP',
+    title: 'Digital Nomad Lifestyle: Human Optimization',
 
     description:
         'Build a better digital nomad lifestyle with human optimization for health, fitness, mindset, productivity, discipline, yoga, and adaptable routines that work anywhere.',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     },
 
     openGraph: {
-        title: 'Digital Nomad Lifestyle: Human Optimization | NomadLifeXP',
+        title: 'Digital Nomad Lifestyle: Human Optimization',
         description:
             'Build yourself to live anywhere with adaptable systems for discipline, fitness, yoga, mindset, health, and productivity.',
         type: 'website',

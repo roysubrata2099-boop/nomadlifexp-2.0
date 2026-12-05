@@ -328,9 +328,9 @@ export default function YogaPage() {
                 {/* Page Header */}
                 <header className="relative z-10 mb-24">
 
-                    <h1 className="text-5xl font-black uppercase leading-none md:text-7xl">
+                    <h2 className="text-5xl font-black uppercase leading-none md:text-7xl">
                         Yoga for Somatic Intelligence
-                    </h1>
+                    </h2>
 
                     <p className="mt-6 text-xl font-medium text-neutral-200">
                         Build Flexibility, Mobility, Focus, Body Awareness & Mental Stillness

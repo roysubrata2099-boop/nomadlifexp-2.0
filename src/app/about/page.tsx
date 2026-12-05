@@ -538,12 +538,7 @@ export default function AboutPage() {
                     <p className="text-xs text-neutral-400 mb-4">
                         Questions, feedback, collaborations, or simply want to connect?
                     </p>
-                    <a
-                        href="mailto:roy@nomadlifexp.com"
-                        className="text-sm md:text-base text-white font-bold tracking-wider hover:text-cyan-400 transition-colors duration-200"
-                    >
-                        roy@nomadlifexp.com
-                    </a>
+                    <a href="/connect" className="text-sm md:text-base text-white font-bold tracking-wider hover:text-cyan-400 transition-colors duration-200">Connect with me &rarr;</a>
                 </section>
 
                 {/* Runtime System Status Tracker Footer */}

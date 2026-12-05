@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 
 export default function Footer() {
     const socialNodes = [
@@ -51,12 +51,7 @@ export default function Footer() {
                 </p>
 
                 <div className="mt-8 space-y-3">
-                    <a
-                        href="mailto:roy@nomadlifexp.com"
-                        className="text-sm font-mono text-cyan-400 transition-colors hover:text-cyan-300 hover:underline underline-offset-4"
-                    >
-                        roy@nomadlifexp.com
-                    </a>
+                    <a href="/connect" className="text-sm font-mono text-cyan-400 transition-colors hover:text-cyan-300 hover:underline underline-offset-4">Get in touch &rarr;</a>
 
                     <div className="border-t border-neutral-800 pt-6">
                         <p className="text-base font-mono font-bold tracking-wide text-white">

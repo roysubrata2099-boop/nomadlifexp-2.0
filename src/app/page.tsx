@@ -326,7 +326,7 @@ export default function HomePage() {
         </div>
       </header>
 
-      <main className="pt-20 flex-grow">
+      <main className="pt-24 flex-grow">
         {/* HERO SECTION */}
         <section className="relative overflow-hidden py-24 px-4 text-center border-b border-white/10">
           <img
@@ -344,7 +344,7 @@ export default function HomePage() {
             </p>
 
             <h1 className="text-5xl md:text-8xl font-black uppercase tracking-tight mb-6">
-              BUILD YOURSELF
+              BUILD YOURSELF {' '}
               <br />
               <span className="text-cyan-400">LIKE A SYSTEM</span>
             </h1>
@@ -900,11 +900,3 @@ export default function HomePage() {
     </div>
   );
 }
-
-
-
-
-
-
-
-

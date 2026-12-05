@@ -37,6 +37,7 @@ export async function getMDXPostBySlug(slug: string) {
 
     return {
         ...post,
+        rawContent: post.content,
         content: compiled.content,
     };
 }

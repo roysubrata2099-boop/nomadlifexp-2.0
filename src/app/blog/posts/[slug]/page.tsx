@@ -1,4 +1,4 @@
-﻿import "server-only";
+import "server-only";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -86,6 +86,38 @@ function toSchemaDate(value: unknown): string | undefined {
     }
 
     return new Date(timestamp).toISOString();
+}
+
+function extractFaqItems(rawMarkdown: unknown): Array<{ question: string; answer: string }> {
+    if (typeof rawMarkdown !== "string" || !rawMarkdown.trim()) {
+        return [];
+    }
+
+    const faqSectionMatch = rawMarkdown.match(
+        /(?:^|\n)##\s+(?:Frequently Asked Questions|FAQ)\b[^\n]*\n([\s\S]*?)(?=\n##\s+|$)/i
+    );
+
+    if (!faqSectionMatch) {
+        return [];
+    }
+
+    const sectionBody = faqSectionMatch[1];
+    const blocks = sectionBody.split(/\n###\s+/).slice(1);
+
+    return blocks
+        .map((block) => {
+            const lines = block.trim().split(/\r?\n/);
+            const question = (lines.shift() || "").replace(/\*\*|`/g, "").trim();
+            const answer = lines
+                .join(" ")
+                .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+                .replace(/[*_`>#-]+/g, " ")
+                .replace(/\s+/g, " ")
+                .trim();
+
+            return { question, answer };
+        })
+        .filter((item) => item.question.length > 5 && item.answer.length > 15);
 }
 
 function absoluteUrl(pathname: string): string {
@@ -395,11 +427,30 @@ export default async function MDXPostPage(
      * site-wide Organization and WebSite entities
      * already defined in the root layout.
      */
+    const faqItems = extractFaqItems(post.rawContent);
+
+    const faqJsonLd =
+        faqItems.length > 0
+            ? {
+                  "@type": "FAQPage",
+                  "@id": `${articleUrl}#faq`,
+                  mainEntity: faqItems.map((item) => ({
+                      "@type": "Question",
+                      name: item.question,
+                      acceptedAnswer: {
+                          "@type": "Answer",
+                          text: item.answer,
+                      },
+                  })),
+              }
+            : null;
+
     const jsonLd = {
         "@context": "https://schema.org",
         "@graph": [
             articleJsonLd,
             breadcrumbJsonLd,
+            ...(faqJsonLd ? [faqJsonLd] : []),
         ],
     };
 

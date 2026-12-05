@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { officialProfiles } from "@/data/officialProfiles";
 
@@ -53,7 +53,7 @@ const systems = [
     {
         number: "05",
         name: "Recalibration",
-        href: "/discipline-system",
+        href: "/recalibration",
         description:
             "Recovery, reflection, energy management, nervous-system awareness, and sustainable progression.",
     },
@@ -133,6 +133,7 @@ const sameAs = externalProfiles.map((profile) => profile.href);
 const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "${SITE_URL}/#organization",
     name: "NomadLifeXP",
     url: SITE_URL,
     description:
@@ -140,6 +141,7 @@ const jsonLd = {
     founder: {
         "@type": "Person",
         name: "Subrata Roy",
+        "@id": "${SITE_URL}/about/#subrata-roy",
     },
     sameAs,
 };

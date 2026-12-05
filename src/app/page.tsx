@@ -328,11 +328,11 @@ export default function HomePage() {
 
       <main className="pt-24 flex-grow">
         {/* HERO SECTION */}
-        <section className="relative overflow-hidden py-24 px-4 text-center border-b border-white/10">
+        <section className="relative overflow-hidden py-32 md:py-40 px-4 text-center border-b border-white/10">
           <img
             src="/images/knowledge.jpg"
             alt="Yoga mind and body awareness"
-            className="absolute inset-0 h-full w-full object-cover object-center opacity-100 pointer-events-none"
+            className="absolute inset-0 h-full w-full object-cover object-top opacity-100 pointer-events-none"
           />
           <div
             className="absolute inset-0 bg-gradient-to-b from-[#050816]/45 via-[#050816]/25 to-[#050816]/65 pointer-events-none"

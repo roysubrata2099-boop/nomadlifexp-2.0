@@ -51,7 +51,7 @@ export default function ClientVideoPlayer() {
                         muted
                         loop
                         playsInline
-                        preload="auto"
+                        preload="metadata"
                         controls={false}
                         disablePictureInPicture
                         aria-hidden="true"

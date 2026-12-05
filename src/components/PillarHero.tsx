@@ -6,6 +6,7 @@ type PillarHeroProps = {
   imageHeight: number;
   title: string;
   subtitle?: string;
+  as?: "p" | "h1";
 };
 
 export default function PillarHero({
@@ -14,7 +15,9 @@ export default function PillarHero({
   imageHeight,
   title,
   subtitle,
+  as = "p",
 }: PillarHeroProps) {
+  const HeadingTag = as;
   return (
     <section className="relative isolate flex min-h-[100svh] w-full items-center justify-center overflow-hidden bg-black text-white">
 
@@ -66,9 +69,9 @@ export default function PillarHero({
           NOMADLIFEXP / HUMAN EVOLUTION SYSTEM
         </p>
 
-        <h1 className="max-w-6xl text-5xl font-black uppercase leading-[0.98] tracking-tight sm:text-6xl md:text-8xl">
+        <HeadingTag className="max-w-6xl text-5xl font-black uppercase leading-[0.98] tracking-tight sm:text-6xl md:text-8xl">
           {title}
-        </h1>
+        </HeadingTag>
 
         {subtitle && (
           <p className="mt-7 max-w-2xl text-base leading-relaxed text-white/90 md:text-xl">

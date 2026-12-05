@@ -133,7 +133,7 @@ const sameAs = externalProfiles.map((profile) => profile.href);
 const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": "${SITE_URL}/#organization",
+    "@id": `${SITE_URL}/#organization`,
     name: "NomadLifeXP",
     url: SITE_URL,
     description:
@@ -141,7 +141,7 @@ const jsonLd = {
     founder: {
         "@type": "Person",
         name: "Subrata Roy",
-        "@id": "${SITE_URL}/about/#subrata-roy",
+        "@id": `${SITE_URL}/about/#subrata-roy`,
     },
     sameAs,
 };

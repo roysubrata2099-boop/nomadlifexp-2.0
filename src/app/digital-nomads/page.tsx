@@ -371,7 +371,7 @@ export default function DigitalNomadsPage() {
             </Link>
 
             <Link
-                href="/blog/"
+                href="/blog"
                 className="border border-white/40 px-7 py-4 font-mono text-xs font-bold text-white hover:border-cyan-400"
             >
                 READ THE FIELD MANUAL
@@ -813,7 +813,7 @@ export default function DigitalNomadsPage() {
                                         <li>Prioritize consistent sleep and recovery across time zones.</li>
                                         <li>Build practical nutrition habits around locally available food.</li>
                                     </ul>
-                                    <Link href="/blog/posts/fitness-for-digital-nomads/" className="mt-6 inline-flex font-mono text-xs text-cyan-400 hover:text-white">
+                                    <Link href="/blog/posts/fitness-for-digital-nomads" className="mt-6 inline-flex font-mono text-xs text-cyan-400 hover:text-white">
                                         EXPLORE FITNESS FOR DIGITAL NOMADS →
                                     </Link>
                                 </article>
@@ -837,7 +837,7 @@ export default function DigitalNomadsPage() {
                                         <li>Use minimum viable routines on demanding travel days.</li>
                                         <li>Review and adjust your schedule after every major relocation.</li>
                                     </ul>
-                                    <Link href="/blog/posts/self-discipline-while-traveling/" className="mt-6 inline-flex font-mono text-xs text-cyan-400 hover:text-white">
+                                    <Link href="/blog/posts/self-discipline-while-traveling" className="mt-6 inline-flex font-mono text-xs text-cyan-400 hover:text-white">
                                         EXPLORE SELF-DISCIPLINE →
                                     </Link>
                                 </article>
@@ -862,7 +862,7 @@ export default function DigitalNomadsPage() {
                                         <li>Reduce unnecessary notifications and environmental distractions.</li>
                                         <li>Schedule breaks and recovery instead of relying on constant stimulation.</li>
                                     </ul>
-                                    <Link href="/blog/posts/mental-clarity-for-digital-nomads/" className="mt-6 inline-flex font-mono text-xs text-cyan-400 hover:text-white">
+                                    <Link href="/blog/posts/mental-clarity-for-digital-nomads" className="mt-6 inline-flex font-mono text-xs text-cyan-400 hover:text-white">
                                         EXPLORE MENTAL CLARITY →
                                     </Link>
                                 </article>
@@ -913,7 +913,7 @@ export default function DigitalNomadsPage() {
                                         <li>Build consistency between your values and daily behaviour.</li>
                                         <li>Use challenges as opportunities for learning and recalibration.</li>
                                     </ul>
-                                    <Link href="/blog/posts/sanatana-dharma-self-mastery-conscious-living/" className="mt-6 inline-flex font-mono text-xs text-cyan-400 hover:text-white">
+                                    <Link href="/blog/posts/sanatana-dharma-self-mastery-conscious-living" className="mt-6 inline-flex font-mono text-xs text-cyan-400 hover:text-white">
                                         EXPLORE SELF-MASTERY →
                                     </Link>
                                 </article>
@@ -994,7 +994,7 @@ export default function DigitalNomadsPage() {
 
                             <div className="mt-10 text-center">
                                 <Link
-                                    href="/blog/"
+                                    href="/blog"
                                     className="inline-flex min-h-11 items-center font-mono text-xs uppercase tracking-widest text-cyan-400 transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
                                 >
                                     EXPLORE THE NOMAD BLOG →
@@ -1099,7 +1099,7 @@ export default function DigitalNomadsPage() {
 
                                     <div className="mt-6 flex flex-wrap gap-3">
                                         <Link
-                                            href="/about/"
+                                            href="/about"
                                             className="inline-flex min-h-10 items-center border border-white/15 px-5 py-3 font-mono text-xs text-cyan-400 transition hover:border-cyan-400 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
                                         >
                                             ABOUT NOMADLIFEXP →
@@ -1144,14 +1144,14 @@ export default function DigitalNomadsPage() {
                         <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
 
                             <Link
-                                href="/blog/posts/fitness-for-digital-nomads/"
+                                href="/blog/posts/fitness-for-digital-nomads"
                                 className="inline-flex min-h-12 items-center justify-center bg-cyan-500 px-7 py-4 font-mono text-xs font-bold tracking-wider text-black transition hover:bg-cyan-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#050816]"
                             >
                                 START WITH FITNESS →
                             </Link>
 
                             <Link
-                                href="/blog/posts/self-discipline-while-traveling/"
+                                href="/blog/posts/self-discipline-while-traveling"
                                 className="inline-flex min-h-12 items-center justify-center border border-white/15 px-7 py-4 font-mono text-xs font-bold tracking-wider text-zinc-300 transition hover:border-cyan-400 hover:text-cyan-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-[#050816]"
                             >
                                 BUILD DISCIPLINE →
@@ -1197,7 +1197,7 @@ export default function DigitalNomadsPage() {
 
                                     <li>
                                         <Link
-                                            href="/blog/"
+                                            href="/blog"
                                             className="transition hover:text-cyan-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
                                         >
                                             Blog
@@ -1206,7 +1206,7 @@ export default function DigitalNomadsPage() {
 
                                     <li>
                                         <Link
-                                            href="/about/"
+                                            href="/about"
                                             className="transition hover:text-cyan-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
                                         >
                                             About

@@ -9,7 +9,7 @@ const PAGE_URL = `${SITE_URL}/discipline-system`;
  * Production SEO Metadata Block (Optimized for Search Intent & Branding)
  */
 export const metadata: Metadata = {
-    title: "The Discipline System | Build Self-Discipline & Lasting Habits",
+    title: "The Discipline System | Self-Discipline & Habits",
     description: "Build self-discipline, lasting habits, focus, and consistent routines with the NomadLifeXP Discipline System - a clear framework for behavior change.",
     keywords: [
         "Self-Discipline System",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
         canonical: PAGE_URL,
     },
     openGraph: {
-        title: "The Discipline System | Build Self-Discipline & Lasting Habits",
+        title: "The Discipline System | Self-Discipline & Habits",
         description:
             "A structured framework for behaviour change, habit formation, and human optimization.",
         url: PAGE_URL,
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "The Discipline System | Build Self-Discipline & Lasting Habits",
+        title: "The Discipline System | Self-Discipline & Habits",
         description:
             "A foundation system for human optimization through structured routines, focus, and behaviour change.",
     },

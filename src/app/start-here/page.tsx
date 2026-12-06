@@ -3,7 +3,7 @@ import BreadcrumbJsonLd from "@/components/SEO/BreadcrumbJsonLd";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-    title: "Evolve In Motion | Personal Development System for Discipline, Fitness & Growth | NomadLifeXP",
+    title: "Evolve In Motion | Personal Development System",
     description:
         "Start with NomadLifeXP - a practical system for self-discipline, habit building, fitness, mindset, and daily routines that hold up anywhere.",
     keywords:
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         canonical: "https://www.nomadlifexp.com/start-here",
     },
     openGraph: {
-        title: "Evolve In Motion | Personal Development System for Discipline, Fitness & Growth | NomadLifeXP",
+        title: "Evolve In Motion | Personal Development System",
         description:
             "Start with NomadLifeXP - a practical system for self-discipline, habit building, fitness, mindset, and daily routines that hold up anywhere.",
         url: "https://www.nomadlifexp.com/start-here",

@@ -220,64 +220,40 @@ export default function AboutPage() {
             />
 
             <div className="max-w-7xl mx-auto px-6 pt-36 pb-32 relative z-10">
-                {/* Navigation & Breadcrumb */}
-                <div className="mb-12 flex flex-col gap-3">
-                    <Link
-                        href="/"
-                        className="inline-flex items-center gap-2.5 font-mono text-xs uppercase tracking-[0.3em] text-white hover:text-cyan-400 transition-colors duration-200 group"
-                    >
-                        <span className="transition-transform duration-200 group-hover:-translate-x-1">&larr;</span>
-                        <span>NOMADLIFEXP</span>
-                    </Link>
-
-                    <nav aria-label="Breadcrumb">
-                        <ol className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.3em]">
-                            <li>
-                                <Link
-                                    href="/"
-                                    className="text-white hover:text-cyan-400 transition-colors duration-200"
-                                >
-                                    Home
-                                </Link>
-                            </li>
-                            <li aria-hidden="true" className="text-neutral-500">
-                                /
-                            </li>
-                            <li className="text-cyan-400" aria-current="page">
-                                About
-                            </li>
-                        </ol>
-                    </nav>
-                </div>
+                {/* Single Clean Breadcrumb */}
+                <nav aria-label="Breadcrumb" className="mb-10">
+                    <ol className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.3em]">
+                        <li>
+                            <Link
+                                href="/"
+                                className="text-neutral-400 hover:text-cyan-400 transition-colors duration-200"
+                            >
+                                Home
+                            </Link>
+                        </li>
+                        <li aria-hidden="true" className="text-neutral-600">
+                            /
+                        </li>
+                        <li className="text-cyan-400" aria-current="page">
+                            About
+                        </li>
+                    </ol>
+                </nav>
 
                 {/* 01. HERO — THE HUMAN EVOLUTION FRAMEWORK */}
-                                {/* Full Widescreen 16:9 Hero Banner — Top Anchored (Sky & Snow Peaks Visible) */}
-                <div className="mb-10 w-full">
-                    <div className="relative group w-full">
-                        <div
-                            className="absolute -inset-1 bg-gradient-to-r from-cyan-500/30 via-indigo-500/20 to-amber-500/30 blur opacity-40 group-hover:opacity-70 transition duration-700"
-                            aria-hidden="true"
+                                {/* Clean Full-Width 16:9 Hero Image */}
+                <figure className="mb-12 w-full">
+                    <div className="relative aspect-video w-full overflow-hidden border border-neutral-800 bg-neutral-950">
+                        <Image
+                            src="/images/about/about-hero.png"
+                            alt="Snow-capped mountain peaks and open sky — NomadLifeXP Human Evolution Framework"
+                            fill
+                            priority
+                            sizes="(max-width: 1280px) 100vw, 1280px"
+                            className="object-cover object-top"
                         />
-                        <div className="relative aspect-video w-full overflow-hidden border border-neutral-800 bg-neutral-950">
-                            <Image
-                                src="/images/about/about-hero.png"
-                                alt="NomadLifeXP — Snow-capped mountain horizon representing the Human Evolution Framework"
-                                fill
-                                priority
-                                sizes="(max-width: 1280px) 100vw, 1280px"
-                                className="object-cover object-top"
-                            />
-                            <div
-                                className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none"
-                                aria-hidden="true"
-                            />
-                            <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between text-[10px] font-mono uppercase tracking-[0.3em] text-neutral-300">
-                                <span className="text-cyan-400">{"// HUMAN EVOLUTION FRAMEWORK"}</span>
-                                <span className="hidden sm:inline text-amber-400">MOTIVATION FADES. SYSTEMS ENDURE.</span>
-                            </div>
-                        </div>
                     </div>
-                </div>
+                </figure>
 
                 <header className="mb-16 max-w-5xl space-y-5">
                     <div className="flex items-center gap-2">

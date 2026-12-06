@@ -123,12 +123,12 @@ const categories = [
     },
 ];
 
-const externalProfiles = officialProfiles.map((profile) => ({
+const externalProfiles = officialProfiles.filter((profile) => !["Medium", "Quora"].includes(profile.name)).map((profile) => ({
     ...profile,
     href: profile.url,
 }));
 
-const sameAs = externalProfiles.map((profile) => profile.href);
+const sameAs = officialProfiles.map((profile) => profile.url);
 
 const jsonLd = {
     "@context": "https://schema.org",

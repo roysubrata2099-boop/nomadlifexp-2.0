@@ -251,7 +251,35 @@ export default function AboutPage() {
                 </div>
 
                 {/* 01. HERO — THE HUMAN EVOLUTION FRAMEWORK */}
-                <header className="mb-16 max-w-7xl space-y-5">
+                                {/* Full Widescreen 16:9 Hero Banner — Top Anchored (Sky & Snow Peaks Visible) */}
+                <div className="mb-10 w-full">
+                    <div className="relative group w-full">
+                        <div
+                            className="absolute -inset-1 bg-gradient-to-r from-cyan-500/30 via-indigo-500/20 to-amber-500/30 blur opacity-40 group-hover:opacity-70 transition duration-700"
+                            aria-hidden="true"
+                        />
+                        <div className="relative aspect-video w-full overflow-hidden border border-neutral-800 bg-neutral-950">
+                            <Image
+                                src="/images/about/about-hero.png"
+                                alt="NomadLifeXP — Snow-capped mountain horizon representing the Human Evolution Framework"
+                                fill
+                                priority
+                                sizes="(max-width: 1280px) 100vw, 1280px"
+                                className="object-cover object-top"
+                            />
+                            <div
+                                className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none"
+                                aria-hidden="true"
+                            />
+                            <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between text-[10px] font-mono uppercase tracking-[0.3em] text-neutral-300">
+                                <span className="text-cyan-400">{"// HUMAN EVOLUTION FRAMEWORK"}</span>
+                                <span className="hidden sm:inline text-amber-400">MOTIVATION FADES. SYSTEMS ENDURE.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <header className="mb-16 max-w-5xl space-y-5">
                     <div className="flex items-center gap-2">
                         <span className="h-2 w-2 rounded-full bg-cyan-400 animate-pulse" aria-hidden="true" />
                         <p className="text-xs uppercase tracking-[0.4em] font-mono text-cyan-400">
@@ -302,33 +330,7 @@ export default function AboutPage() {
                         <span>1 Philosophy</span>
                     </div>
 
-                    {/* Full Widescreen 16:9 Hero Image */}
-                    <div className="pt-6 w-full">
-                        <div className="relative group w-full">
-                            <div
-                                className="absolute -inset-1 bg-gradient-to-r from-cyan-500/30 via-indigo-500/20 to-amber-500/30 blur opacity-40 group-hover:opacity-70 transition duration-700"
-                                aria-hidden="true"
-                            />
-                            <div className="relative aspect-video w-full overflow-hidden border border-neutral-800 bg-neutral-950">
-                                <Image
-                                    src="/images/about/about-hero.png"
-                                    alt="NomadLifeXP — The Human Evolution Framework"
-                                    fill
-                                    priority
-                                    sizes="(max-width: 1280px) 100vw, 1280px"
-                                    className="object-cover object-center"
-                                />
-                                <div
-                                    className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/20 pointer-events-none"
-                                    aria-hidden="true"
-                                />
-                                <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between text-[10px] font-mono uppercase tracking-[0.3em] text-neutral-300">
-                                    <span className="text-cyan-400">{"// HUMAN EVOLUTION FRAMEWORK"}</span>
-                                    <span className="hidden sm:inline text-amber-400">MOTIVATION FADES. SYSTEMS ENDURE.</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+
                 </header>
 
                 {/* 02. THE FOUNDER — THE STORY BEHIND THE SYSTEM */}

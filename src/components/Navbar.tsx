@@ -23,17 +23,17 @@ export default function Navbar() {
     return (
         <header className="sticky top-0 z-50 w-full border-b border-neutral-900 bg-black/95 text-neutral-200 backdrop-blur-md">
             <nav
-                className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-4 sm:flex-row sm:items-center sm:justify-between"
+                className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 sm:py-3"
                 aria-label="Main navigation"
             >
                 <Link
                     href="/"
-                    className="font-mono text-sm font-black tracking-wider text-white transition-colors hover:text-cyan-400"
+                    className="font-mono text-xs sm:text-sm font-black tracking-wider text-white transition-colors hover:text-cyan-400"
                 >
                     NOMADLIFEXP
                 </Link>
 
-                <div className="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-widest">
+                <div className="flex flex-wrap items-center gap-2 sm:gap-3 font-mono text-[11px] sm:text-xs uppercase tracking-widest">
                     <Link
                         href="/"
                         className="text-neutral-300 transition-colors hover:text-cyan-400"

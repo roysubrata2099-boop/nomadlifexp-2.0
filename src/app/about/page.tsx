@@ -219,11 +219,11 @@ export default function AboutPage() {
                 aria-hidden="true"
             />
 
-            <div className="max-w-7xl mx-auto px-6 pt-36 pb-32 relative z-10">
+            <div className="max-w-7xl mx-auto px-6 pt-6 sm:pt-8 pb-24 relative z-10">
 
                 {/* 01. HERO — THE HUMAN EVOLUTION FRAMEWORK */}
                                 {/* Clean Full-Width 16:9 Hero Image */}
-                <figure className="mb-12 w-full">
+                <figure className="mb-8 w-full">
                     <div className="relative aspect-video w-full overflow-hidden border border-neutral-800 bg-neutral-950">
                         <Image
                             src="/images/about/about-hero.png"

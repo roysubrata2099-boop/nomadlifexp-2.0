@@ -220,25 +220,6 @@ export default function AboutPage() {
             />
 
             <div className="max-w-7xl mx-auto px-6 pt-36 pb-32 relative z-10">
-                {/* Single Clean Breadcrumb */}
-                <nav aria-label="Breadcrumb" className="mb-10">
-                    <ol className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.3em]">
-                        <li>
-                            <Link
-                                href="/"
-                                className="text-neutral-400 hover:text-cyan-400 transition-colors duration-200"
-                            >
-                                Home
-                            </Link>
-                        </li>
-                        <li aria-hidden="true" className="text-neutral-600">
-                            /
-                        </li>
-                        <li className="text-cyan-400" aria-current="page">
-                            About
-                        </li>
-                    </ol>
-                </nav>
 
                 {/* 01. HERO — THE HUMAN EVOLUTION FRAMEWORK */}
                                 {/* Clean Full-Width 16:9 Hero Image */}

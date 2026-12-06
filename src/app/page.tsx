@@ -297,7 +297,7 @@ export default function HomePage() {
 
       {/* NAVBAR */}
       <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#050816]/90 backdrop-blur-xl">
-        <div className="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 h-12 sm:h-14 flex items-center justify-between">
           <Link
             href="/"
             className="font-black tracking-[0.25em] text-sm uppercase"

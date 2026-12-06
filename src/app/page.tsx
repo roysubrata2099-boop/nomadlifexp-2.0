@@ -326,9 +326,9 @@ export default function HomePage() {
         </div>
       </header>
 
-      <main className="pt-24 flex-grow">
+      <main className="pt-12 sm:pt-14 flex-grow">
         {/* HERO SECTION */}
-        <section className="relative overflow-hidden py-32 md:py-40 px-4 text-center border-b border-white/10">
+        <section className="relative overflow-hidden pt-14 pb-24 md:pt-20 md:pb-32 px-4 text-center border-b border-white/10">
           <img
             src="/images/knowledge.jpg"
             alt="Yoga mind and body awareness"

@@ -1,4 +1,4 @@
-import "server-only";
+﻿import "server-only";
 
 import Link from "next/link";
 
@@ -145,6 +145,20 @@ export default function MDXRelatedArticles({
         return null;
     }
 
+    const pillarLinks = [
+        { name: "Discipline", href: "/discipline" },
+        { name: "Fitness", href: "/fitness" },
+        { name: "Yoga", href: "/yoga" },
+        { name: "Mindset", href: "/mindset" },
+    ];
+
+    const hubLinks = [
+        { name: "Start Here", href: "/start-here" },
+        { name: "Discipline System", href: "/discipline-system" },
+        { name: "Knowledge Index", href: "/knowledge-index" },
+        { name: "Recalibration", href: "/recalibration" },
+    ];
+
     return (
         <section
             className="mt-12 border-t pt-8"
@@ -192,6 +206,31 @@ export default function MDXRelatedArticles({
                         </Link>
                     )
                 )}
+            </div>
+
+            <div className="mt-8 rounded-lg border p-4 text-sm space-y-2">
+                <p>
+                    <strong>4 Pillars:</strong>{" "}
+                    {pillarLinks.map((pillar, idx) => (
+                        <span key={pillar.href}>
+                            <Link href={pillar.href} className="underline underline-offset-4 hover:opacity-80">
+                                {pillar.name}
+                            </Link>
+                            {idx < pillarLinks.length - 1 ? " • " : ""}
+                        </span>
+                    ))}
+                </p>
+                <p>
+                    <strong>Core Hubs:</strong>{" "}
+                    {hubLinks.map((hub, idx) => (
+                        <span key={hub.href}>
+                            <Link href={hub.href} className="underline underline-offset-4 hover:opacity-80">
+                                {hub.name}
+                            </Link>
+                            {idx < hubLinks.length - 1 ? " • " : ""}
+                        </span>
+                    ))}
+                </p>
             </div>
         </section>
     );

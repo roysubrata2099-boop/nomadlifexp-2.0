@@ -1,4 +1,4 @@
-import "server-only";
+﻿import "server-only";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -157,6 +157,7 @@ export default function BlogV2Page() {
     };
 
     const featuredTitles = [
+        ["swimming for digital nomads"],
         ["how to build self-discipline"],
         ["mental clarity", "overthinking"],
         ["fitness consistency", "workout discipline"],
@@ -357,6 +358,26 @@ export default function BlogV2Page() {
                             );
                         })}
                     </div>
+
+                    <Link
+                        href="/digital-nomads"
+                        className="mt-6 group flex flex-col md:flex-row md:items-center justify-between gap-6 border border-cyan-500/30 bg-gradient-to-r from-cyan-950/30 via-neutral-950/60 to-neutral-950/40 p-8 rounded-2xl hover:border-cyan-400/60 transition-all duration-300"
+                    >
+                        <div className="max-w-2xl">
+                            <span className="inline-block font-mono text-[10px] uppercase tracking-widest text-cyan-400 mb-2">
+                                LOCATION-INDEPENDENT HUB
+                            </span>
+                            <h3 className="text-xl md:text-2xl font-bold uppercase tracking-tight text-white group-hover:text-cyan-300 transition-colors">
+                                Digital Nomad Lifestyle &amp; Field Guides
+                            </h3>
+                            <p className="mt-2 text-sm text-neutral-400 font-light leading-relaxed">
+                                Portable systems for discipline, fitness, swimming, yoga, and mental clarity built for life and work across changing destinations.
+                            </p>
+                        </div>
+                        <div className="font-mono text-xs uppercase tracking-widest text-cyan-400 group-hover:text-white flex items-center gap-2 shrink-0">
+                            EXPLORE DIGITAL NOMAD HUB <span>&rarr;</span>
+                        </div>
+                    </Link>
                 </section>
 
                 <section className="mb-24">
@@ -456,3 +477,4 @@ export default function BlogV2Page() {
         </div>
     );
 }
+

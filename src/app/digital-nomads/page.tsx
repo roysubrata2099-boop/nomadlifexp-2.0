@@ -199,6 +199,13 @@ const articles = [
             'Build focus, adaptability, resilience, and mental clarity while living in constantly changing environments.',
         href: '/blog/posts/mental-clarity-for-digital-nomads/',
     },
+    {
+        category: 'FIELD GUIDE // FITNESS',
+        title: 'Swimming for Digital Nomads',
+        description:
+            'Zero-gym cardiovascular conditioning and recovery on the road - hotel-pool, endurance, and open-water sessions wherever you land.',
+        href: '/blog/posts/swimming-for-digital-nomads',
+    },
 ] as const;
 
 /**

@@ -159,10 +159,10 @@ export default function BlogV2Page() {
     };
 
     const featuredTitles = [
-        ["how to build self-discipline"],
+        ["self-discipline guide"],
         ["mental clarity", "overthinking"],
         ["fitness consistency", "workout discipline"],
-        ["self-discipline guide"],
+        ["how to build self-discipline"],
         ["discipline creates freedom"],
     ];
 

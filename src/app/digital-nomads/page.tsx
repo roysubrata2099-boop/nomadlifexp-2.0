@@ -1152,7 +1152,7 @@ export default function DigitalNomadsPage() {
 
 
                     {/* =================================================
-                        FOOTER
+                        CLOSING MANTRA
                     ================================================== */}
 
                     <section className="border-t border-white/10 bg-[#03050c]">
@@ -1169,44 +1169,6 @@ export default function DigitalNomadsPage() {
                             <p className="mt-5 text-sm font-medium text-zinc-400">
                                 Your environment changes. Your foundation doesn&apos;t.
                             </p>
-
-                            <nav
-                                aria-label="Footer navigation"
-                                className="mt-8"
-                            >
-                                <ul className="flex flex-wrap justify-center gap-x-6 gap-y-3 font-mono text-[10px] uppercase tracking-widest text-white">
-                                    <li>
-                                        <Link
-                                            href="/"
-                                            className="transition hover:text-cyan-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
-                                        >
-                                            Home
-                                        </Link>
-                                    </li>
-
-                                    <li>
-                                        <Link
-                                            href="/blog"
-                                            className="transition hover:text-cyan-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
-                                        >
-                                            Blog
-                                        </Link>
-                                    </li>
-
-                                    <li>
-                                        <Link
-                                            href="/about"
-                                            className="transition hover:text-cyan-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
-                                        >
-                                            About
-                                        </Link>
-                                    </li>
-                                </ul>
-                            </nav>
-
-                            <div className="mt-8 text-[10px] font-mono uppercase tracking-widest text-white">
-                                © {new Date().getFullYear()} NomadLifeXP
-                            </div>
 
                         </div>
                     </section>

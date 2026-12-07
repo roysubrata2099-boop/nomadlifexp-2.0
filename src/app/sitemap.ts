@@ -1,4 +1,4 @@
-﻿import type { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 import { getAllMDXPosts } from "@/lib/mdx";
 import { SITE_URL } from "@/lib/site";
 
@@ -87,9 +87,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
             const postRecord = post as Record<string, unknown>;
             const slug = safeSlug(postRecord.slug);
-            const excludedSlugs = new Set(["how-to-build-self-discipline"]);
 
-            if (!slug || excludedSlugs.has(slug)) {
+            if (!slug) {
                 return null;
             }
 

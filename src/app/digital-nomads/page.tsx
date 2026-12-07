@@ -576,57 +576,39 @@ export default function DigitalNomadsPage() {
                                     </article>
                                 ))}
                             </div>
-                        </div>
-                    </section>
-                    {/* =================================================
-                        SUPPORTING FOUNDATION: SELF-AWARENESS
-                    ================================================== */}
 
-                    <section
-                        aria-labelledby="self-awareness-heading"
-                        className="border-y border-white/10 bg-[#03050c]"
-                    >
-                        <div className="mx-auto max-w-5xl px-6 py-20 md:py-24">
-                            <div className="mx-auto max-w-3xl text-center">
-                                <span className="font-mono text-xs uppercase tracking-widest text-cyan-400">
-                                    THE SUPPORTING FOUNDATION
-                                </span>
+                            {/* SUPPORTING FOUNDATION BASE BAR */}
+                            <article
+                                aria-labelledby="self-awareness-heading"
+                                className="mt-6 border border-cyan-400/30 bg-cyan-500/5 p-8 md:p-10"
+                            >
+                                <div className="grid gap-6 md:grid-cols-[1.5fr_auto] md:items-center">
+                                    <div>
+                                        <span className="font-mono text-xs uppercase tracking-widest text-cyan-400">
+                                            SUPPORTING FOUNDATION // NOT A FIFTH PILLAR
+                                        </span>
 
-                                <h2
-                                    id="self-awareness-heading"
-                                    className="mt-4 text-3xl font-bold md:text-5xl"
-                                >
-                                    Self-awareness strengthens every system.
-                                </h2>
+                                        <h3
+                                            id="self-awareness-heading"
+                                            className="mt-3 text-2xl font-bold md:text-3xl"
+                                        >
+                                            {supportingSystem.heading}
+                                        </h3>
 
-                                <p className="mt-5 leading-relaxed text-zinc-400 md:text-lg">
-                                    Self-awareness is not a fifth pillar. It is a
-                                    supporting foundation that helps you understand
-                                    yourself, make intentional decisions, and develop
-                                    greater consistency across Discipline, Fitness,
-                                    Yoga, and Mindset.
-                                </p>
-                            </div>
+                                        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-zinc-300 md:text-base">
+                                            Self-awareness strengthens every system—helping you make intentional decisions and build consistency across Discipline, Fitness, Yoga, and Mindset.
+                                        </p>
+                                    </div>
 
-                            <article className="mx-auto mt-10 max-w-3xl border border-cyan-400/30 bg-cyan-500/5 p-8">
-                                <span className="font-mono text-xs tracking-widest text-cyan-400">
-                                    SUPPORTING SYSTEM
-                                </span>
-
-                                <h3 className="mt-3 text-2xl font-bold">
-                                    {supportingSystem.heading}
-                                </h3>
-
-                                <p className="mt-4 leading-relaxed text-zinc-400">
-                                    {supportingSystem.description}
-                                </p>
-
-                                <Link
-                                    href={supportingSystem.href}
-                                    className="mt-6 inline-flex min-h-10 items-center font-mono text-xs text-cyan-400 transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
-                                >
-                                    {supportingSystem.cta}
-                                </Link>
+                                    <div className="shrink-0">
+                                        <Link
+                                            href={supportingSystem.href}
+                                            className="inline-flex min-h-11 items-center border border-cyan-400/40 bg-[#050816] px-6 py-3 font-mono text-xs font-bold text-cyan-400 transition hover:border-cyan-400 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
+                                        >
+                                            {supportingSystem.cta} &rarr;
+                                        </Link>
+                                    </div>
+                                </div>
                             </article>
                         </div>
                     </section>

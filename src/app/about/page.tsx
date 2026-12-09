@@ -23,7 +23,7 @@ export const metadata: Metadata = {
                 url: "https://www.nomadlifexp.com/images/about/about-hero.png",
                 width: 1920,
                 height: 1080,
-                alt: "NomadLifeXP — The Human Evolution Framework",
+                alt: "NomadLifeXP - The Human Evolution Framework",
             },
             {
                 url: "https://www.nomadlifexp.com/images/about/subrata-roy-founder-nomadlifexp.webp",

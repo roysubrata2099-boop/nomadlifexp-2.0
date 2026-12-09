@@ -1,4 +1,4 @@
-{
+﻿{
     "redirects":  [
                       {
                           "source":  "/blog/posts/how-to-build-self-discipline",
@@ -129,6 +129,16 @@
                           "source":  "/blog/category/yoga",
                           "destination":  "/yoga",
                           "permanent":  true
+                      },
+                      {
+                          "destination":  "/blog/posts/:slug",
+                          "permanent":  true,
+                          "source":  "/insights/:slug"
+                      },
+                      {
+                          "destination":  "/blog/posts/headstand-benefits-body-mind-safety",
+                          "permanent":  true,
+                          "source":  "/blog/posts/headstand-mental-stability"
                       }
                   ],
     "headers":  [

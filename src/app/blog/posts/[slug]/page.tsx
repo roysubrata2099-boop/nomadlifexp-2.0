@@ -1,4 +1,4 @@
-import "server-only";
+﻿import "server-only";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -218,6 +218,12 @@ export async function generateMetadata(
                 description,
                 url: canonicalUrl,
                 type: "article",
+                ...(toSchemaDate(post.publishedAt || post.date)
+                    ? { publishedTime: toSchemaDate(post.publishedAt || post.date) }
+                    : {}),
+                ...(toSchemaDate(post.updatedAt || post.publishedAt || post.date)
+                    ? { modifiedTime: toSchemaDate(post.updatedAt || post.publishedAt || post.date) }
+                    : {}),
 
                 images: image
                     ? [
@@ -462,7 +468,7 @@ export default async function MDXPostPage(
                 suppressHydrationWarning
                 dangerouslySetInnerHTML={{
                     __html:
-                        JSON.stringify(jsonLd),
+                        JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
                 }}
             />
 
@@ -520,6 +526,7 @@ export default async function MDXPostPage(
         </>
     );
 }
+
 
 
 

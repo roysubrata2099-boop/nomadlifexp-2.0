@@ -113,3 +113,6 @@ pillar-hero-backup-*/
 *.redirect-backup-*
 *.encoding-backup.*
 
+
+_archive-backups/
+*.bak-*

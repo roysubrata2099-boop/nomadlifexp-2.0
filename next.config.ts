@@ -1,4 +1,4 @@
-// next.config.ts
+﻿// next.config.ts
 
 import type { NextConfig } from "next";
 import createMDX from "@next/mdx";
@@ -19,36 +19,6 @@ const nextConfig: NextConfig = {
       {
         source: "/blog/posts/headstand-mental-stability",
         destination: "/blog/posts/headstand-benefits-body-mind-safety",
-        permanent: true,
-      },
-      {
-        source: "/fitness-is-not-about-time.html",
-        destination: "/blog/posts/fitness-is-not-about-time",
-        permanent: true,
-      },
-      {
-        source: "/blog.html",
-        destination: "/blog",
-        permanent: true,
-      },
-      {
-        source: "/discipline-blog.html",
-        destination: "/blog/category/discipline",
-        permanent: true,
-      },
-      {
-        source: "/mental-clarity.html",
-        destination: "/mindset",
-        permanent: true,
-      },
-      {
-        source: "/cant-focus.html",
-        destination: "/blog/posts/why-you-cannot-focus-overload",
-        permanent: true,
-      },
-      {
-        source: "/self-discipline-guide.html",
-        destination: "/blog/posts/self-discipline-comprehensive-guide",
         permanent: true,
       },
     ];
@@ -112,6 +82,7 @@ const nextConfig: NextConfig = {
 };
 
 export default withMDX(nextConfig);
+
 
 
 

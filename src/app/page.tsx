@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -329,10 +330,13 @@ export default function HomePage() {
       <main className="pt-12 sm:pt-14 flex-grow">
         {/* HERO SECTION */}
         <section className="relative overflow-hidden pt-14 pb-24 md:pt-20 md:pb-32 px-4 text-center border-b border-white/10">
-          <img
+          <Image
             src="/images/knowledge.jpg"
             alt="Yoga mind and body awareness"
-            className="absolute inset-0 h-full w-full object-cover object-top opacity-100 pointer-events-none"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-top opacity-100 pointer-events-none"
           />
           <div
             className="absolute inset-0 bg-gradient-to-b from-[#050816]/45 via-[#050816]/25 to-[#050816]/65 pointer-events-none"

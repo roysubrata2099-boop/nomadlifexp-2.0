@@ -135,22 +135,5 @@
       "destination": "/blog/posts/headstand-benefits-body-mind-safety",
       "permanent": true
     }
-  ],
-  "headers": [
-    {
-      "source": "/knowledge-index",
-      "has": [
-        {
-          "type": "query",
-          "key": "cat"
-        }
-      ],
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, follow"
-        }
-      ]
-    }
   ]
 }

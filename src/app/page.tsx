@@ -568,59 +568,40 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="space-y-16">
-              {SYSTEMS_LIST.map((sys) => (
-                <div
-                  key={sys.number}
-                  className="p-8 md:p-12 bg-[#03050c] border border-white/10 rounded-2xl flex flex-col md:flex-row gap-8 items-start justify-between"
-                >
-                  <div className="max-w-2xl space-y-4">
-                    <div className="flex items-center gap-4">
-                      <span className="text-3xl font-black text-cyan-400 font-mono">
-                        {sys.number}
-                      </span>
+            <div className="space-y-8">
+  {SYSTEMS_LIST.map((sys) => (
+    <article
+      key={sys.number}
+      className="p-8 md:p-10 bg-[#03050c] border border-white/10 rounded-2xl grid gap-6 md:grid-cols-[1fr_auto] items-start"
+    >
+      <div className="space-y-3">
+        <h3 className="text-2xl md:text-3xl font-black uppercase flex items-center gap-4">
+          <span className="text-cyan-400 font-mono">{sys.number}</span>
+          <span>{sys.title}</span>
+        </h3>
+        <p className="text-xs font-mono uppercase tracking-widest text-cyan-300">
+          {sys.coreFocus}
+        </p>
+        <p className="text-slate-300 text-base leading-relaxed">
+          {sys.description}
+        </p>
+        <p className="text-sm font-semibold text-white pt-1">
+          <span className="block text-xs font-mono uppercase tracking-wider text-slate-400 mb-1">
+            Primary Outcome
+          </span>
+          {sys.primaryOutcome}
+        </p>
+      </div>
 
-                      <h3 className="text-2xl md:text-3xl font-black uppercase">
-                        {sys.title}
-                      </h3>
-                    </div>
-
-                    <p className="text-xs font-mono uppercase tracking-widest text-cyan-300">
-                      {sys.coreFocus}
-                    </p>
-
-                    <p className="text-slate-300 text-base leading-relaxed">
-                      {sys.description}
-                    </p>
-
-                    {sys.extraDesc && (
-                      <p className="text-slate-300 text-sm leading-relaxed">
-                        {sys.extraDesc}
-                      </p>
-                    )}
-
-                    <div className="pt-2">
-                      <p className="text-xs font-mono uppercase tracking-wider text-slate-400 mb-1">
-                        Primary Outcome
-                      </p>
-
-                      <p className="text-sm font-semibold text-white">
-                        {sys.primaryOutcome}
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="w-full md:w-auto flex-shrink-0">
-                    <Link
-                      href={sys.href}
-                      className="inline-block w-full md:w-auto px-6 py-3 bg-white/5 border border-white/20 text-white font-bold uppercase text-xs tracking-wider hover:bg-cyan-400 hover:text-black transition-colors text-center"
-                    >
-                      Enter The System &rarr;
-                    </Link>
-                  </div>
-                </div>
-              ))}
-            </div>
+      <Link
+        href={sys.href}
+        className="px-6 py-3 bg-white/5 border border-white/20 text-white font-bold uppercase text-xs tracking-wider hover:bg-cyan-400 hover:text-black transition-colors text-center"
+      >
+        Enter The System &rarr;
+      </Link>
+    </article>
+  ))}
+</div>
 
             <p className="text-center text-xs font-mono uppercase tracking-widest text-slate-300 mt-12">
               Four systems. Different functions. One direction: greater human

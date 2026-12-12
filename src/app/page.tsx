@@ -296,6 +296,9 @@ const organizationJsonLd = {
   "@type": "Organization",
   name: "NomadLifeXP",
   url: "https://www.nomadlifexp.com/",
+  logo: "https://www.nomadlifexp.com/images/yoga-mind-body-awareness.jpg",
+  description:
+    "NomadLifeXP is a practical personal development platform for building discipline, fitness, yoga, mindset, and daily habits for intentional living.",
   sameAs: [
     "https://nomadlifexp.substack.com/",
     "https://www.linkedin.com/company/nomadlifexp",

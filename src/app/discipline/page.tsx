@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+﻿import { permanentRedirect } from "next/navigation";
 
 export default function DisciplineRedirect() {
-  redirect("/blog/category/discipline");
+  permanentRedirect("/blog/category/discipline");
 }

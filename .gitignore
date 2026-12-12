@@ -116,3 +116,5 @@ pillar-hero-backup-*/
 
 _archive-backups/
 *.bak-*
+
+check-seo.ps1

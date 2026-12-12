@@ -23,7 +23,7 @@ export const metadata: Metadata = {
                 url: "https://www.nomadlifexp.com/images/about/about-hero.png",
                 width: 1920,
                 height: 1080,
-                alt: "NomadLifeXP - The Human Evolution Framework",
+                alt: "NomadLifeXP — The Human Evolution Framework",
             },
             {
                 url: "https://www.nomadlifexp.com/images/about/subrata-roy-founder-nomadlifexp.webp",
@@ -39,7 +39,7 @@ const fourSystems = [
         title: "DISCIPLINE",
         description: "Develop consistency, self-control, structured habits, and personal responsibility.",
         outcome: "Become someone who follows through.",
-        href: "/blog/category/discipline",
+        href: "/discipline",
         cta: "Explore Discipline ->",
     },
     {
@@ -47,7 +47,7 @@ const fourSystems = [
         title: "FITNESS",
         description: "Build strength, endurance, mobility, energy, and physical capability.",
         outcome: "Build a stronger body and stronger life.",
-        href: "/blog/category/fitness",
+        href: "/fitness",
         cta: "Explore Fitness ->",
     },
     {
@@ -63,7 +63,7 @@ const fourSystems = [
         title: "MINDSET",
         description: "Strengthen focus, mental clarity, emotional resilience, and decision-making.",
         outcome: "Think clearly. Act intentionally.",
-        href: "/blog/category/mindset",
+        href: "/mindset",
         cta: "Explore Mindset ->",
     },
 ];
@@ -664,7 +664,7 @@ export default function AboutPage() {
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-left pt-2">
                         <Link
-                            href="/blog/category/discipline"
+                            href="/discipline"
                             className="border border-neutral-800 bg-black p-4 hover:border-cyan-400 transition-colors duration-200 space-y-1"
                         >
                             <span className="text-[11px] font-bold uppercase tracking-wider text-cyan-400 block">

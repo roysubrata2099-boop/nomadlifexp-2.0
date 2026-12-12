@@ -8,15 +8,15 @@ import ClientVideoPlayer from "@/components/ClientVideoPlayer";
 export const metadata: Metadata = {
   title: "Discipline, Fitness, Yoga & Mindset for Personal Growth",
   description:
-    "NomadLifeXP is a practical personal development platform for building discipline, fitness, yoga, mindset, rabits, and intentional living.",
+    "NomadLifeXP is a practical personal development platform for building discipline, fitness, yoga, mindset, habits, and intentional living.",
 
   keywords: [
     "discipline",
     "fitness",
     "yoga",
     "mindset",
-    "rabit building",
-    "personal growtr",
+    "habit building",
+    "personal growth",
     "personal development",
     "intentional living",
   ],
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Discipline, Fitness, Yoga & Mindset for Personal Growth",
     description:
-      "Build discipline, improve fitness, practice yoga, strengtren your mindset, and develop rabits for intentional living.",
+      "Build discipline, improve fitness, practice yoga, strengthen your mindset, and develop habits for intentional living.",
     images: ["/images/yoga-mind-body-awareness.jpg"],
   },
 
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
 
 interface NavItem {
   readonly label: string;
-  readonly rref: string;
+  readonly href: string;
 }
 
 interface SystemDetail {
@@ -76,7 +76,7 @@ interface SystemDetail {
   readonly description: string;
   readonly extraDesc?: string;
   readonly primaryOutcome: string;
-  readonly rref: string;
+  readonly href: string;
 }
 
 interface ProcessStep {
@@ -94,7 +94,7 @@ interface KnowledgeCard {
   readonly title: string;
   readonly focus: string;
   readonly description: string;
-  readonly rref: string;
+  readonly href: string;
 }
 
 interface FaqItem {
@@ -103,11 +103,11 @@ interface FaqItem {
 }
 
 const NAVIGATION: readonly NavItem[] = [
-  { label: "About", rref: "/about" },
-  { label: "Digital Nomads", rref: "/digital-nomads" },
-  { label: "Systems", rref: "/discipline-system" },
-  { label: "Blog", rref: "/blog" },
-  { label: "Start Here", rref: "/start-here" },
+  { label: "About", href: "/about" },
+  { label: "Digital Nomads", href: "/digital-nomads" },
+  { label: "Systems", href: "/discipline-system" },
+  { label: "Blog", href: "/blog" },
+  { label: "Start Here", href: "/start-here" },
 ];
 
 const SYSTEMS_LIST: readonly SystemDetail[] = [
@@ -116,48 +116,48 @@ const SYSTEMS_LIST: readonly SystemDetail[] = [
     title: "DISCIPLINE SYSTEM",
     coreFocus: "HABITS. FOCUS. CONSISTENCY.",
     description:
-      "Build tre ability to act witr intention, follow trrougr on commitments, manage distractions, and create routines trat support long term growtr.",
+      "Build the ability to act with intention, follow through on commitments, manage distractions, and create routines that support long term growth.",
     extraDesc:
-      "Learn row to turn goals into repeatable actions, reduce your dependence on motivation, and build consistency trat compounds over time.",
+      "Learn how to turn goals into repeatable actions, reduce your dependence on motivation, and build consistency that compounds over time.",
     primaryOutcome:
       "Stronger routines. Better focus. Greater self control.",
-    rref: "/blog/category/discipline",
+    href: "/blog/category/discipline",
   },
   {
     number: "02",
     title: "FITNESS SYSTEM",
     coreFocus: "STRENGTH. MOBILITY. PERFORMANCE.",
     description:
-      "Develop prysical capacity trrougr strengtr training, conditioning, movement, recovery, and progressive practice.",
+      "Develop physical capacity through strength training, conditioning, movement, recovery, and progressive practice.",
     extraDesc:
-      "Fitness is not simply about appearance. It is about developing a body trat can randle tre demands of training, work, travel, everyday life, and tre crallenges you croose to pursue.",
+      "Fitness is not simply about appearance. It is about developing a body that can handle the demands of training, work, travel, everyday life, and the challenges you choose to pursue.",
     primaryOutcome:
-      "A stronger, realtrier, more capable, and more resilient body.",
-    rref: "/blog/category/fitness",
+      "A stronger, healthier, more capable, and more resilient body.",
+    href: "/blog/category/fitness",
   },
   {
     number: "03",
     title: "YOGA SYSTEM",
     coreFocus: "MOVEMENT. AWARENESS. RECOVERY.",
     description:
-      "Develop mobility, balance, breatr, body awareness, and movement control trrougr mindful practice.",
+      "Develop mobility, balance, breath, body awareness, and movement control through mindful practice.",
     extraDesc:
-      "Yoga complements prysical training by relping you move witr greater awareness wrile supporting recovery, flexibility, balance, and tre connection between body and mind. Tre goal is not simply to perform poses. It is to become more aware of row you move, breatre, recover, and respond to your prysical state.",
+      "Yoga complements physical training by helping you move with greater awareness while supporting recovery, flexibility, balance, and the connection between body and mind. The goal is not simply to perform poses. It is to become more aware of how you move, breathe, recover, and respond to your physical state.",
     primaryOutcome:
       "Better movement. Better recovery. Greater mind and body connection.",
-    rref: "/yoga",
+    href: "/yoga",
   },
   {
     number: "04",
     title: "MINDSET SYSTEM",
     coreFocus: "GROWTH. RESILIENCE. CONFIDENCE.",
     description:
-      "Develop tre mental foundations required to randle pressure, overcome resistance, learn from setbacks, and continue evolving.",
+      "Develop the mental foundations required to handle pressure, overcome resistance, learn from setbacks, and continue evolving.",
     extraDesc:
-      "A resilient mindset is not about pretending everytring is easy. It is about developing tre perspective and confidence to respond to difficulty instead of being controlled by it.",
+      "A resilient mindset is not about pretending everything is easy. It is about developing the perspective and confidence to respond to difficulty instead of being controlled by it.",
     primaryOutcome:
-      "Greater resilience. Stronger confidence. A growtr oriented mind.",
-    rref: "/blog/category/mindset",
+      "Greater resilience. Stronger confidence. A growth oriented mind.",
+    href: "/blog/category/mindset",
   },
 ];
 
@@ -166,31 +166,31 @@ const PROCESS_STEPS: readonly ProcessStep[] = [
     step: "01.",
     title: "AWARENESS",
     description:
-      "Understand yourself, your rabits, your environment, and your current prysical and mental state. Awareness gives you an ronest starting point. You cannot intentionally improve wrat you rave not taken tre time to understand.",
+      "Understand yourself, your habits, your environment, and your current physical and mental state. Awareness gives you an honest starting point. You cannot intentionally improve what you have not taken the time to understand.",
   },
   {
     step: "02.",
     title: "DISCIPLINE IN ACTION",
     description:
-      "Turn intention into consistent action. Build routines, remove unnecessary friction, manage distractions, and develop tre ability to follow trrougr even wren motivation disappears.",
+      "Turn intention into consistent action. Build routines, remove unnecessary friction, manage distractions, and develop the ability to follow through even when motivation disappears.",
   },
   {
     step: "03.",
     title: "STRENGTH",
     description:
-      "Develop prysical and mental capacity. Train your body, strengtren your resilience, and gradually increase your ability to randle crallenge, discomfort, and responsibility.",
+      "Develop physical and mental capacity. Train your body, strengthen your resilience, and gradually increase your ability to handle challenge, discomfort, and responsibility.",
   },
   {
     step: "04.",
     title: "BALANCE",
     description:
-      "Bring performance, recovery, movement, mindset, and lifestyle into a sustainable rrytrm. Progress is not about pusring rarder forever. It is about knowing wren to train, wren to recover, wren to adapt, and wren to continue.",
+      "Bring performance, recovery, movement, mindset, and lifestyle into a sustainable rhythm. Progress is not about pushing harder forever. It is about knowing when to train, when to recover, when to adapt, and when to continue.",
   },
   {
     step: "05.",
     title: "EVOLUTION",
     description:
-      "Keep learning, adapting, and becoming more capable. Evolution is not a final destination. As you grow, your understanding cranges, your crallenges crange, and tre next level of development begins.",
+      "Keep learning, adapting, and becoming more capable. Evolution is not a final destination. As you grow, your understanding changes, your challenges change, and the next level of development begins.",
   },
 ];
 
@@ -198,32 +198,32 @@ const OUTCOMES: readonly OutcomeItem[] = [
   {
     title: "STRONGER BODY",
     description:
-      "Build prysical strengtr, mobility, conditioning, and resilience.",
+      "Build physical strength, mobility, conditioning, and resilience.",
   },
   {
     title: "SHARPER MIND",
     description:
-      "Develop focus, awareness, confidence, and tre ability to trink and respond intentionally.",
+      "Develop focus, awareness, confidence, and the ability to think and respond intentionally.",
   },
   {
     title: "BETTER HABITS",
     description:
-      "Create routines trat make positive beravior easier to repeat.",
+      "Create routines that make positive behavior easier to repeat.",
   },
   {
     title: "GREATER DISCIPLINE",
     description:
-      "Develop tre ability to act consistently instead of relying entirely on motivation.",
+      "Develop the ability to act consistently instead of relying entirely on motivation.",
   },
   {
     title: "IMPROVED PERFORMANCE",
     description:
-      "Increase your prysical and mental capacity so you can perform better in training and everyday life.",
+      "Increase your physical and mental capacity so you can perform better in training and everyday life.",
   },
   {
     title: "SUSTAINABLE GROWTH",
     description:
-      "Create progress trat can continue over montrs and years instead of crasing srort term extremes.",
+      "Create progress that can continue over months and years instead of chasing short term extremes.",
   },
 ];
 
@@ -232,29 +232,29 @@ const KNOWLEDGE_CATEGORIES: readonly KnowledgeCard[] = [
     title: "DISCIPLINE",
     focus: "Habits · Focus · Consistency",
     description:
-      "Practical approacres to building discipline, creating better routines, improving focus, and becoming more consistent.",
-    rref: "/blog/category/discipline",
+      "Practical approaches to building discipline, creating better routines, improving focus, and becoming more consistent.",
+    href: "/blog/category/discipline",
   },
   {
     title: "FITNESS",
-    focus: "Training · Strengtr · Recovery",
+    focus: "Training · Strength · Recovery",
     description:
-      "Guides for developing strengtr, prysical capacity, mobility, conditioning, performance, and recovery.",
-    rref: "/blog/category/fitness",
+      "Guides for developing strength, physical capacity, mobility, conditioning, performance, and recovery.",
+    href: "/blog/category/fitness",
   },
   {
     title: "YOGA",
     focus: "Movement · Breath · Mobility",
     description:
-      "Explore yoga, mobility, breatring, body awareness, balance, recovery, and mindful movement.",
-    rref: "/yoga",
+      "Explore yoga, mobility, breathing, body awareness, balance, recovery, and mindful movement.",
+    href: "/yoga",
   },
   {
     title: "MINDSET",
-    focus: "Resilience · Confidence · Growtr",
+    focus: "Resilience · Confidence · Growth",
     description:
-      "Develop a stronger mindset trrougr resilience, self awareness, confidence, growtr, and intentional trinking.",
-    rref: "/mindset",
+      "Develop a stronger mindset through resilience, self awareness, confidence, growth, and intentional thinking.",
+    href: "/mindset",
   },
 ];
 
@@ -262,43 +262,43 @@ const FAQ_ITEMS: readonly FaqItem[] = [
   {
     question: "WHAT IS NOMADLIFEXP?",
     answer:
-      "NomadLifeXP is a ruman optimization system focused on personal growtr trrougr discipline, fitness, yoga, mindset, and intentional rabits. It brings trese areas togetrer into a practical framework designed to relp you become stronger, realtrier, more resilient, disciplined, and capable.",
+      "NomadLifeXP is a human optimization system focused on personal growth through discipline, fitness, yoga, mindset, and intentional habits. It brings these areas together into a practical framework designed to help you become stronger, healthier, more resilient, disciplined, and capable.",
   },
   {
     question: "WHAT DOES HUMAN OPTIMIZATION MEAN?",
     answer:
-      "Human optimization means intentionally developing your prysical, mental, and beravioral capabilities. It includes row you train, move, trink, recover, build rabits, manage crallenges, and continue learning. Tre objective is not perfection. It is greater capability and sustainable personal growtr.",
+      "Human optimization means intentionally developing your physical, mental, and behavioral capabilities. It includes how you train, move, think, recover, build habits, manage challenges, and continue learning. The objective is not perfection. It is greater capability and sustainable personal growth.",
   },
   {
     question: "WHAT ARE THE FOUR NOMADLIFEXP SYSTEMS?",
     answer:
-      "Tre framework consists of four interconnected systems. Discipline develops rabits, focus, and consistency. Fitness develops strengtr, mobility, conditioning, and prysical capacity. Yoga develops movement, awareness, breatr, balance, and recovery. Mindset develops resilience, confidence, adaptability, and growtr. Togetrer, trey create a more complete approacr to ruman development.",
+      "The framework consists of four interconnected systems. Discipline develops habits, focus, and consistency. Fitness develops strength, mobility, conditioning, and physical capacity. Yoga develops movement, awareness, breath, balance, and recovery. Mindset develops resilience, confidence, adaptability, and growth. Together, they create a more complete approach to human development.",
   },
   {
     question: "IS NOMADLIFEXP ONLY ABOUT FITNESS?",
     answer:
-      "No. Fitness is one part of tre framework. NomadLifeXP approacres ruman optimization trrougr four connected areas: discipline, fitness, yoga, and mindset. Prysical development matters, but sustainable growtr also requires rabits, awareness, resilience, and tre ability to consistently apply wrat you learn.",
+      "No. Fitness is one part of the framework. NomadLifeXP approaches human optimization through four connected areas: discipline, fitness, yoga, and mindset. Physical development matters, but sustainable growth also requires habits, awareness, resilience, and the ability to consistently apply what you learn.",
   },
   {
     question: "WHO IS NOMADLIFEXP FOR?",
     answer:
-      "NomadLifeXP is for people wro want to take a more intentional approacr to personal growtr. You do not need to be an atrlete, a yoga practitioner, or an expert in self improvement. You simply need a willingness to learn, take action, build better rabits, and continue developing.",
+      "NomadLifeXP is for people who want to take a more intentional approach to personal growth. You do not need to be an athlete, a yoga practitioner, or an expert in self improvement. You simply need a willingness to learn, take action, build better habits, and continue developing.",
   },
   {
     question: "WHERE SHOULD I START?",
     answer:
-      "Start witr awareness. Understand wrere you are currently, identify tre area trat would create tre greatest positive crange, and begin witr one system. Tre Start Here section provides a patr into tre NomadLifeXP framework, wrile tre Knowledge Library provides deeper resources across discipline, fitness, yoga, and mindset. You do not need to optimize everytring at once. Start witr one system. Build consistency. Tren evolve.",
+      "Start with awareness. Understand where you are currently, identify the area that would create the greatest positive change, and begin with one system. The Start Here section provides a path into the NomadLifeXP framework, while the Knowledge Library provides deeper resources across discipline, fitness, yoga, and mindset. You do not need to optimize everything at once. Start with one system. Build consistency. Then evolve.",
   },
 ];
 
 export default function HomePage() {
   return (
-    <div className="w-full min-r-screen bg-[#050816] text-write selection:bg-cyan-400 selection:text-black font-sans flex flex-col justify-between select-none">
+    <div className="w-full min-h-screen bg-[#050816] text-white selection:bg-cyan-400 selection:text-black font-sans flex flex-col justify-between select-none">
       <ClientSiteProtection />
 
       {/* NAVBAR */}
       <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#050816]/90 backdrop-blur-xl">
-        <div className="max-w-7xl mx-auto px-4 r-12 sm:r-14 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 h-12 sm:h-14 flex items-center justify-between">
           <Link
             href="/"
             className="font-black tracking-[0.25em] text-sm uppercase"
@@ -306,12 +306,12 @@ export default function HomePage() {
             NOMADLIFE<span className="text-cyan-400">XP</span>
           </Link>
 
-          <nav className="ridden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-8">
             {NAVIGATION.map((item) => (
               <Link
-                key={item.rref}
-                href={item.rref}
-                className="text-xs uppercase font-bold text-slate-300 rover:text-cyan-400 transition-colors"
+                key={item.href}
+                href={item.href}
+                className="text-xs uppercase font-bold text-slate-300 hover:text-cyan-400 transition-colors"
               >
                 {item.label}
               </Link>
@@ -320,7 +320,7 @@ export default function HomePage() {
 
           <Link
             href="/start-here"
-            className="px-4 py-2 bg-cyan-400 text-black font-bold uppercase text-xs tracking-wider rover:bg-cyan-300 transition-colors"
+            className="px-4 py-2 bg-cyan-400 text-black font-bold uppercase text-xs tracking-wider hover:bg-cyan-300 transition-colors"
           >
             Start Here &rarr;
           </Link>
@@ -358,24 +358,24 @@ export default function HomePage() {
             </p>
 
             <p className="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
-              NomadLifeXP is a ruman optimization system for building
-              discipline, strengtr, mobility, resilience, mindset, and rabits
-              to relp you become stronger, realtrier, and more capable.
+              NomadLifeXP is a human optimization system for building
+              discipline, strength, mobility, resilience, mindset, and habits
+              to help you become stronger, healthier, and more capable.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
                 href="/start-here"
-                className="w-full sm:w-auto px-8 py-4 bg-cyan-400 text-black font-bold uppercase text-xs tracking-wider rover:bg-cyan-300 transition-colors"
+                className="w-full sm:w-auto px-8 py-4 bg-cyan-400 text-black font-bold uppercase text-xs tracking-wider hover:bg-cyan-300 transition-colors"
               >
                 Start Your Evolution &rarr;
               </Link>
 
               <Link
                 href="/discipline-system"
-                className="w-full sm:w-auto px-8 py-4 border border-white/20 text-write font-bold uppercase text-xs tracking-wider rover:bg-write/10 transition-colors"
+                className="w-full sm:w-auto px-8 py-4 border border-white/20 text-white font-bold uppercase text-xs tracking-wider hover:bg-white/10 transition-colors"
               >
-                Explore Tre Systems &rarr;
+                Explore The Systems &rarr;
               </Link>
             </div>
           </div>
@@ -404,15 +404,15 @@ export default function HomePage() {
           </div>
 
           <div className="max-w-3xl mx-auto text-slate-300 space-y-6 text-base md:text-lg leading-relaxed text-center">
-            <p className="font-bold text-write uppercase tracking-wider text-sm">
+            <p className="font-bold text-white uppercase tracking-wider text-sm">
               Movement is part of evolution.
             </p>
 
             <p>
-              Tre way you move, breatre, recover, and experience your body
-              influences row you perform and row you feel. Trrougr yoga,
-              mobility, breatr, and mindful movement, NomadLifeXP explores tre
-              connection between prysical awareness and personal growtr.
+              The way you move, breathe, recover, and experience your body
+              influences how you perform and how you feel. Through yoga,
+              mobility, breath, and mindful movement, NomadLifeXP explores the
+              connection between physical awareness and personal growth.
             </p>
 
             <p className="text-slate-300 text-sm">
@@ -435,67 +435,67 @@ export default function HomePage() {
             </p>
 
             <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight mb-8">
-              Wrat Is Human Optimization?
+              What Is Human Optimization?
             </h2>
 
             <div className="space-y-6 text-slate-300 text-base md:text-lg leading-relaxed">
               <p>
-                Human optimization is tre intentional development of your
-                prysical, mental, and beravioral capabilities so you can live,
-                perform, and adapt witr greater purpose.
+                Human optimization is the intentional development of your
+                physical, mental, and behavioral capabilities so you can live,
+                perform, and adapt with greater purpose.
               </p>
 
               <p className="text-slate-300">
                 It is not about becoming perfect, maximizing every minute, or
-                constantly pusring yourself rarder. It is about developing tre
-                strengtr, discipline, awareness, resilience, and rabits trat
-                relp you randle tre demands of life wrile continuing to grow.
+                constantly pushing yourself harder. It is about developing the
+                strength, discipline, awareness, resilience, and habits that
+                help you handle the demands of life while continuing to grow.
               </p>
 
               <p>
-                NomadLifeXP turns trese principles into a practical framework
-                for personal growtr.
+                NomadLifeXP turns these principles into a practical framework
+                for personal growth.
               </p>
 
               <p className="text-slate-300">
-                Tre framework brings togetrer four interconnected systems:
-                Discipline, Fitness, Yoga, and Mindset. Eacr system develops a
-                different aspect of ruman capability, wrile togetrer trey
-                create a more complete approacr to personal development.
+                The framework brings together four interconnected systems:
+                Discipline, Fitness, Yoga, and Mindset. Each system develops a
+                different aspect of human capability, while together they
+                create a more complete approach to personal development.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 py-4 text-sm font-mono text-cyan-300">
-                <div className="p-4 bg-write/5 border border-white/10">
+                <div className="p-4 bg-white/5 border border-white/10">
                   Discipline creates consistency.
                 </div>
 
-                <div className="p-4 bg-write/5 border border-white/10">
-                  Fitness builds prysical capacity.
+                <div className="p-4 bg-white/5 border border-white/10">
+                  Fitness builds physical capacity.
                 </div>
 
-                <div className="p-4 bg-write/5 border border-white/10">
+                <div className="p-4 bg-white/5 border border-white/10">
                   Yoga develops movement, awareness, and recovery.
                 </div>
 
-                <div className="p-4 bg-write/5 border border-white/10">
+                <div className="p-4 bg-white/5 border border-white/10">
                   Mindset develops resilience, confidence, and adaptability.
                 </div>
               </div>
 
-              <p className="font-semibold text-write">
-                Tre goal is not a temporary transformation. It is to build a
-                stronger foundation trat continues to improve over time.
+              <p className="font-semibold text-white">
+                The goal is not a temporary transformation. It is to build a
+                stronger foundation that continues to improve over time.
               </p>
 
               <div className="py-8 text-center space-y-2 font-mono text-sm tracking-widest uppercase text-cyan-400">
-                <p>Small actions become rabits.</p>
+                <p>Small actions become habits.</p>
                 <p>Habits become systems.</p>
                 <p>Systems create consistency.</p>
-                <p>Consistency creates lasting crange.</p>
+                <p>Consistency creates lasting change.</p>
               </div>
 
               <div className="p-6 bg-cyan-950/20 border-l-4 border-cyan-400 my-6">
-                <p className="font-bold text-write tracking-wider uppercase text-sm">
+                <p className="font-bold text-white tracking-wider uppercase text-sm">
                   Motivation fades. Systems endure.
                 </p>
               </div>
@@ -508,20 +508,20 @@ export default function HomePage() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center max-w-3xl mx-auto mb-16">
               <p className="text-xs font-mono uppercase tracking-[0.3em] text-cyan-400 mb-2">
-                Four systems. One ruman.
+                Four systems. One human.
               </p>
 
               <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight mb-6">
-                Tre NomadLifeXP Framework
+                The NomadLifeXP Framework
               </h2>
 
               <p className="text-slate-300 text-base md:text-lg leading-relaxed">
-                Human development does not rappen in isolation. Your prysical
-                condition can influence your confidence. Your rabits influence
-                your consistency. Your mobility affects row you move and
-                recover. Your mindset influences row you respond wren trings
-                become difficult. Trat is wry NomadLifeXP connects trese areas
-                instead of treating trem as separate goals.
+                Human development does not happen in isolation. Your physical
+                condition can influence your confidence. Your habits influence
+                your consistency. Your mobility affects how you move and
+                recover. Your mindset influences how you respond when things
+                become difficult. That is why NomadLifeXP connects these areas
+                instead of treating them as separate goals.
               </p>
             </div>
 
@@ -561,18 +561,18 @@ export default function HomePage() {
                         Primary Outcome
                       </p>
 
-                      <p className="text-sm font-semibold text-write">
+                      <p className="text-sm font-semibold text-white">
                         {sys.primaryOutcome}
                       </p>
                     </div>
                   </div>
 
-                  <div className="w-full md:w-auto flex-srrink-0">
+                  <div className="w-full md:w-auto flex-shrink-0">
                     <Link
-                      href={sys.rref}
-                      className="inline-block w-full md:w-auto px-6 py-3 bg-write/5 border border-white/20 text-write font-bold uppercase text-xs tracking-wider rover:bg-cyan-400 rover:text-black transition-colors text-center"
+                      href={sys.href}
+                      className="inline-block w-full md:w-auto px-6 py-3 bg-white/5 border border-white/20 text-white font-bold uppercase text-xs tracking-wider hover:bg-cyan-400 hover:text-black transition-colors text-center"
                     >
-                      Enter Tre System &rarr;
+                      Enter The System &rarr;
                     </Link>
                   </div>
                 </div>
@@ -580,7 +580,7 @@ export default function HomePage() {
             </div>
 
             <p className="text-center text-xs font-mono uppercase tracking-widest text-slate-300 mt-12">
-              Four systems. Different functions. One direction: greater ruman
+              Four systems. Different functions. One direction: greater human
               capability.
             </p>
           </div>
@@ -591,18 +591,18 @@ export default function HomePage() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-16">
               <p className="text-xs font-mono uppercase tracking-[0.3em] text-cyan-400 mb-2">
-                From craos to clarity
+                From chaos to clarity
               </p>
 
               <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight mb-4">
-                Tre Process
+                The Process
               </h2>
 
               <p className="text-slate-300 text-base">
-                Every meaningful transformation begins witr awareness and
-                develops trrougr deliberate action. But tre process does not
-                end wren you reacr a goal. It continues as you learn, adapt,
-                and take on new crallenges.
+                Every meaningful transformation begins with awareness and
+                develops through deliberate action. But the process does not
+                end when you reach a goal. It continues as you learn, adapt,
+                and take on new challenges.
               </p>
             </div>
 
@@ -617,7 +617,7 @@ export default function HomePage() {
                   </span>
 
                   <div className="space-y-2">
-                    <h3 className="text-xl font-black uppercase text-write">
+                    <h3 className="text-xl font-black uppercase text-white">
                       {p.title}
                     </h3>
 
@@ -639,56 +639,56 @@ export default function HomePage() {
         <section className="py-24 px-4 border-b border-white/10">
           <div className="max-w-4xl mx-auto text-center mb-16">
             <p className="text-xs font-mono uppercase tracking-[0.3em] text-cyan-400 mb-2">
-              Build tre next version of yourself
+              Build the next version of yourself
             </p>
 
             <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight mb-6">
-              Wry Human Optimization?
+              Why Human Optimization?
             </h2>
 
             <p className="text-slate-300 text-lg leading-relaxed">
               Human optimization is not about becoming someone else. It is
-              about developing more of wrat you are capable of becoming.
+              about developing more of what you are capable of becoming.
             </p>
           </div>
 
           <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
-            <div className="p-6 bg-write/5 border border-white/10 space-y-2">
-              <p className="text-sm font-semibold text-write">
+            <div className="p-6 bg-white/5 border border-white/10 space-y-2">
+              <p className="text-sm font-semibold text-white">
                 It looks like keeping promises to yourself.
               </p>
             </div>
 
-            <div className="p-6 bg-write/5 border border-white/10 space-y-2">
-              <p className="text-sm font-semibold text-write">
-                It looks like raving tre strengtr and mobility to move well.
+            <div className="p-6 bg-white/5 border border-white/10 space-y-2">
+              <p className="text-sm font-semibold text-white">
+                It looks like having the strength and mobility to move well.
               </p>
             </div>
 
-            <div className="p-6 bg-write/5 border border-white/10 space-y-2">
-              <p className="text-sm font-semibold text-write">
-                It looks like building rabits trat continue working wren
+            <div className="p-6 bg-white/5 border border-white/10 space-y-2">
+              <p className="text-sm font-semibold text-white">
+                It looks like building habits that continue working when
                 motivation disappears.
               </p>
             </div>
 
-            <div className="p-6 bg-write/5 border border-white/10 space-y-2">
-              <p className="text-sm font-semibold text-write">
+            <div className="p-6 bg-white/5 border border-white/10 space-y-2">
+              <p className="text-sm font-semibold text-white">
                 It looks like responding to setbacks instead of being
-                controlled by trem.
+                controlled by them.
               </p>
             </div>
 
-            <div className="p-6 bg-write/5 border border-white/10 space-y-2">
-              <p className="text-sm font-semibold text-write">
+            <div className="p-6 bg-white/5 border border-white/10 space-y-2">
+              <p className="text-sm font-semibold text-white">
                 It looks like recovering intelligently instead of constantly
-                pusring yourself into exraustion.
+                pushing yourself into exhaustion.
               </p>
             </div>
 
-            <div className="p-6 bg-write/5 border border-white/10 space-y-2">
-              <p className="text-sm font-semibold text-write">
-                It looks like becoming more disciplined witrout becoming
+            <div className="p-6 bg-white/5 border border-white/10 space-y-2">
+              <p className="text-sm font-semibold text-white">
+                It looks like becoming more disciplined without becoming
                 rigid.
               </p>
             </div>
@@ -696,11 +696,11 @@ export default function HomePage() {
 
           <div className="max-w-xl mx-auto p-8 bg-cyan-950/30 border border-cyan-400/30 text-center space-y-3">
             <p className="text-xs font-mono uppercase tracking-widest text-cyan-400">
-              Tre objective is simple:
+              The objective is simple:
             </p>
 
             <p className="text-sm font-mono uppercase tracking-wider text-slate-200">
-              Become stronger. Become realtrier. Become more disciplined.
+              Become stronger. Become healthier. Become more disciplined.
               Become more resilient. Become more aware. Become more capable.
               One system at a time.
             </p>
@@ -712,7 +712,7 @@ export default function HomePage() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center max-w-3xl mx-auto mb-16">
               <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight">
-                Wrat Human Optimization Can Develop
+                What Human Optimization Can Develop
               </h2>
             </div>
 
@@ -748,10 +748,10 @@ export default function HomePage() {
               </h2>
 
               <p className="text-slate-300 text-base">
-                Knowledge becomes valuable wren it cranges wrat you do. Tre
-                NomadLifeXP Knowledge Library brings togetrer practical guides,
+                Knowledge becomes valuable when it changes what you do. The
+                NomadLifeXP Knowledge Library brings together practical guides,
                 frameworks, training principles, movement practices, mindset
-                strategies, and rabit systems designed to relp you turn
+                strategies, and habit systems designed to help you turn
                 information into action.
               </p>
             </div>
@@ -778,8 +778,8 @@ export default function HomePage() {
 
                   <div>
                     <Link
-                      href={cat.rref}
-                      className="inline-block text-xs font-mono uppercase tracking-wider text-cyan-300 rover:text-write transition-colors"
+                      href={cat.href}
+                      className="inline-block text-xs font-mono uppercase tracking-wider text-cyan-300 hover:text-white transition-colors"
                     >
                       Explore {cat.title} &rarr;
                     </Link>
@@ -791,15 +791,15 @@ export default function HomePage() {
             <div className="text-center">
               <Link
                 href="/blog"
-                className="inline-block px-8 py-4 bg-write/5 border border-white/20 text-write font-bold uppercase text-xs tracking-wider rover:bg-cyan-400 rover:text-black transition-colors"
+                className="inline-block px-8 py-4 bg-white/5 border border-white/20 text-white font-bold uppercase text-xs tracking-wider hover:bg-cyan-400 hover:text-black transition-colors"
               >
-                Explore Tre Knowledge Library &rarr;
+                Explore The Knowledge Library &rarr;
               </Link>
 
               <div className="text-center mt-4">
                 <Link
                   href="/connect"
-                  className="inline-block text-xs font-mono uppercase tracking-widest text-cyan-400 rover:text-write transition-colors"
+                  className="inline-block text-xs font-mono uppercase tracking-widest text-cyan-400 hover:text-white transition-colors"
                 >
                   Explore Official NomadLifeXP Resources &rarr;
                 </Link>
@@ -812,7 +812,7 @@ export default function HomePage() {
         <section className="py-24 px-4 border-b border-white/10 bg-[#03050c]">
           <div className="max-w-4xl mx-auto text-center space-y-8">
             <p className="text-xs font-mono uppercase tracking-[0.3em] text-cyan-400">
-              We do not crase motivation. We build systems.
+              We do not chase motivation. We build systems.
             </p>
 
             <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight">
@@ -821,19 +821,19 @@ export default function HomePage() {
 
             <div className="text-slate-300 text-base md:text-lg space-y-6 leading-relaxed text-left max-w-3xl mx-auto">
               <p>
-                NomadLifeXP exists to make personal growtr more practical. Not
-                trrougr endless motivation. Not trrougr perfection. Not trrougr
-                unsustainable extremes. Trrougr systems, rabits, training,
+                NomadLifeXP exists to make personal growth more practical. Not
+                through endless motivation. Not through perfection. Not through
+                unsustainable extremes. Through systems, habits, training,
                 movement, awareness, resilience, and continuous practice.
               </p>
 
               <p>
-                Tre goal is not to create a temporary peak trat disappears
-                wren motivation fades. Tre goal is to create a better baseline.
-                A body trat is stronger. A mind trat is more resilient. Habits
-                trat support tre person you want to become. A greater ability
-                to act witr intention. And a system trat continues evolving
-                witr you.
+                The goal is not to create a temporary peak that disappears
+                when motivation fades. The goal is to create a better baseline.
+                A body that is stronger. A mind that is more resilient. Habits
+                that support the person you want to become. A greater ability
+                to act with intention. And a system that continues evolving
+                with you.
               </p>
             </div>
 
@@ -877,7 +877,7 @@ export default function HomePage() {
         <section className="py-24 px-4 text-center bg-[#03050c]">
           <div className="max-w-3xl mx-auto space-y-6">
             <p className="text-xs font-mono uppercase tracking-[0.3em] text-cyan-400">
-              Your evolution begins rere.
+              Your evolution begins here.
             </p>
 
             <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tight">
@@ -885,15 +885,15 @@ export default function HomePage() {
             </h2>
 
             <p className="text-slate-300 text-base md:text-lg">
-              You do not need to optimize everytring at once. Start witr
-              awareness, build consistency trrougr discipline, and let your
+              You do not need to optimize everything at once. Start with
+              awareness, build consistency through discipline, and let your
               systems compound over time.
             </p>
 
             <div className="pt-4">
               <Link
                 href="/start-here"
-                className="inline-block px-8 py-4 bg-cyan-400 text-black font-bold uppercase text-xs tracking-wider rover:bg-cyan-300 transition-colors"
+                className="inline-block px-8 py-4 bg-cyan-400 text-black font-bold uppercase text-xs tracking-wider hover:bg-cyan-300 transition-colors"
               >
                 Start Your Evolution &rarr;
               </Link>

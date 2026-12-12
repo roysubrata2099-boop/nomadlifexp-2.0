@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { officialProfiles } from "../data/officialProfiles";
 
 export default function Footer() {
@@ -15,10 +15,10 @@ export default function Footer() {
     ];
 
     const pillars = [
-        { name: "Discipline", href: "/blog/category/discipline" },
-        { name: "Fitness", href: "/blog/category/fitness" },
+        { name: "Discipline", href: "/discipline" },
+        { name: "Fitness", href: "/fitness" },
         { name: "Yoga", href: "/yoga" },
-        { name: "Mindset", href: "/blog/category/mindset" },
+        { name: "Mindset", href: "/mindset" },
     ];
 
     return (

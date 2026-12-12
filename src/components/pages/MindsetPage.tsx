@@ -68,7 +68,7 @@ export const metadata: Metadata = {
 
     openGraph: {
         type: "website",
-        url: "https://www.nomadlifexp.com/blog/category/mindset",
+        url: "https://www.nomadlifexp.com/mindset",
         title:
             "Mindset & Mental Resilience | Focus, Clarity & Growth | NomadLifeXP",
         description:
@@ -250,10 +250,10 @@ export default function MindsetPage() {
                 "@type": "CollectionPage",
 
                 "@id":
-                    "https://www.nomadlifexp.com/blog/category/mindset#webpage",
+                    "https://www.nomadlifexp.com/mindset#webpage",
 
                 url:
-                    "https://www.nomadlifexp.com/blog/category/mindset",
+                    "https://www.nomadlifexp.com/mindset",
 
                 name:
                     "Mindset & Mental Resilience | NomadLifeXP",
@@ -318,7 +318,7 @@ export default function MindsetPage() {
                 "@type": "BreadcrumbList",
 
                 "@id":
-                    "https://www.nomadlifexp.com/blog/category/mindset#breadcrumb",
+                    "https://www.nomadlifexp.com/mindset#breadcrumb",
 
                 itemListElement: [
                     {
@@ -340,7 +340,7 @@ export default function MindsetPage() {
                         name: "Mindset",
 
                         item:
-                            "https://www.nomadlifexp.com/blog/category/mindset",
+                            "https://www.nomadlifexp.com/mindset",
                     },
                 ],
             },
@@ -1263,7 +1263,7 @@ export default function MindsetPage() {
 
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
                         <Link
-                            href="/blog/category/mindset"
+                            href="/mindset"
                             className="inline-block bg-cyan-500 text-black font-mono text-xs uppercase tracking-[0.3em] px-8 py-4 font-bold hover:bg-cyan-400 transition-colors"
                         >
                             EXPLORE MINDSET SYSTEM &rarr;

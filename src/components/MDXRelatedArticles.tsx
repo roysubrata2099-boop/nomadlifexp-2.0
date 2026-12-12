@@ -1,4 +1,4 @@
-﻿import "server-only";
+import "server-only";
 
 import Link from "next/link";
 
@@ -146,10 +146,10 @@ export default function MDXRelatedArticles({
     }
 
     const pillarLinks = [
-        { name: "Discipline", href: "/discipline" },
-        { name: "Fitness", href: "/fitness" },
+        { name: "Discipline", href: "/blog/category/discipline" },
+        { name: "Fitness", href: "/blog/category/fitness" },
         { name: "Yoga", href: "/yoga" },
-        { name: "Mindset", href: "/mindset" },
+        { name: "Mindset", href: "/blog/category/mindset" },
     ];
 
     const hubLinks = [

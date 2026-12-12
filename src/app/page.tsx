@@ -291,28 +291,6 @@ const FAQ_ITEMS: readonly FaqItem[] = [
   },
 ];
 
-const organizationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "NomadLifeXP",
-  url: "https://www.nomadlifexp.com/",
-  logo: "https://www.nomadlifexp.com/images/yoga-mind-body-awareness.jpg",
-  description:
-    "NomadLifeXP is a practical personal development platform for building discipline, fitness, yoga, mindset, and daily habits for intentional living.",
-  sameAs: [
-    "https://nomadlifexp.substack.com/",
-    "https://www.linkedin.com/company/nomadlifexp",
-    "https://medium.com/@roy.subrata2099",
-    "https://www.quora.com/profile/NomadLifeXP",
-    "https://www.facebook.com/nomadlifexp",
-    "https://github.com/roysubrata2099-boop/nomadlifexp",
-    "https://in.pinterest.com/nomadlifexp",
-    "https://www.instagram.com/nomadlifexp",
-    "https://www.youtube.com/@nomadlifexp",
-    "https://www.threads.com/@nomadlifexp",
-    "https://nomadlifexp.blogspot.com/",
-  ],
-};
 
 const faqJsonLd = {
   "@context": "https://schema.org",
@@ -330,10 +308,6 @@ export default function HomePage() {
   return (
     <div className="w-full min-h-screen bg-[#050816] text-white selection:bg-cyan-400 selection:text-black font-sans flex flex-col justify-between select-none">
       <ClientSiteProtection />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}

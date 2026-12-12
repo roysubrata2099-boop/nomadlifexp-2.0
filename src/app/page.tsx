@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -230,28 +230,28 @@ const OUTCOMES: readonly OutcomeItem[] = [
 const KNOWLEDGE_CATEGORIES: readonly KnowledgeCard[] = [
   {
     title: "DISCIPLINE",
-    focus: "Habits · Focus · Consistency",
+    focus: "Habits Â· Focus Â· Consistency",
     description:
       "Practical approaches to building discipline, creating better routines, improving focus, and becoming more consistent.",
     href: "/blog/category/discipline",
   },
   {
     title: "FITNESS",
-    focus: "Training · Strength · Recovery",
+    focus: "Training Â· Strength Â· Recovery",
     description:
       "Guides for developing strength, physical capacity, mobility, conditioning, performance, and recovery.",
     href: "/blog/category/fitness",
   },
   {
     title: "YOGA",
-    focus: "Movement · Breath · Mobility",
+    focus: "Movement Â· Breath Â· Mobility",
     description:
       "Explore yoga, mobility, breathing, body awareness, balance, recovery, and mindful movement.",
     href: "/yoga",
   },
   {
     title: "MINDSET",
-    focus: "Resilience · Confidence · Growth",
+    focus: "Resilience Â· Confidence Â· Growth",
     description:
       "Develop a stronger mindset through resilience, self awareness, confidence, growth, and intentional thinking.",
     href: "/mindset",
@@ -291,10 +291,50 @@ const FAQ_ITEMS: readonly FaqItem[] = [
   },
 ];
 
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "NomadLifeXP",
+  url: "https://www.nomadlifexp.com/",
+  sameAs: [
+    "https://nomadlifexp.substack.com/",
+    "https://www.linkedin.com/company/nomadlifexp",
+    "https://medium.com/@roy.subrata2099",
+    "https://www.quora.com/profile/NomadLifeXP",
+    "https://www.facebook.com/nomadlifexp",
+    "https://github.com/roysubrata2099-boop/nomadlifexp",
+    "https://in.pinterest.com/nomadlifexp",
+    "https://www.instagram.com/nomadlifexp",
+    "https://www.youtube.com/@nomadlifexp",
+    "https://www.threads.com/@nomadlifexp",
+    "https://nomadlifexp.blogspot.com/",
+  ],
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQ_ITEMS.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
+    },
+  })),
+};
 export default function HomePage() {
   return (
     <div className="w-full min-h-screen bg-[#050816] text-white selection:bg-cyan-400 selection:text-black font-sans flex flex-col justify-between select-none">
       <ClientSiteProtection />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
 
       {/* NAVBAR */}
       <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#050816]/90 backdrop-blur-xl">
@@ -354,7 +394,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-xs md:text-sm font-mono tracking-widest uppercase text-slate-300 mb-6">
-              Discipline · Fitness · Yoga · Mindset
+              Discipline Â· Fitness Â· Yoga Â· Mindset
             </p>
 
             <p className="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
@@ -385,7 +425,7 @@ export default function HomePage() {
         <section className="relative w-full py-24 px-4 overflow-hidden border-b border-white/10">
           <div className="max-w-5xl mx-auto relative z-20 text-center mb-12">
             <p className="text-xs font-mono uppercase tracking-[0.3em] text-cyan-400 mb-2">
-              Movement · Breath · Control
+              Movement Â· Breath Â· Control
             </p>
 
             <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tight">

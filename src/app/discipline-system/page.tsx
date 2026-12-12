@@ -36,12 +36,21 @@ export const metadata: Metadata = {
         url: PAGE_URL,
         siteName: "NomadLifeXP",
         type: "article",
+        images: [
+            {
+                url: "/images/discipline-system-hero.webp",
+                width: 1200,
+                height: 630,
+                alt: "The Discipline System - NomadLifeXP",
+            },
+        ],
     },
     twitter: {
         card: "summary_large_image",
         title: "The Discipline System | Self-Discipline & Habits",
         description:
             "A foundation system for human optimization through structured routines, focus, and behaviour change.",
+        images: ["/images/discipline-system-hero.webp"],
     },
     robots: {
         index: true,

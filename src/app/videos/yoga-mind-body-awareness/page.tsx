@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 
 export const metadata: Metadata = {
     title: "Yoga Mind-Body Awareness Video | NomadLifeXP",
@@ -15,12 +15,21 @@ export const metadata: Metadata = {
         url: "https://www.nomadlifexp.com/videos/yoga-mind-body-awareness",
         siteName: "NomadLifeXP",
         type: "website",
+        images: [
+            {
+                url: "/images/yoga-mind-body-awareness.webp",
+                width: 1200,
+                height: 630,
+                alt: "Yoga Mind-Body Awareness - NomadLifeXP",
+            },
+        ],
     },
     twitter: {
         card: "summary_large_image",
         title: "Yoga Mind-Body Awareness Video | NomadLifeXP",
         description:
-            "Explore yoga, mindful movement, breathing, and body awareness with NomadLifeXP.",
+            "Explore yoga,
+        images: ["/images/yoga-mind-body-awareness.webp"], mindful movement, breathing, and body awareness with NomadLifeXP.",
     },
 };
 

@@ -46,6 +46,14 @@ export const metadata: Metadata = {
         description:
             'Build yourself to live anywhere with adaptable systems for discipline, fitness, yoga, mindset, health, and productivity.',
         type: 'website',
+        images: [
+            {
+                url: "/images/about/Digital-nomad.png",
+                width: 1200,
+                height: 630,
+                alt: "Digital Nomad Lifestyle - NomadLifeXP",
+            },
+        ],
         url: PAGE_URL,
         siteName: 'NomadLifeXP',
         locale: 'en_US',
@@ -56,6 +64,7 @@ export const metadata: Metadata = {
         title: 'Digital Nomad Lifestyle | NomadLifeXP',
         description:
             'Live anywhere. Adapt anywhere. Build yourself everywhere.',
+        images: ["/images/about/Digital-nomad.png"],
     },
 };
 

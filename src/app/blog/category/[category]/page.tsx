@@ -89,12 +89,21 @@ export async function generateMetadata(
             description: page.description,
             url,
             type: "website",
+        images: [
+            {
+                url: "/images/Blog.jpg",
+                width: 1200,
+                height: 630,
+                alt: "NomadLifeXP Category",
+            },
+        ],
             siteName: "NomadLifeXP",
         },
         twitter: {
             card: "summary",
             title: page.title,
             description: page.description,
+        images: ["/images/Blog.jpg"],
         },
     };
 }

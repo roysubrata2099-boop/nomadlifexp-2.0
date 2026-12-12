@@ -17,6 +17,14 @@ export const metadata: Metadata = {
         description: "A structured learning system covering discipline, mindset, fitness, yoga, focus, habits, and human optimization.",
         url: "https://www.nomadlifexp.com/knowledge-index",
         type: "website",
+        images: [
+            {
+                url: "/images/knowledge.jpg",
+                width: 1200,
+                height: 630,
+                alt: "NomadLifeXP Knowledge Index",
+            },
+        ],
         siteName: "NomadLifeXP",
     },
     robots: {

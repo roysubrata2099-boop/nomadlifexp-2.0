@@ -18,6 +18,14 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/connect`,
         siteName: "NomadLifeXP",
         type: "website",
+        images: [
+            {
+                url: "/images/knowledge.jpg",
+                width: 1200,
+                height: 630,
+                alt: "NomadLifeXP Connect",
+            },
+        ],
     },
 };
 

@@ -28,8 +28,8 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Yoga Mind-Body Awareness Video | NomadLifeXP",
         description:
-            "Explore yoga,
-        images: ["/images/yoga-mind-body-awareness.webp"], mindful movement, breathing, and body awareness with NomadLifeXP.",
+            "Explore yoga, mindful movement, breathing, and body awareness with NomadLifeXP.",
+        images: ["/images/yoga-mind-body-awareness.webp"],
     },
 };
 

@@ -2,6 +2,8 @@
 import { getAllMDXPosts } from "@/lib/mdx";
 import { SITE_URL } from "@/lib/site";
 
+const EXCLUDED_POST_SLUGS = new Set(["how-to-build-self-discipline"]);
+
 function parseValidDate(dateInput: unknown): Date | undefined {
     if (!dateInput) {
         return undefined;
@@ -49,10 +51,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         { path: "/blog", priority: 0.9, changeFrequency: "weekly" },
         { path: "/blog/category/discipline", priority: 0.8, changeFrequency: "weekly" },
         { path: "/blog/category/fitness", priority: 0.8, changeFrequency: "weekly" },
-        { path: "/discipline", priority: 0.8, changeFrequency: "weekly" },
-        { path: "/fitness", priority: 0.8, changeFrequency: "weekly" },
         { path: "/yoga", priority: 0.8, changeFrequency: "weekly" },
-        { path: "/mindset", priority: 0.8, changeFrequency: "weekly" },
         { path: "/blog/category/mindset", priority: 0.8, changeFrequency: "weekly" },
         { path: "/connect", priority: 0.7, changeFrequency: "monthly" },
     ];
@@ -87,7 +86,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             const postRecord = post as Record<string, unknown>;
             const slug = safeSlug(postRecord.slug);
 
-            if (!slug) {
+            if (!slug || EXCLUDED_POST_SLUGS.has(slug)) {
                 return null;
             }
 
@@ -117,5 +116,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         return true;
     });
 }
+
 
 

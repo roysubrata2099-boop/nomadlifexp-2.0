@@ -6,7 +6,7 @@ import ClientSiteProtection from "@/components/ClientSiteProtection";
 import ClientVideoPlayer from "@/components/ClientVideoPlayer";
 
 export const metadata: Metadata = {
-  title: "YOUR_REAL_TITLE",
+  title: "NomadLifeXP | Human Optimization & Discipline Systems",
   description:
     "NomadLifeXP is a practical personal development platform for building discipline, fitness, yoga, mindset, habits, and intentional living.",
 
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.nomadlifexp.com/",
-    title: "YOUR_REAL_TITLE",
+    title: "NomadLifeXP | Human Optimization & Discipline Systems",
     description:
       "Build discipline, improve fitness, practice yoga, strengthen your mindset, and develop habits for intentional living with NomadLifeXP.",
     siteName: "NomadLifeXP",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "YOUR_REAL_TITLE",
+    title: "NomadLifeXP | Human Optimization & Discipline Systems",
     description:
       "Build discipline, improve fitness, practice yoga, strengthen your mindset, and develop habits for intentional living.",
     images: ["/images/yoga-mind-body-awareness.jpg"],

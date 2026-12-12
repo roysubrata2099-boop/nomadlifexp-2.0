@@ -8,7 +8,7 @@ import { getAllMDXPosts } from "@/lib/mdx";
 
 const SITE_URL = "https://www.nomadlifexp.com";
 
-const BLOG_TITLE = "Human Evolution Insights: Discipline, Fitness & Mindset | NomadLifeXP";
+const BLOG_TITLE = "Human Evolution Insights: Discipline, Fitness & Mindset";
 const BLOG_DESCRIPTION =
     "Explore 23 NomadLifeXP guides on discipline, mindset, fitness and yoga. Discover practical strategies for focus, consistent habits and personal evolution.";
 

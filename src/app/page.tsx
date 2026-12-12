@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -230,28 +230,28 @@ const OUTCOMES: readonly OutcomeItem[] = [
 const KNOWLEDGE_CATEGORIES: readonly KnowledgeCard[] = [
   {
     title: "DISCIPLINE",
-    focus: "Habits Â· Focus Â· Consistency",
+    focus: "Habits u00B7 Focus u00B7 Consistency",
     description:
       "Practical approaches to building discipline, creating better routines, improving focus, and becoming more consistent.",
     href: "/blog/category/discipline",
   },
   {
     title: "FITNESS",
-    focus: "Training Â· Strength Â· Recovery",
+    focus: "Training u00B7 Strength u00B7 Recovery",
     description:
       "Guides for developing strength, physical capacity, mobility, conditioning, performance, and recovery.",
     href: "/blog/category/fitness",
   },
   {
     title: "YOGA",
-    focus: "Movement Â· Breath Â· Mobility",
+    focus: "Movement u00B7 Breath u00B7 Mobility",
     description:
       "Explore yoga, mobility, breathing, body awareness, balance, recovery, and mindful movement.",
     href: "/yoga",
   },
   {
     title: "MINDSET",
-    focus: "Resilience Â· Confidence Â· Growth",
+    focus: "Resilience u00B7 Confidence u00B7 Growth",
     description:
       "Develop a stronger mindset through resilience, self awareness, confidence, growth, and intentional thinking.",
     href: "/mindset",
@@ -397,7 +397,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-xs md:text-sm font-mono tracking-widest uppercase text-slate-300 mb-6">
-              Discipline Â· Fitness Â· Yoga Â· Mindset
+              Discipline u00B7 Fitness u00B7 Yoga u00B7 Mindset
             </p>
 
             <p className="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
@@ -428,7 +428,7 @@ export default function HomePage() {
         <section className="relative w-full py-24 px-4 overflow-hidden border-b border-white/10">
           <div className="max-w-5xl mx-auto relative z-20 text-center mb-12">
             <p className="text-xs font-mono uppercase tracking-[0.3em] text-cyan-400 mb-2">
-              Movement Â· Breath Â· Control
+              Movement u00B7 Breath u00B7 Control
             </p>
 
             <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tight">

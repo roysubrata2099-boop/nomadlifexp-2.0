@@ -347,7 +347,7 @@ export default function HomePage() {
               Human Optimization & Personal Growth
             </p>
 
-            <h1 className="mt-6 text-5xl md:text-8xl font-black uppercase tracking-tight mb-6">
+            <h1 className="mt-10 text-5xl md:text-8xl font-black uppercase tracking-tight mb-6">
               BUILD YOURSELF {' '}
               <br />
               <span className="text-cyan-400">LIKE A SYSTEM</span>

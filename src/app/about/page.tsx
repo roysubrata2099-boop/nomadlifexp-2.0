@@ -39,7 +39,7 @@ const fourSystems = [
         title: "DISCIPLINE",
         description: "Develop consistency, self-control, structured habits, and personal responsibility.",
         outcome: "Become someone who follows through.",
-        href: "/discipline",
+        href: "/blog/category/discipline",
         cta: "Explore Discipline ->",
     },
     {
@@ -664,7 +664,7 @@ export default function AboutPage() {
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-left pt-2">
                         <Link
-                            href="/discipline"
+                            href="/blog/category/discipline"
                             className="border border-neutral-800 bg-black p-4 hover:border-cyan-400 transition-colors duration-200 space-y-1"
                         >
                             <span className="text-[11px] font-bold uppercase tracking-wider text-cyan-400 block">

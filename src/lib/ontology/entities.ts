@@ -43,7 +43,7 @@ export const entities: Record<string, OntologyEntity> = {
             "routine",
             "self control",
         ],
-        href: "/discipline",
+        href: "/blog/category/discipline",
         linkable: true,
         pageRole: "core-pillar",
     },

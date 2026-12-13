@@ -8,7 +8,7 @@
             "mindset",
         ],
         relatedRoutes: [
-            "/discipline",
+            "/blog/category/discipline",
             "/fitness",
             "/yoga",
             "/mindset",
@@ -16,8 +16,8 @@
     },
 
     discipline: {
-        hub: "/discipline",
-        guide: "/discipline/self-discipline-while-traveling",
+        hub: "/blog/category/discipline",
+        guide: "/blog/posts/self-discipline-while-traveling",
         category: "/blog/category/discipline",
         relatedTopics: [
             "digitalNomadLifestyle",

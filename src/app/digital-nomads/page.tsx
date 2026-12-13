@@ -75,7 +75,7 @@ const pillars = [
         heading: 'Digital Nomad Discipline',
         description:
             'Build structure, consistency, focus, and personal standards when your environment no longer provides them for you. Create routines that travel with you.',
-        href: '/blog/category/discipline/',
+        href: '/blog/category/discipline',
         cta: 'EXPLORE DISCIPLINE →',
     },
     {
@@ -84,7 +84,7 @@ const pillars = [
         heading: 'Digital Nomad Fitness',
         description:
             'Build strength, conditioning, mobility, and physical capability without relying on a permanent gym or predictable training environment.',
-        href: '/blog/category/fitness/',
+        href: '/blog/category/fitness',
         cta: 'EXPLORE NOMAD FITNESS →',
     },
     {
@@ -102,7 +102,7 @@ const pillars = [
         heading: 'Digital Nomad Mindset',
         description:
             'Develop mental clarity, adaptability, perspective, and resilience while navigating unfamiliar environments, uncertainty, and constant change.',
-        href: '/blog/category/mindset/',
+        href: '/blog/category/mindset',
         cta: 'EXPLORE NOMAD MINDSET →',
     },] as const;
 
@@ -112,7 +112,7 @@ const supportingSystem = {
     heading: 'Sanatana Dharma: Self-Mastery and Conscious Living',
     description:
         'Explore self-awareness, meditation, disciplined action, reflection, and intentional living as supporting foundations for all four pillars.',
-    href: '/blog/posts/sanatana-dharma-self-mastery-conscious-living/',
+    href: '/blog/posts/sanatana-dharma-self-mastery-conscious-living',
     cta: 'EXPLORE SELF-AWARENESS',
 } as const;
 const problems = [
@@ -154,14 +154,14 @@ const resources = [
         title: 'Build consistency',
         description:
             'Routines, habits, focus, structure, and discipline for life on the move.',
-        href: '/blog/category/discipline/',
+        href: '/blog/category/discipline',
     },
     {
         label: 'FITNESS',
         title: 'Build physical capacity',
         description:
             'Strength, mobility, conditioning, bodyweight training, and fitness while traveling.',
-        href: '/blog/category/fitness/',
+        href: '/blog/category/fitness',
     },
     {
         label: 'YOGA',
@@ -175,7 +175,7 @@ const resources = [
         title: 'Build mental adaptability',
         description:
             'Mental clarity, resilience, perspective, focus, and navigating uncertainty.',
-        href: '/blog/category/mindset/',
+        href: '/blog/category/mindset',
     },
 ] as const;
 

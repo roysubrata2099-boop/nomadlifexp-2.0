@@ -92,22 +92,63 @@ export default function YogaMindBodyAwarenessVideoPage() {
 
                 <article className="mx-auto mt-12 max-w-3xl space-y-6 text-base leading-relaxed text-slate-300 md:text-lg">
                     <p>
-                        Yoga is more than performing individual poses. It can
-                        be a practice for developing greater awareness of how
-                        you move, breathe, balance, recover, and respond to
-                        physical sensations.
+                        Yoga is more than performing individual poses. It is a
+                        structured practice for developing clearer awareness of
+                        how you move, breathe, balance, recover, and respond to
+                        physical tension throughout the day.
                     </p>
 
                     <p>
-                        This NomadLifeXP video explores mindful movement and
-                        the relationship between physical practice and greater
-                        body awareness.
+                        This NomadLifeXP video explores mindful movement and the
+                        direct link between controlled physical practice and
+                        body awareness. Whether you train at home or stay active
+                        while traveling, slowing down your transitions builds
+                        joint stability and mental focus that carry into every
+                        other workout.
+                    </p>
+
+                    <h2 className="pt-4 text-2xl font-bold tracking-tight text-white">
+                        What This Practice Focuses On
+                    </h2>
+
+                    <ul className="list-disc space-y-2 pl-6">
+                        <li>
+                            <strong>Breath-led pacing:</strong> Coordinating
+                            steady nasal inhales and exhales with each movement
+                            to keep your nervous system calm under effort.
+                        </li>
+                        <li>
+                            <strong>Joint mobility and alignment:</strong>{" "}
+                            Moving through controlled ranges of motion across
+                            the spine, hips, and shoulders rather than forcing
+                            deep stretches.
+                        </li>
+                        <li>
+                            <strong>Balance and proprioception:</strong> Paying
+                            attention to weight distribution and core engagement
+                            so transitions stay deliberate and stable.
+                        </li>
+                    </ul>
+
+                    <h2 className="pt-4 text-2xl font-bold tracking-tight text-white">
+                        How to Apply It to Your Routine
+                    </h2>
+
+                    <p>
+                        Use this session as a morning reset, a mobility warm-up
+                        before strength training, or a recovery block after long
+                        hours at a desk or in transit. Start with ten to fifteen
+                        minutes of focused practice, move within a pain-free
+                        range, and prioritize smooth breathing over depth in any
+                        posture.
                     </p>
 
                     <p>
-                        Through movement, breath, mobility, and controlled
-                        practice, the goal is to build a stronger connection
-                        between body and mind.
+                        Consistent low-friction practice compounds over time.
+                        When you train awareness alongside strength and
+                        endurance, you notice fatigue earlier, recover faster,
+                        and maintain discipline even when your schedule or
+                        location changes.
                     </p>
 
                     <div className="border-l-4 border-cyan-400 bg-cyan-950/20 p-6">

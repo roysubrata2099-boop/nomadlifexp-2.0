@@ -15,7 +15,7 @@ export default function Footer() {
     ];
 
     const pillars = [
-        { name: "Discipline", href: "/discipline" },
+        { name: "Discipline", href: "/blog/category/discipline" },
         { name: "Fitness", href: "/fitness" },
         { name: "Yoga", href: "/yoga" },
         { name: "Mindset", href: "/mindset" },

@@ -477,7 +477,7 @@ export default async function MDXPostPage(
                 <div className="mb-6">
                     {category && (
                         <Link
-                            href={cleanSlug === "self-discipline-comprehensive-guide" ? "/discipline" : `/blog/category/${category}`}
+                            href={cleanSlug === "self-discipline-comprehensive-guide" ? "/blog/category/discipline" : `/blog/category/${category}`}
                             className="text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
                         >
                             &larr; Back to {breadcrumbCategoryName}

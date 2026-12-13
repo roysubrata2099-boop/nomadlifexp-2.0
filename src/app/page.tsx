@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -549,10 +549,10 @@ export default function HomePage() {
       className="p-8 md:p-10 bg-[#03050c] border border-white/10 rounded-2xl grid gap-6 md:grid-cols-[1fr_auto] items-start"
     >
       <div className="space-y-3">
-        <h3 className="text-2xl md:text-3xl font-black uppercase flex items-center gap-4">
+        <p className="text-2xl md:text-3xl font-black uppercase flex items-center gap-4">
           <span className="text-cyan-400 font-mono">{sys.number}</span>
           <span>{sys.title}</span>
-        </h3>
+        </p>
         <p className="text-xs font-mono uppercase tracking-widest text-cyan-300">
           {sys.coreFocus}
         </p>
@@ -615,9 +615,9 @@ export default function HomePage() {
                   </span>
 
                   <div className="space-y-2">
-                    <h3 className="text-xl font-black uppercase text-white">
+                    <p className="text-xl font-black uppercase text-white">
                       {p.title}
-                    </h3>
+                    </p>
 
                     <p className="text-slate-300 text-base leading-relaxed">
                       {p.description}
@@ -720,9 +720,9 @@ export default function HomePage() {
                   key={item.title}
                   className="p-8 bg-[#050816] border border-white/10 space-y-3"
                 >
-                  <h3 className="text-lg font-black uppercase text-cyan-400">
+                  <p className="text-lg font-black uppercase text-cyan-400">
                     {item.title}
-                  </h3>
+                  </p>
 
                   <p className="text-slate-300 text-sm leading-relaxed">
                     {item.description}
@@ -761,9 +761,9 @@ export default function HomePage() {
                   className="p-8 bg-[#03050c] border border-white/10 flex flex-col justify-between space-y-4"
                 >
                   <div className="space-y-3">
-                    <h3 className="text-2xl font-black uppercase">
+                    <p className="text-2xl font-black uppercase">
                       {cat.title}
-                    </h3>
+                    </p>
 
                     <p className="text-xs font-mono uppercase tracking-widest text-cyan-400">
                       {cat.focus}

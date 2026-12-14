@@ -1,10 +1,12 @@
-import "server-only";
+﻿import "server-only";
 import PillarHero from "@/components/PillarHero";
 
 import { getAllPosts } from "@/lib/markdown";
 import { normalizeCategory } from "@/lib/taxonomy";
 import type { Metadata } from "next";
 import Link from "next/link";
+import PillarHubLinksSection from "@/components/PillarHubLinksSection";
+import { getPillarHubData } from "@/lib/pillarHubData";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
@@ -299,7 +301,7 @@ export default function YogaPage() {
 
     const structuredData =
         createYogaStructuredData(yogaArticles);
-
+    const hubData = getPillarHubData("yoga");
     return (
         <main className="min-h-screen bg-black text-white antialiased">
             <PillarHero
@@ -1521,7 +1523,7 @@ export default function YogaPage() {
 
                         <div className="grid gap-6 font-mono text-xs uppercase sm:grid-cols-3">
                             <Link
-                                href="/blog/category/discipline"
+                                href="/discipline"
                                 className="block border border-neutral-900 bg-neutral-950 p-6 text-neutral-300 transition-colors hover:border-cyan-500"
                             >
                                 <span className="mb-1 block font-bold text-white">
@@ -1539,7 +1541,7 @@ export default function YogaPage() {
                             </Link>
 
                             <Link
-                                href="/blog/category/fitness"
+                                href="/fitness"
                                 className="block border border-neutral-900 bg-neutral-950 p-6 text-neutral-300 transition-colors hover:border-cyan-500"
                             >
                                 <span className="mb-1 block font-bold text-white">
@@ -1557,7 +1559,7 @@ export default function YogaPage() {
                             </Link>
 
                             <Link
-                                href="/blog/category/mindset"
+                                href="/mindset"
                                 className="block border border-neutral-900 bg-neutral-950 p-6 text-neutral-300 transition-colors hover:border-cyan-500"
                             >
                                 <span className="mb-1 block font-bold text-white">
@@ -1577,6 +1579,8 @@ export default function YogaPage() {
                     </div>
                 </section>
             </div>
+            <PillarHubLinksSection data={hubData} />
         </main>
     );
 }
+

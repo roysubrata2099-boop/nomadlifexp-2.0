@@ -1,10 +1,12 @@
-import "server-only";
+﻿import "server-only";
 import PillarHero from "@/components/PillarHero";
 
 import { getAllPosts } from "@/lib/markdown";
 import { normalizeCategory } from "@/lib/taxonomy";
 import type { Metadata } from "next";
 import Link from "next/link";
+import PillarHubLinksSection from "@/components/PillarHubLinksSection";
+import { getPillarHubData } from "@/lib/pillarHubData";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
@@ -135,8 +137,7 @@ function getMindsetPosts(): SystemPost[] {
                         rawCategory,
                         rawTitle
                     );
-
-                    return (
+    return (
                         safeSlug(category) ===
                         "mindset"
                     );
@@ -365,7 +366,7 @@ export default function MindsetPage() {
             },
         ],
     };
-
+        const hubData = getPillarHubData("mindset");
     return (
         <main className="min-h-screen bg-black text-white antialiased">
             <PillarHero
@@ -766,14 +767,14 @@ export default function MindsetPage() {
                             Cognitive resilience works best as part of a
                             larger human performance system. Explore{" "}
                             <Link
-                                href="/blog/category/discipline"
+                                href="/discipline"
                                 className="text-cyan-400 hover:text-white transition-colors"
                             >
                                 Discipline
                             </Link>
                             ,{" "}
                             <Link
-                                href="/blog/category/fitness"
+                                href="/fitness"
                                 className="text-cyan-400 hover:text-white transition-colors"
                             >
                                 Fitness
@@ -1063,7 +1064,7 @@ export default function MindsetPage() {
 
                             <div className="mt-10 text-center">
                                 <Link
-                                    href="/blog/category/mindset"
+                                    href="/mindset"
                                     className="inline-block border border-neutral-800 px-6 py-3 text-cyan-400 font-mono text-xs uppercase tracking-[0.25em] hover:border-cyan-500 hover:text-white transition-colors"
                                 >
                                     VIEW ALL MINDSET ARTICLES &rarr;
@@ -1270,7 +1271,7 @@ export default function MindsetPage() {
                         </Link>
 
                         <Link
-                            href="/blog/category/mindset"
+                            href="/mindset"
                             className="inline-block border border-neutral-700 text-neutral-300 font-mono text-xs uppercase tracking-[0.3em] px-8 py-4 font-bold hover:border-cyan-500 hover:text-cyan-400 transition-colors"
                         >
                             READ THE KNOWLEDGE BASE &rarr;
@@ -1307,7 +1308,7 @@ export default function MindsetPage() {
 
                             <div className="grid grid-cols-3 gap-4 w-full max-w-xl">
                                 <Link
-                                    href="/blog/category/discipline"
+                                    href="/discipline"
                                     className="border border-neutral-800 bg-neutral-950 p-3 text-center hover:border-cyan-500 transition-colors"
                                 >
                                     <span className="block font-bold text-white mb-1">
@@ -1320,7 +1321,7 @@ export default function MindsetPage() {
                                 </Link>
 
                                 <Link
-                                    href="/blog/category/fitness"
+                                    href="/fitness"
                                     className="border border-neutral-800 bg-neutral-950 p-3 text-center hover:border-cyan-500 transition-colors"
                                 >
                                     <span className="block font-bold text-white mb-1">
@@ -1365,7 +1366,7 @@ export default function MindsetPage() {
 
                         <div className="grid sm:grid-cols-3 gap-6 font-mono text-xs uppercase">
                             <Link
-                                href="/blog/category/discipline"
+                                href="/discipline"
                                 className="border border-neutral-900 bg-neutral-950 p-6 text-neutral-300 hover:border-cyan-500 transition-colors block"
                             >
                                 <span className="block text-white font-bold mb-1">
@@ -1382,7 +1383,7 @@ export default function MindsetPage() {
                             </Link>
 
                             <Link
-                                href="/blog/category/fitness"
+                                href="/fitness"
                                 className="border border-neutral-900 bg-neutral-950 p-6 text-neutral-300 hover:border-cyan-500 transition-colors block"
                             >
                                 <span className="block text-white font-bold mb-1">
@@ -1420,6 +1421,9 @@ export default function MindsetPage() {
                     </div>
                 </section>
             </div>
+            <PillarHubLinksSection data={hubData} />
         </main>
     );
 }
+
+

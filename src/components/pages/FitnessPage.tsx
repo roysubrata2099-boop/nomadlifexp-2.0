@@ -1,10 +1,12 @@
-import "server-only";
+﻿import "server-only";
 import PillarHero from "@/components/PillarHero";
 
 import { getAllPosts } from "@/lib/markdown";
 import { normalizeCategory } from "@/lib/taxonomy";
 import type { Metadata } from "next";
 import Link from "next/link";
+import PillarHubLinksSection from "@/components/PillarHubLinksSection";
+import { getPillarHubData } from "@/lib/pillarHubData";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
@@ -313,7 +315,7 @@ export default function FitnessPage() {
             },
         ],
     };
-
+    const hubData = getPillarHubData("fitness");
     return (
         <main className="min-h-screen bg-black text-white antialiased">
             <PillarHero
@@ -820,7 +822,7 @@ export default function FitnessPage() {
                     <div className="grid gap-6 font-mono text-xs uppercase sm:grid-cols-2">
                         {/* Discipline */}
                         <Link
-                            href="/blog/category/discipline"
+                            href="/discipline"
                             className="block border border-neutral-900 bg-neutral-950 p-6 text-neutral-300 transition-colors hover:border-cyan-500"
                         >
                             <span className="mb-1 block font-bold text-white">
@@ -858,6 +860,8 @@ export default function FitnessPage() {
                     </div>
                 </section>
             </div>
+            <PillarHubLinksSection data={hubData} />
         </main>
     );
 }
+

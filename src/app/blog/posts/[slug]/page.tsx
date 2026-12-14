@@ -11,6 +11,8 @@ import {
 } from "@/lib/mdx";
 
 import MDXRelatedArticles from "@/components/MDXRelatedArticles";
+import IntelligentLinkBlock from "@/components/IntelligentLinkBlock";
+import type { PostMeta } from "@/lib/linkEngine";
 import { SITE_URL } from "@/lib/site";
 import { normalizeCategory } from "@/lib/taxonomy";
 
@@ -19,6 +21,13 @@ type PageProps = {
         slug: string;
     }>;
 };
+
+const PILLAR_HUB_SLUGS = new Set([
+    "discipline",
+    "fitness",
+    "yoga",
+    "mindset",
+]);
 
 const RESERVED_SYSTEM_ROUTES =
     new Set([
@@ -64,6 +73,7 @@ function safeImage(value: unknown): string {
 
     return image;
 }
+
 function toSchemaDate(value: unknown): string | undefined {
     if (typeof value !== "string") {
         return undefined;
@@ -297,11 +307,22 @@ export default async function MDXPostPage(
                 char.toUpperCase()
             );
 
-
     const breadcrumbCategoryName =
         cleanSlug === "self-discipline-comprehensive-guide"
             ? "Discipline"
             : categoryName;
+
+    const effectiveCategory =
+        cleanSlug === "self-discipline-comprehensive-guide"
+            ? "discipline"
+            : category;
+
+    const pillarHref =
+        effectiveCategory && PILLAR_HUB_SLUGS.has(effectiveCategory.toLowerCase())
+            ? `/${effectiveCategory.toLowerCase()}`
+            : effectiveCategory
+                ? `/blog/category/${effectiveCategory}`
+                : "";
 
     const image =
         safeImage(post.image);
@@ -312,10 +333,8 @@ export default async function MDXPostPage(
         );
 
     const categoryUrl =
-        category
-            ? absoluteUrl(
-                `/blog/category/${category}`
-            )
+        pillarHref
+            ? absoluteUrl(pillarHref)
             : "";
 
     const relatedArticles =
@@ -326,15 +345,29 @@ export default async function MDXPostPage(
             )
             : [];
 
-    /*
-     * Article structured data.
-     *
-     * Only fields that are actually available from the
-     * current MDX content model are included.
-     *
-     * No artificial publication dates, authors, ratings,
-     * or other unsupported claims are generated.
-     */
+    const allRawPosts = getAllMDXPosts();
+    const allPostMetas: PostMeta[] = allRawPosts
+        .map((item) => ({
+            slug: safeSlug(item.slug),
+            title: safeText(item.title) || safeSlug(item.slug),
+            pillar: safeText((item as unknown as Record<string, unknown>).pillar),
+            category: safeText(item.category),
+            tags: Array.isArray(item.tags)
+                ? item.tags.filter((t): t is string => typeof t === "string")
+                : undefined,
+        }))
+        .filter((item) => Boolean(item.slug));
+
+    const currentPostMeta: PostMeta = {
+        slug: safeSlug(post.slug) || cleanSlug,
+        title,
+        pillar: safeText((post as unknown as Record<string, unknown>).pillar),
+        category: effectiveCategory || safeText(post.category),
+        tags: Array.isArray(post.tags)
+            ? post.tags.filter((t): t is string => typeof t === "string")
+            : undefined,
+    };
+
     const articleJsonLd = {
         "@type": "Article",
         "@id": `${articleUrl}#article`,
@@ -381,13 +414,6 @@ export default async function MDXPostPage(
         },
     };
 
-    /*
-     * Breadcrumb structured data.
-     *
-     * The article itself is the final breadcrumb item.
-     * The category item is included only when a valid
-     * category exists in the MDX frontmatter.
-     */
     const breadcrumbItems = [
         {
             "@type": "ListItem",
@@ -403,11 +429,11 @@ export default async function MDXPostPage(
         },
     ];
 
-    if (category && categoryName) {
+    if (pillarHref && breadcrumbCategoryName) {
         breadcrumbItems.push({
             "@type": "ListItem",
             position: 3,
-            name: categoryName,
+            name: breadcrumbCategoryName,
             item: categoryUrl,
         });
     }
@@ -415,7 +441,7 @@ export default async function MDXPostPage(
     breadcrumbItems.push({
         "@type": "ListItem",
         position:
-            category && categoryName
+            pillarHref && breadcrumbCategoryName
                 ? 4
                 : 3,
         name: title,
@@ -428,11 +454,6 @@ export default async function MDXPostPage(
         itemListElement: breadcrumbItems,
     };
 
-    /*
-     * Connect the article and breadcrumb to the
-     * site-wide Organization and WebSite entities
-     * already defined in the root layout.
-     */
     const faqItems = extractFaqItems(post.rawContent);
 
     const faqJsonLd =
@@ -475,9 +496,9 @@ export default async function MDXPostPage(
             <article className="max-w-4xl mx-auto px-6 py-12">
 
                 <div className="mb-6">
-                    {category && (
+                    {pillarHref && (
                         <Link
-                            href={cleanSlug === "self-discipline-comprehensive-guide" ? "/blog/category/discipline" : `/blog/category/${category}`}
+                            href={pillarHref}
                             className="text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
                         >
                             &larr; Back to {breadcrumbCategoryName}
@@ -522,11 +543,15 @@ export default async function MDXPostPage(
                     relatedSlugs={relatedArticles}
                 />
 
+                <IntelligentLinkBlock
+                    currentPost={currentPostMeta}
+                    allPosts={allPostMetas}
+                />
+
             </article>
         </>
     );
 }
-
 
 
 

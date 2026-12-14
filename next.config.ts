@@ -21,6 +21,11 @@ const nextConfig: NextConfig = {
         destination: "/blog/posts/headstand-benefits-body-mind-safety",
         permanent: true,
       },
+      {
+        source: "/blog/category/:category(discipline|fitness|yoga|mindset)",
+        destination: "/:category",
+        permanent: true,
+      },
     ];
   },
 
@@ -77,12 +82,6 @@ const nextConfig: NextConfig = {
     "md",
     "mdx",
   ],
-
-
 };
 
 export default withMDX(nextConfig);
-
-
-
-

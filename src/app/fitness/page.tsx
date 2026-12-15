@@ -1,5 +1,1 @@
-﻿import { permanentRedirect } from "next/navigation";
-
-export default function FitnessRedirect() {
-  permanentRedirect("/blog/category/fitness");
-}
+﻿export { default, metadata, dynamic, revalidate } from "@/components/pages/FitnessPage";

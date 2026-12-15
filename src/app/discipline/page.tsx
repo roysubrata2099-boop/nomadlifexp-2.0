@@ -1,5 +1,1 @@
-﻿import { permanentRedirect } from "next/navigation";
-
-export default function DisciplineRedirect() {
-  permanentRedirect("/blog/category/discipline");
-}
+﻿export { default, metadata, dynamic, revalidate } from "@/components/pages/DisciplinePage";

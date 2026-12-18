@@ -447,22 +447,22 @@ export default function BlogV2Page() {
                 </section>
 
                 <section className="mb-24">
-                    <div className="mb-12 rounded-2xl bg-white text-slate-900 p-6 md:p-10 shadow-xl overflow-hidden">
-                        <div className="mb-8 max-w-3xl space-y-3">
-                            <h2 className="text-2xl md:text-3xl font-bold uppercase tracking-tight text-slate-900">
-                                Explore the NomadLifeXP Knowledge Library
-                            </h2>
-                            <p className="text-slate-700 text-sm md:text-base leading-relaxed">
-                                Explore {posts.length} practical resources across Discipline, Mindset, Fitness and Yoga.
-                            </p>
-                            <p className="text-slate-600 text-sm font-normal leading-relaxed">
-                                Each article contributes to a broader understanding of human development, from strengthening attention and building consistent habits to improving physical capability and cultivating mindful movement.
-                            </p>
-                            <p className="font-mono text-xs uppercase tracking-wider text-cyan-700 font-semibold">
-                                Choose a topic, explore the ideas and put them into practice.
-                            </p>
-                        </div>
+                    <div className="mb-10 max-w-3xl space-y-3">
+                        <h2 className="text-2xl md:text-3xl font-bold uppercase tracking-tight text-white">
+                            Explore the NomadLifeXP Knowledge Library
+                        </h2>
+                        <p className="text-neutral-300 text-sm md:text-base leading-relaxed">
+                            Explore {posts.length} practical resources across Discipline, Mindset, Fitness and Yoga.
+                        </p>
+                        <p className="text-neutral-400 text-sm font-light leading-relaxed">
+                            Each article contributes to a broader understanding of human development, from strengthening attention and building consistent habits to improving physical capability and cultivating mindful movement.
+                        </p>
+                        <p className="font-mono text-xs uppercase tracking-wider text-cyan-400">
+                            Choose a topic, explore the ideas and put them into practice.
+                        </p>
+                    </div>
 
+                    <div className="mb-12 rounded-2xl border border-neutral-800 bg-neutral-950/50 text-white p-6 md:p-8 overflow-hidden">
                         <KnowledgeLibrary />
                     </div>
 
@@ -555,6 +555,7 @@ export default function BlogV2Page() {
         </div>
     );
 }
+
 
 
 

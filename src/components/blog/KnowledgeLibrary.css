@@ -70,3 +70,57 @@
   border-radius: 6px;
   min-width: 240px;
 }
+
+/* Dark-theme visibility overrides for Knowledge Library card */
+.knowledge-library,
+.knowledge-library * {
+  box-sizing: border-box;
+}
+
+.knowledge-library {
+  color: #f5f5f5;
+}
+
+.knowledge-library h1,
+.knowledge-library h2,
+.knowledge-library h3,
+.knowledge-library h4,
+.knowledge-library p,
+.knowledge-library span,
+.knowledge-library label,
+.knowledge-library div {
+  color: inherit;
+}
+
+.knowledge-library p {
+  color: #d4d4d4;
+}
+
+.knowledge-library input,
+.knowledge-library select,
+.knowledge-library textarea {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  border-color: #262626;
+}
+
+.knowledge-library input::placeholder {
+  color: #a3a3a3;
+}
+
+.knowledge-library button {
+  color: #e5e5e5;
+  border-color: #262626;
+}
+
+.knowledge-library button:hover {
+  color: #ffffff;
+  border-color: #22d3ee;
+}
+
+.knowledge-library article,
+.knowledge-library [class*="card"] {
+  background-color: rgba(10, 10, 10, 0.85);
+  color: #f5f5f5;
+  border-color: #262626;
+}

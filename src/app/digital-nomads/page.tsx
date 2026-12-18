@@ -8,7 +8,7 @@ const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),
 
-    title: 'Digital Nomad Lifestyle: Human Optimization',
+    title: 'Digital Nomad Lifestyle & Human Optimization',
 
     description:
         'Build a sustainable digital nomad lifestyle with adaptable systems for discipline, fitness, yoga, mindset, health, and focus that work anywhere.',
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
     },
 
     openGraph: {
-        title: 'Digital Nomad Lifestyle: Human Optimization',
+        title: 'Digital Nomad Lifestyle & Human Optimization',
         description:
-            'Build yourself to live anywhere with adaptable systems for discipline, fitness, yoga, mindset, health, and productivity.',
+            'Build a sustainable digital nomad lifestyle with adaptable systems for discipline, fitness, yoga, mindset, health, and focus that work anywhere.',
         type: 'website',
         images: [
             {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
 
     twitter: {
         card: 'summary_large_image',
-        title: 'Digital Nomad Lifestyle | NomadLifeXP',
+        title: 'Digital Nomad Lifestyle & Human Optimization',
         description:
             'Live anywhere. Adapt anywhere. Build yourself everywhere.',
         images: ["/images/about/Digital-nomad.png"],
@@ -246,7 +246,7 @@ function JsonLd() {
                 '@type': 'WebPage',
                 '@id': `${PAGE_URL}#webpage`,
                 url: PAGE_URL,
-                name: 'Digital Nomad Lifestyle: Human Optimization | NomadLifeXP',
+                name: 'Digital Nomad Lifestyle & Human Optimization | NomadLifeXP',
                 description:
                     'Build a sustainable digital nomad lifestyle with adaptable systems for discipline, fitness, yoga, mindset, health, and focus that work anywhere.',
                 isPartOf: {

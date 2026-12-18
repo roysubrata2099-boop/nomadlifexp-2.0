@@ -1,4 +1,4 @@
-﻿import "server-only";
+import "server-only";
 import PillarHero from "@/components/PillarHero";
 
 import { getAllPosts } from "@/lib/markdown";
@@ -51,14 +51,14 @@ interface SystemPost {
  * - yoga for travelers and digital nomads
  */
 export const metadata: Metadata = {
-    title: "Yoga for Flexibility, Focus & Mind-Body Awareness",
+    title: "Yoga for Flexibility, Focus & Awareness",
     description:
         "Explore yoga for beginners, flexibility, mobility, focus, breath awareness, stress regulation, and mind-body connection with the NomadLifeXP Yoga System.",
     alternates: {
         canonical: PAGE_URL,
     },
     openGraph: {
-        title: "Yoga for Flexibility, Focus & Mind-Body Awareness",
+        title: "Yoga for Flexibility, Focus & Awareness",
         description:
             "Explore yoga for beginners, flexibility, mobility, focus, breath awareness, stress regulation, and mind-body connection with the NomadLifeXP Yoga System.",
         url: PAGE_URL,
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Yoga for Flexibility, Focus & Mind-Body Awareness",
+        title: "Yoga for Flexibility, Focus & Awareness",
         description:
             "Build mobility, body awareness, breath control, focus, mental stillness, and a stronger mind-body connection with the NomadLifeXP Yoga System.",
     },
@@ -208,7 +208,7 @@ function createYogaStructuredData(
             "@id": `${PAGE_URL}#yoga-collection`,
             url: PAGE_URL,
             name:
-                "Yoga for Flexibility, Focus & Mind-Body Awareness",
+                "Yoga for Flexibility, Focus & Awareness",
             description:
                 "The NomadLifeXP Yoga System explores yoga for beginners, mobility, flexibility, breath awareness, focus, mental clarity, stress regulation, conscious movement, and mind-body connection.",
             isPartOf: {

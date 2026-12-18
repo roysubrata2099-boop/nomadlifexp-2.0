@@ -8,7 +8,7 @@ import { officialProfiles } from "@/data/officialProfiles";
 export const metadata: Metadata = {
     title: "About NomadLifeXP | Human Evolution Framework",
     description:
-        "Discover NomadLifeXP, a human evolution framework built around discipline, fitness, yoga, and mindset. Explore seven principles for building stronger habits and continuous personal growth.",
+        "Explore NomadLifeXP, a human evolution framework across discipline, fitness, yoga, and mindset with seven principles for lasting habits and growth.",
     alternates: {
         canonical: "https://www.nomadlifexp.com/about",
     },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
                 url: "https://www.nomadlifexp.com/images/about/about-hero.png",
                 width: 1920,
                 height: 1080,
-                alt: "NomadLifeXP — The Human Evolution Framework",
+                alt: "NomadLifeXP - The Human Evolution Framework",
             },
             {
                 url: "https://www.nomadlifexp.com/images/about/subrata-roy-founder-nomadlifexp.webp",

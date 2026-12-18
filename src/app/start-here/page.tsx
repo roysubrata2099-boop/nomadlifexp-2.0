@@ -3,9 +3,9 @@ import BreadcrumbJsonLd from "@/components/SEO/BreadcrumbJsonLd";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-    title: "Evolve In Motion | Personal Development System",
+    title: "Start Here: Personal Development System",
     description:
-        "Start with NomadLifeXP - a practical system for self-discipline, habit building, fitness, mindset, and daily routines that hold up anywhere.",
+        "Start with NomadLifeXP to build self-discipline, habit systems, functional fitness, mobility, and focus through daily routines that hold up anywhere.",
     keywords:
         "daily discipline system, practical fitness habits, core stability training, mental focus framework, behavioral habits engine, functional mobility routines, digital distraction immunity, personal operating system",
     robots: {
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
         canonical: "https://www.nomadlifexp.com/start-here",
     },
     openGraph: {
-        title: "Evolve In Motion | Personal Development System",
+        title: "Start Here: Personal Development System",
         description:
-            "Start with NomadLifeXP - a practical system for self-discipline, habit building, fitness, mindset, and daily routines that hold up anywhere.",
+            "Start with NomadLifeXP to build self-discipline, habit systems, functional fitness, mobility, and focus through daily routines that hold up anywhere.",
         url: "https://www.nomadlifexp.com/start-here",
         type: "website",
         siteName: "NomadLifeXP",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Evolve In Motion | Personal Development System | NomadLifeXP",
+        title: "Start Here: Personal Development System",
         description:
             "Build self-discipline, functional fitness strength, mobility, and razor-sharp focus through structured daily execution protocols.",
         images: ["https://www.nomadlifexp.com/images/hero.webp"],
@@ -186,9 +186,9 @@ export default function StartHerePage() {
                 "@type": "WebPage",
                 "@id": "https://www.nomadlifexp.com/start-here",
                 url: "https://www.nomadlifexp.com/start-here",
-                name: "Evolve In Motion | Personal Development System for Discipline, Fitness & Growth | NomadLifeXP",
+                name: "Start Here: Personal Development System for Discipline, Fitness & Growth | NomadLifeXP",
                 description:
-                    "Start with NomadLifeXP - a practical system for self-discipline, habit building, fitness, mindset, and daily routines that hold up anywhere.",
+                    "Start with NomadLifeXP to build self-discipline, habit systems, functional fitness, mobility, and focus through daily routines that hold up anywhere.",
                 isPartOf: { "@type": "WebSite", "@id": "https://www.nomadlifexp.com/#website" },
                 author: { "@id": "https://www.nomadlifexp.com/about/#subrata-roy" },
                 inLanguage: "en-US",

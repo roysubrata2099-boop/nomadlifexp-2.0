@@ -7,9 +7,9 @@ import Image from "next/image";
 const SITE_URL = "https://www.nomadlifexp.com";
 
 export const metadata: Metadata = {
-    title: "Somatic Recalibration for Breath, Movement & Recovery",
+    title: "Somatic Recalibration: Breath & Recovery",
     description:
-        "Reset after screen fatigue, cognitive overload, and long sitting using breath, gentle movement, visual rest, awareness, and yoga-based recovery.",
+        "Reset after screen fatigue, cognitive overload, and long sitting using breathwork, gentle movement, visual rest, awareness, and yoga-based recovery.",
     keywords: [
         "somatic recalibration",
         "recalibration",
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
         canonical: `${SITE_URL}/recalibration`,
     },
     openGraph: {
-        title: "Somatic Recalibration for Breath, Movement & Recovery",
+        title: "Somatic Recalibration: Breath & Recovery",
         description:
-            "A practical reset system using breath, gentle movement, visual rest, awareness, and yoga-based recovery after cognitive and physical overload.",
+            "Reset after screen fatigue, cognitive overload, and long sitting using breathwork, gentle movement, visual rest, awareness, and yoga-based recovery.",
         url: `${SITE_URL}/recalibration`,
         siteName: "NomadLifeXP",
         type: "website",
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         images: [`${SITE_URL}/images/hero.webp`],
-        title: "Somatic Recalibration for Breath, Movement & Recovery",
+        title: "Somatic Recalibration: Breath & Recovery",
         description:
-            "A practical reset system using breath, movement, awareness, visual rest, and yoga-based recovery.",
+            "Reset after screen fatigue, cognitive overload, and long sitting using breathwork, gentle movement, visual rest, awareness, and yoga-based recovery.",
     },
 };
 

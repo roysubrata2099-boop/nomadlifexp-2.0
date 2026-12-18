@@ -1,4 +1,4 @@
-﻿import "server-only";
+import "server-only";
 import PillarHero from "@/components/PillarHero";
 
 import { getAllPosts } from "@/lib/markdown";
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
         "Build mental clarity, focus, attention, and mental resilience. Learn how to stop overthinking, rebuild your attention span, improve concentration, and develop a stronger mindset with NomadLifeXP.",
 
     alternates: {
-        canonical: "https://www.nomadlifexp.com/blog/category/mindset",
+        canonical: "https://www.nomadlifexp.com/mindset",
     },
 
     robots: {

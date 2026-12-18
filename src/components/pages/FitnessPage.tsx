@@ -1,4 +1,4 @@
-﻿import "server-only";
+import "server-only";
 import PillarHero from "@/components/PillarHero";
 
 import { getAllPosts } from "@/lib/markdown";
@@ -18,7 +18,7 @@ interface SystemPost {
 }
 
 const SITE_URL = "https://www.nomadlifexp.com";
-const PAGE_URL = `${SITE_URL}/blog/category/fitness`;
+const PAGE_URL = `${SITE_URL}/fitness`;
 
 export const metadata: Metadata = {
     title: "Fitness: Build Strength, Mobility & Physical Resilience | NomadLifeXP",

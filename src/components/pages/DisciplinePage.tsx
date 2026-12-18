@@ -1,4 +1,4 @@
-﻿import "server-only";
+import "server-only";
 import PillarHero from "@/components/PillarHero";
 
 import { getAllPosts } from "@/lib/markdown";
@@ -18,7 +18,7 @@ interface SystemPost {
 }
 
 const SITE_URL = "https://www.nomadlifexp.com";
-const PAGE_URL = `${SITE_URL}/blog/category/discipline`;
+const PAGE_URL = `${SITE_URL}/discipline`;
 
 export const metadata: Metadata = {
     title: "Self-Discipline: Build Habits, Consistency & Self-Control | NomadLifeXP",

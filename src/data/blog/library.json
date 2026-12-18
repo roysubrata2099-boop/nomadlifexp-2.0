@@ -1,0 +1,216 @@
+﻿{
+    "totalArticles":  23,
+    "featuredCount":  5,
+    "libraryCount":  18,
+    "featured":  [
+                     {
+                         "slug":  "self-discipline-guide-reclaim-your-attention",
+                         "title":  "Self-Discipline Guide: Reclaim Your Attention, Rebuild Your Life",
+                         "pillar":  "discipline",
+                         "role":  "Pillar",
+                         "readingTimeMinutes":  8,
+                         "level":  "Beginner",
+                         "path":  "src/content/blog/discipline/01-pillar-self-discipline-guide.md"
+                     },
+                     {
+                         "slug":  "how-to-build-self-discipline",
+                         "title":  "How to Build Self-Discipline: 10 Practical Steps",
+                         "pillar":  "discipline",
+                         "role":  "Subtopic - How-To",
+                         "readingTimeMinutes":  8,
+                         "level":  "Beginner",
+                         "path":  "src/content/blog/discipline/02-how-to-build-self-discipline.md"
+                     },
+                     {
+                         "slug":  "discipline-creates-freedom",
+                         "title":  "Discipline Creates Freedom",
+                         "pillar":  "discipline",
+                         "role":  "Subtopic - Philosophy \u0026 Autonomy",
+                         "readingTimeMinutes":  8,
+                         "level":  "Beginner",
+                         "path":  "src/content/blog/discipline/04-discipline-creates-freedom.md"
+                     },
+                     {
+                         "slug":  "fitness-consistency",
+                         "title":  "Fitness Consistency",
+                         "pillar":  "fitness",
+                         "role":  "Pillar",
+                         "readingTimeMinutes":  8,
+                         "level":  "Beginner",
+                         "path":  "src/content/blog/fitness/01-fitness-consistency.md"
+                     },
+                     {
+                         "slug":  "mental-clarity",
+                         "title":  "Mental Clarity",
+                         "pillar":  "mindset",
+                         "role":  "Pillar",
+                         "readingTimeMinutes":  7,
+                         "level":  "Beginner",
+                         "path":  "src/content/blog/mindset/01-mental-clarity.md"
+                     }
+                 ],
+    "library":  [
+                    {
+                        "slug":  "",
+                        "title":  "Why You Procrastinate and How to Stop",
+                        "pillar":  "discipline",
+                        "role":  "Subtopic - Friction \u0026 Avoidance",
+                        "readingTimeMinutes":  8,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/discipline/03-why-you-procrastinate-and-how-to-stop.md"
+                    },
+                    {
+                        "slug":  "minimal-equipment-strength-routines",
+                        "title":  "Minimal-Equipment Strength Routines",
+                        "pillar":  "fitness",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  7,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/fitness/02-fitness-topic-02.md"
+                    },
+                    {
+                        "slug":  "travel-day-conditioning-without-burnout",
+                        "title":  "Travel-Day Conditioning Without Burnout",
+                        "pillar":  "fitness",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  8,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/fitness/03-fitness-topic-03.md"
+                    },
+                    {
+                        "slug":  "progressive-overload-on-the-road",
+                        "title":  "Progressive Overload on the Road",
+                        "pillar":  "fitness",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  9,
+                        "level":  "Intermediate",
+                        "path":  "src/content/blog/fitness/04-fitness-topic-04.md"
+                    },
+                    {
+                        "slug":  "twenty-minute-morning-movement-reset",
+                        "title":  "Twenty-Minute Morning Movement Reset",
+                        "pillar":  "fitness",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  6,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/fitness/05-fitness-topic-05.md"
+                    },
+                    {
+                        "slug":  "sleep-and-recovery-across-time-zones",
+                        "title":  "Sleep and Recovery Across Time Zones",
+                        "pillar":  "fitness",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  8,
+                        "level":  "Intermediate",
+                        "path":  "src/content/blog/fitness/06-fitness-topic-06.md"
+                    },
+                    {
+                        "slug":  "periodizing-training-around-work-sprints",
+                        "title":  "Periodizing Training Around Work Sprints",
+                        "pillar":  "fitness",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  9,
+                        "level":  "Advanced",
+                        "path":  "src/content/blog/fitness/07-fitness-topic-07.md"
+                    },
+                    {
+                        "slug":  "joint-health-and-posture-for-desk-work",
+                        "title":  "Joint Health and Posture for Desk Work",
+                        "pillar":  "fitness",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  7,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/fitness/08-fitness-topic-08.md"
+                    },
+                    {
+                        "slug":  "decision-fatigue-and-clear-thinking",
+                        "title":  "Decision Fatigue and Clear Thinking",
+                        "pillar":  "mindset",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  6,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/mindset/02-mindset-topic-02.md"
+                    },
+                    {
+                        "slug":  "reframing-setbacks-under-pressure",
+                        "title":  "Reframing Setbacks Under Pressure",
+                        "pillar":  "mindset",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  7,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/mindset/03-mindset-topic-03.md"
+                    },
+                    {
+                        "slug":  "identity-based-habits-in-transition",
+                        "title":  "Identity-Based Habits in Transition",
+                        "pillar":  "mindset",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  8,
+                        "level":  "Intermediate",
+                        "path":  "src/content/blog/mindset/04-mindset-topic-04.md"
+                    },
+                    {
+                        "slug":  "digital-overstimulation-and-focus",
+                        "title":  "Digital Overstimulation and Focus",
+                        "pillar":  "mindset",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  6,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/mindset/05-mindset-topic-05.md"
+                    },
+                    {
+                        "slug":  "long-horizon-thinking-for-nomads",
+                        "title":  "Long-Horizon Thinking for Nomads",
+                        "pillar":  "mindset",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  8,
+                        "level":  "Advanced",
+                        "path":  "src/content/blog/mindset/06-mindset-topic-06.md"
+                    },
+                    {
+                        "slug":  "emotional-regulation-during-change",
+                        "title":  "Emotional Regulation During Change",
+                        "pillar":  "mindset",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  7,
+                        "level":  "Intermediate",
+                        "path":  "src/content/blog/mindset/07-mindset-topic-07.md"
+                    },
+                    {
+                        "slug":  "foundations-of-daily-breathwork-and-mobility",
+                        "title":  "Foundations of Daily Breathwork and Mobility",
+                        "pillar":  "yoga",
+                        "role":  "Pillar",
+                        "readingTimeMinutes":  8,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/yoga/01-yoga-topic-01.md"
+                    },
+                    {
+                        "slug":  "evening-wind-down-flow-for-deep-rest",
+                        "title":  "Evening Wind-Down Flow for Deep Rest",
+                        "pillar":  "yoga",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  7,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/yoga/02-yoga-topic-02.md"
+                    },
+                    {
+                        "slug":  "spinal-mobility-and-hip-opening-sequence",
+                        "title":  "Spinal Mobility and Hip-Opening Sequence",
+                        "pillar":  "yoga",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  8,
+                        "level":  "Intermediate",
+                        "path":  "src/content/blog/yoga/03-yoga-topic-03.md"
+                    },
+                    {
+                        "slug":  "calm-nervous-system-reset-in-ten-minutes",
+                        "title":  "Calm Nervous System Reset in Ten Minutes",
+                        "pillar":  "yoga",
+                        "role":  "Subtopic",
+                        "readingTimeMinutes":  7,
+                        "level":  "Beginner",
+                        "path":  "src/content/blog/yoga/04-yoga-topic-04.md"
+                    }
+                ]
+}

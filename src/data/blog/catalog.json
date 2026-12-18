@@ -1,0 +1,44 @@
+﻿{
+  "brand": "NomadLifeXP",
+  "blogTitle": "Human Evolution Insights",
+  "pillars": [
+    { "id": "discipline", "name": "Discipline", "count": 4 },
+    { "id": "mindset", "name": "Mindset", "count": 7 },
+    { "id": "fitness", "name": "Fitness", "count": 8 },
+    { "id": "yoga", "name": "Yoga", "count": 4 }
+  ],
+  "featuredSlugs": [
+    "self-discipline-guide-reclaim-your-attention",
+    "mental-clarity",
+    "fitness-consistency",
+    "how-to-build-self-discipline",
+    "discipline-creates-freedom"
+  ],
+  "disciplineCluster": [
+    {
+      "slug": "self-discipline-guide-reclaim-your-attention",
+      "role": "pillar",
+      "intent": "Foundational guide on attention, habits, 7-day reset, and self-regulation"
+    },
+    {
+      "slug": "how-to-build-self-discipline",
+      "role": "tactical-howto",
+      "intent": "Step-by-step habit mechanics and daily execution routines"
+    },
+    {
+      "slug": "why-you-procrastinate-and-how-to-stop",
+      "role": "problem-solution",
+      "intent": "Emotional friction, avoidance loops, and task-initiation fixes"
+    },
+    {
+      "slug": "discipline-creates-freedom",
+      "role": "thesis",
+      "intent": "Philosophy and trade-offs of structure enabling autonomy"
+    }
+  ],
+  "bottomSectionsOrder": [
+    "main-library-filtered",
+    "digital-nomad-field-guide",
+    "discover-your-starting-point-cta"
+  ]
+}

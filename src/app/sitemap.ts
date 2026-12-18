@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllMDXPosts } from "@/lib/mdx";
 import { SITE_URL } from "@/lib/site";
 
-const EXCLUDED_POST_SLUGS = new Set(["how-to-build-self-discipline"]);
+const EXCLUDED_POST_SLUGS = new Set<string>([]);
 
 function parseValidDate(dateInput: unknown): Date | undefined {
     if (!dateInput) {

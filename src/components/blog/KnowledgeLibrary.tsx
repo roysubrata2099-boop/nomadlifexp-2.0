@@ -1,4 +1,6 @@
-﻿import React, { useMemo, useState } from "react";
+﻿"use client";
+
+import React, { useMemo, useState } from "react";
 import "./KnowledgeLibrary.css";
 import catalog from "../../data/blog/catalog.json";
 import { StartingPointGuide } from "./StartingPointGuide";
@@ -158,6 +160,7 @@ export const KnowledgeLibrary: React.FC = () => {
 };
 
 export default KnowledgeLibrary;
+
 
 
 

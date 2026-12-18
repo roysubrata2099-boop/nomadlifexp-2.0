@@ -1,4 +1,6 @@
-﻿import React, { useState } from "react";
+﻿"use client";
+
+import React, { useState } from "react";
 import catalog from "../../data/blog/catalog.json";
 
 export interface PillarStarter {
@@ -82,4 +84,5 @@ export const StartingPointGuide: React.FC = () => {
 };
 
 export default StartingPointGuide;
+
 

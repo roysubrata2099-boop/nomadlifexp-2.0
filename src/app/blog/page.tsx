@@ -1,10 +1,11 @@
-import "server-only";
+﻿import "server-only";
 
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 
 import { getAllMDXPosts } from "@/lib/mdx";
+import { KnowledgeLibrary } from "@/components/blog/KnowledgeLibrary";
 
 const SITE_URL = "https://www.nomadlifexp.com";
 
@@ -461,6 +462,10 @@ export default function BlogV2Page() {
                         </p>
                     </div>
 
+                    <div className="mb-12 rounded-2xl bg-white text-slate-900 overflow-hidden">
+                        <KnowledgeLibrary />
+                    </div>
+
                     {!posts || posts.length === 0 ? (
                         <div className="p-12 border border-neutral-900 bg-neutral-950/40 rounded-2xl text-center">
                             <p className="text-neutral-500 font-mono text-sm">
@@ -550,4 +555,5 @@ export default function BlogV2Page() {
         </div>
     );
 }
+
 

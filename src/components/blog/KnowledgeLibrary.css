@@ -124,3 +124,57 @@
   color: #f5f5f5;
   border-color: #262626;
 }
+
+/* Force dark surfaces and high-contrast light text over legacy card rules */
+.knowledge-library,
+.knowledge-library .kl-card,
+.knowledge-library .kl-guide-card,
+.knowledge-library .kl-article-card,
+.knowledge-library .kl-tile,
+.knowledge-library .kl-panel,
+.knowledge-library .kl-controls,
+.knowledge-library .kl-filters,
+.knowledge-library .kl-pill,
+.knowledge-library .kl-chip,
+.knowledge-library .kl-badge {
+  background-color: #0a0a0a !important;
+  background: #0a0a0a !important;
+  color: #f5f5f5 !important;
+  border-color: #262626 !important;
+}
+
+.knowledge-library a,
+.knowledge-library h1,
+.knowledge-library h2,
+.knowledge-library h3,
+.knowledge-library h4 {
+  color: #ffffff !important;
+}
+
+.knowledge-library p,
+.knowledge-library span,
+.knowledge-library small,
+.knowledge-library li {
+  color: #d4d4d4 !important;
+}
+
+.knowledge-library button {
+  background-color: #171717 !important;
+  color: #e5e5e5 !important;
+  border-color: #262626 !important;
+}
+
+.knowledge-library button:hover,
+.knowledge-library button[aria-pressed="true"],
+.knowledge-library button.active {
+  background-color: #262626 !important;
+  color: #ffffff !important;
+  border-color: #22d3ee !important;
+}
+
+.knowledge-library input,
+.knowledge-library select {
+  background-color: #0a0a0a !important;
+  color: #ffffff !important;
+  border-color: #262626 !important;
+}

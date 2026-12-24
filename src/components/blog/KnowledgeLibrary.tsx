@@ -13,6 +13,7 @@ export interface BlogArticle {
   readingTimeMinutes: number;
   level: "Beginner" | "Intermediate" | "Advanced" | string;
   path?: string;
+  description?: string;
 }
 
 export const KnowledgeLibrary: React.FC = () => {

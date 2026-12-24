@@ -10,7 +10,8 @@
                          "role":  "Pillar",
                          "readingTimeMinutes":  8,
                          "level":  "Beginner",
-                         "path":  "src/content/blog/discipline/01-pillar-self-discipline-guide.md"
+                         "path":  "src/content/blog/discipline/01-pillar-self-discipline-guide.md",
+                         "description":  "Practical discipline guide on Self-Discipline Guide: Reclaim Your Attention, Rebuild Your Life for building sustainable habits and adaptability."
                      },
                      {
                          "slug":  "how-to-build-self-discipline",
@@ -19,7 +20,8 @@
                          "role":  "Subtopic - How-To",
                          "readingTimeMinutes":  8,
                          "level":  "Beginner",
-                         "path":  "src/content/blog/discipline/02-how-to-build-self-discipline.md"
+                         "path":  "src/content/blog/discipline/02-how-to-build-self-discipline.md",
+                         "description":  "Practical discipline guide on How to Build Self-Discipline: 10 Practical Steps for building sustainable habits and adaptability."
                      },
                      {
                          "slug":  "discipline-creates-freedom",
@@ -28,7 +30,8 @@
                          "role":  "Subtopic - Philosophy \u0026 Autonomy",
                          "readingTimeMinutes":  8,
                          "level":  "Beginner",
-                         "path":  "src/content/blog/discipline/04-discipline-creates-freedom.md"
+                         "path":  "src/content/blog/discipline/04-discipline-creates-freedom.md",
+                         "description":  "Practical discipline guide on Discipline Creates Freedom for building sustainable habits and adaptability."
                      },
                      {
                          "slug":  "fitness-consistency",
@@ -37,7 +40,8 @@
                          "role":  "Pillar",
                          "readingTimeMinutes":  8,
                          "level":  "Beginner",
-                         "path":  "src/content/blog/fitness/01-fitness-consistency.md"
+                         "path":  "src/content/blog/fitness/01-fitness-consistency.md",
+                         "description":  "Practical fitness guide on Fitness Consistency for building sustainable habits and adaptability."
                      },
                      {
                          "slug":  "mental-clarity",
@@ -46,7 +50,8 @@
                          "role":  "Pillar",
                          "readingTimeMinutes":  7,
                          "level":  "Beginner",
-                         "path":  "src/content/blog/mindset/01-mental-clarity.md"
+                         "path":  "src/content/blog/mindset/01-mental-clarity.md",
+                         "description":  "Practical mindset guide on Mental Clarity for building sustainable habits and adaptability."
                      }
                  ],
     "library":  [
@@ -57,7 +62,8 @@
                         "role":  "Subtopic - Friction \u0026 Avoidance",
                         "readingTimeMinutes":  8,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/discipline/03-why-you-procrastinate-and-how-to-stop.md"
+                        "path":  "src/content/blog/discipline/03-why-you-procrastinate-and-how-to-stop.md",
+                        "description":  "Practical discipline guide on Why You Procrastinate and How to Stop for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "minimal-equipment-strength-routines",
@@ -66,7 +72,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  7,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/fitness/02-fitness-topic-02.md"
+                        "path":  "src/content/blog/fitness/02-fitness-topic-02.md",
+                        "description":  "Practical fitness guide on Minimal-Equipment Strength Routines for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "travel-day-conditioning-without-burnout",
@@ -75,7 +82,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  8,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/fitness/03-fitness-topic-03.md"
+                        "path":  "src/content/blog/fitness/03-fitness-topic-03.md",
+                        "description":  "Practical fitness guide on Travel-Day Conditioning Without Burnout for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "progressive-overload-on-the-road",
@@ -84,7 +92,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  9,
                         "level":  "Intermediate",
-                        "path":  "src/content/blog/fitness/04-fitness-topic-04.md"
+                        "path":  "src/content/blog/fitness/04-fitness-topic-04.md",
+                        "description":  "Practical fitness guide on Progressive Overload on the Road for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "twenty-minute-morning-movement-reset",
@@ -93,7 +102,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  6,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/fitness/05-fitness-topic-05.md"
+                        "path":  "src/content/blog/fitness/05-fitness-topic-05.md",
+                        "description":  "Practical fitness guide on Twenty-Minute Morning Movement Reset for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "sleep-and-recovery-across-time-zones",
@@ -102,7 +112,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  8,
                         "level":  "Intermediate",
-                        "path":  "src/content/blog/fitness/06-fitness-topic-06.md"
+                        "path":  "src/content/blog/fitness/06-fitness-topic-06.md",
+                        "description":  "Practical fitness guide on Sleep and Recovery Across Time Zones for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "periodizing-training-around-work-sprints",
@@ -111,7 +122,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  9,
                         "level":  "Advanced",
-                        "path":  "src/content/blog/fitness/07-fitness-topic-07.md"
+                        "path":  "src/content/blog/fitness/07-fitness-topic-07.md",
+                        "description":  "Practical fitness guide on Periodizing Training Around Work Sprints for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "joint-health-and-posture-for-desk-work",
@@ -120,7 +132,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  7,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/fitness/08-fitness-topic-08.md"
+                        "path":  "src/content/blog/fitness/08-fitness-topic-08.md",
+                        "description":  "Practical fitness guide on Joint Health and Posture for Desk Work for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "decision-fatigue-and-clear-thinking",
@@ -129,7 +142,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  6,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/mindset/02-mindset-topic-02.md"
+                        "path":  "src/content/blog/mindset/02-mindset-topic-02.md",
+                        "description":  "Practical mindset guide on Decision Fatigue and Clear Thinking for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "reframing-setbacks-under-pressure",
@@ -138,7 +152,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  7,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/mindset/03-mindset-topic-03.md"
+                        "path":  "src/content/blog/mindset/03-mindset-topic-03.md",
+                        "description":  "Practical mindset guide on Reframing Setbacks Under Pressure for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "identity-based-habits-in-transition",
@@ -147,7 +162,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  8,
                         "level":  "Intermediate",
-                        "path":  "src/content/blog/mindset/04-mindset-topic-04.md"
+                        "path":  "src/content/blog/mindset/04-mindset-topic-04.md",
+                        "description":  "Practical mindset guide on Identity-Based Habits in Transition for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "digital-overstimulation-and-focus",
@@ -156,7 +172,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  6,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/mindset/05-mindset-topic-05.md"
+                        "path":  "src/content/blog/mindset/05-mindset-topic-05.md",
+                        "description":  "Practical mindset guide on Digital Overstimulation and Focus for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "long-horizon-thinking-for-nomads",
@@ -165,7 +182,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  8,
                         "level":  "Advanced",
-                        "path":  "src/content/blog/mindset/06-mindset-topic-06.md"
+                        "path":  "src/content/blog/mindset/06-mindset-topic-06.md",
+                        "description":  "Practical mindset guide on Long-Horizon Thinking for Nomads for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "emotional-regulation-during-change",
@@ -174,7 +192,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  7,
                         "level":  "Intermediate",
-                        "path":  "src/content/blog/mindset/07-mindset-topic-07.md"
+                        "path":  "src/content/blog/mindset/07-mindset-topic-07.md",
+                        "description":  "Practical mindset guide on Emotional Regulation During Change for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "foundations-of-daily-breathwork-and-mobility",
@@ -183,7 +202,8 @@
                         "role":  "Pillar",
                         "readingTimeMinutes":  8,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/yoga/01-yoga-topic-01.md"
+                        "path":  "src/content/blog/yoga/01-yoga-topic-01.md",
+                        "description":  "Practical yoga guide on Foundations of Daily Breathwork and Mobility for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "evening-wind-down-flow-for-deep-rest",
@@ -192,7 +212,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  7,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/yoga/02-yoga-topic-02.md"
+                        "path":  "src/content/blog/yoga/02-yoga-topic-02.md",
+                        "description":  "Practical yoga guide on Evening Wind-Down Flow for Deep Rest for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "spinal-mobility-and-hip-opening-sequence",
@@ -201,7 +222,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  8,
                         "level":  "Intermediate",
-                        "path":  "src/content/blog/yoga/03-yoga-topic-03.md"
+                        "path":  "src/content/blog/yoga/03-yoga-topic-03.md",
+                        "description":  "Practical yoga guide on Spinal Mobility and Hip-Opening Sequence for building sustainable habits and adaptability."
                     },
                     {
                         "slug":  "calm-nervous-system-reset-in-ten-minutes",
@@ -210,7 +232,8 @@
                         "role":  "Subtopic",
                         "readingTimeMinutes":  7,
                         "level":  "Beginner",
-                        "path":  "src/content/blog/yoga/04-yoga-topic-04.md"
+                        "path":  "src/content/blog/yoga/04-yoga-topic-04.md",
+                        "description":  "Practical yoga guide on Calm Nervous System Reset in Ten Minutes for building sustainable habits and adaptability."
                     }
                 ]
 }

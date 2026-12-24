@@ -304,7 +304,7 @@ export default function BlogV2Page() {
                     </p>
 
                     <p className="max-w-3xl text-neutral-400 text-sm md:text-base leading-relaxed font-light">
-                        Practical frameworks, field-tested routines, and clear mental models for staying focused, strong, and adaptable across shifting schedules and environments.
+                        Filter 23 practical guides across Discipline, Mindset, Fitness, and Yoga by topic, reading level, or keyword to find your next step.
                     </p>
 
                     <p className="font-mono text-xs uppercase tracking-widest text-neutral-400 pt-2">

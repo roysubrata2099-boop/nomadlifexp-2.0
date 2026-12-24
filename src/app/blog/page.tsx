@@ -1,4 +1,4 @@
-﻿import "server-only";
+import "server-only";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -304,7 +304,7 @@ export default function BlogV2Page() {
                     </p>
 
                     <p className="max-w-3xl text-neutral-400 text-sm md:text-base leading-relaxed font-light">
-                        Discover practical strategies, research-informed insights and real-world experiences that help you develop consistent habits, reclaim your attention and build a more intentional life.
+                        Practical frameworks, field-tested routines, and clear mental models for staying focused, strong, and adaptable across shifting schedules and environments.
                     </p>
 
                     <p className="font-mono text-xs uppercase tracking-widest text-neutral-400 pt-2">
@@ -465,68 +465,6 @@ export default function BlogV2Page() {
                     <div className="mb-12 rounded-2xl border border-neutral-800 bg-neutral-950/50 text-white p-6 md:p-8 overflow-hidden">
                         <KnowledgeLibrary />
                     </div>
-
-                    {!posts || posts.length === 0 ? (
-                        <div className="p-12 border border-neutral-900 bg-neutral-950/40 rounded-2xl text-center">
-                            <p className="text-neutral-500 font-mono text-sm">
-                                No active knowledge nodes found in database.
-                            </p>
-                        </div>
-                    ) : (
-                        <div className="grid md:grid-cols-2 gap-8">
-                            {posts.map((post) => {
-                                if (!post || !post.slug) return null;
-                                return (
-                                    <article
-                                        key={post.slug}
-                                        className="group flex flex-col justify-between border border-neutral-800 bg-neutral-950/50 rounded-2xl overflow-hidden hover:border-cyan-500/40 transition-all duration-300"
-                                    >
-                                        <div>
-                                            {post.image ? (
-                                                <div className="relative w-full aspect-[16/9] bg-neutral-900 overflow-hidden flex items-center justify-center">
-                                                    <Image
-                                                        src={post.image}
-                                                        alt={post.title || "Insight Article"}
-                                                        fill
-                                                        sizes="(max-width: 768px) 100vw, 50vw"
-                                                        className="object-contain"
-                                                    />
-                                                </div>
-                                            ) : null}
-
-                                            <div className="p-8 pb-4">
-                                                <div className="mb-4">
-                                                    <Link
-                                                        href={safeCategoryRoute(post.category)}
-                                                        className="inline-block rounded-full px-3 py-1 text-[10px] uppercase tracking-wider font-mono bg-cyan-950/80 text-cyan-300 border border-cyan-800/40 hover:bg-cyan-900 transition-colors"
-                                                    >
-                                                        {post.category || "General"}
-                                                    </Link>
-                                                </div>
-
-                                                <h3 className="text-xl font-bold uppercase tracking-tight group-hover:text-cyan-300 transition-colors">
-                                                    {post.title}
-                                                </h3>
-
-                                                <p className="mt-3 text-sm text-neutral-400 leading-relaxed font-light">
-                                                    {post.description}
-                                                </p>
-                                            </div>
-                                        </div>
-
-                                        <div className="p-8 pt-4 mt-auto border-t border-neutral-900/60">
-                                            <Link
-                                                href={safePostRoute(post.slug)}
-                                                className="inline-flex items-center gap-2 text-xs font-mono uppercase text-cyan-400 hover:text-cyan-300 font-bold transition-colors"
-                                            >
-                                                READ ARTICLE <span>&rarr;</span>
-                                            </Link>
-                                        </div>
-                                    </article>
-                                );
-                            })}
-                        </div>
-                    )}
                 </section>
 
                 <section className="border border-cyan-500/30 bg-gradient-to-b from-cyan-950/20 to-neutral-950/60 p-10 md:p-14 rounded-3xl text-center relative overflow-hidden">

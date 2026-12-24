@@ -1,9 +1,8 @@
-﻿"use client";
+"use client";
 
 import React, { useMemo, useState } from "react";
 import "./KnowledgeLibrary.css";
 import catalog from "../../data/blog/catalog.json";
-import { StartingPointGuide } from "./StartingPointGuide";
 import libraryData from "../../data/blog/library.json";
 
 export interface BlogArticle {
@@ -27,9 +26,14 @@ export const KnowledgeLibrary: React.FC = () => {
   const libraryOnly = libraryData.library as BlogArticle[];
 
   const baseLibrary = useMemo(() => {
-    if (!includeFeaturedInLibrary) return libraryOnly;
-    return [...featured, ...libraryOnly];
-  }, [featured, libraryOnly, includeFeaturedInLibrary]);
+    const source = [...featured, ...libraryOnly];
+    const seen = new Set<string>();
+    return source.filter((item) => {
+      if (!item || !item.slug || seen.has(item.slug)) return false;
+      seen.add(item.slug);
+      return true;
+    });
+  }, [featured, libraryOnly]);
 
   const filteredArticles = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -135,26 +139,6 @@ export const KnowledgeLibrary: React.FC = () => {
         </div>
       </section>
 
-      {/* 05 · Digital Nomad Field Guide (below main library) */}
-      <section aria-labelledby="nomad-field-guide-heading">
-        <h2 id="nomad-field-guide-heading">The Digital Nomad Field Guide</h2>
-        <p>
-          Apply discipline, mindset, fitness, and yoga while moving across
-          time zones and environments.
-        </p>
-        <a href="/digital-nomad-field-guide">Explore the Digital Nomad Hub</a>
-      </section>
-
-      {/* 06 · Closing CTA */}
-      <section aria-labelledby="starting-point-cta-heading">
-        <h2 id="starting-point-cta-heading">Your Evolution Starts With a System</h2>
-        <p>
-          Explore the four foundations of your Personal Operating System and
-          pick a recommended starting article.
-        </p>
-        <StartingPointGuide />
-        <a href="/start-here">Open Full Starting Point Guide</a>
-      </section>
     </div>
   );
 };

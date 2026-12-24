@@ -1,4 +1,4 @@
-﻿{
+{
     "totalArticles":  23,
     "featuredCount":  5,
     "libraryCount":  18,
@@ -51,7 +51,7 @@
                  ],
     "library":  [
                     {
-                        "slug":  "",
+                        "slug":  "why-you-procrastinate-how-to-stop",
                         "title":  "Why You Procrastinate and How to Stop",
                         "pillar":  "discipline",
                         "role":  "Subtopic - Friction \u0026 Avoidance",

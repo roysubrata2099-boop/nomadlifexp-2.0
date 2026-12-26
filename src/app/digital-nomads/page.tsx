@@ -212,8 +212,15 @@ const articles = [
         category: 'FIELD GUIDE // FITNESS',
         title: 'Swimming for Digital Nomads',
         description:
-            'Zero-gym cardiovascular conditioning and recovery on the road - hotel-pool, endurance, and open-water sessions wherever you land.',
+            'Zero-gym cardiovascular conditioning and recovery on the road—hotel-pool, endurance, and open-water sessions alongside stair climbing and elliptical routines.',
         href: '/blog/posts/swimming-for-digital-nomads',
+    },
+    {
+        category: 'FIELD GUIDE // MOBILITY',
+        title: 'Mobility Drills for Digital Nomads',
+        description:
+            'Targeted 10-minute mobility drills for digital nomads to undo flight stiffness, desk posture, and low-impact stair climbing or elliptical sessions.',
+        href: '/blog/posts/mobility-drills-for-digital-nomads',
     },
 ] as const;
 

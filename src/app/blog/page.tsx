@@ -11,7 +11,7 @@ const SITE_URL = "https://www.nomadlifexp.com";
 
 const BLOG_TITLE = "Human Evolution Insights: Discipline, Fitness & Mindset";
 const BLOG_DESCRIPTION =
-    "Explore 23 NomadLifeXP guides on discipline, mindset, fitness and yoga. Discover practical strategies for focus, consistent habits and personal evolution.";
+    "Explore 24 NomadLifeXP guides on discipline, mindset, fitness and yoga—including yoga for digital nomads, mobility drills, swimming, stair climbing, and elliptical routines.";
 
 export const metadata: Metadata = {
     title: BLOG_TITLE,
@@ -304,7 +304,7 @@ export default function BlogV2Page() {
                     </p>
 
                     <p className="max-w-3xl text-neutral-400 text-sm md:text-base leading-relaxed font-light">
-                        Filter 23 practical guides across Discipline, Mindset, Fitness, and Yoga—including mobility, travel conditioning, and recovery for digital nomads.
+                        Filter {posts.length} practical guides across Discipline, Mindset, Fitness, and Yoga—including yoga for digital nomads, mobility drills, swimming, stair climbing, and elliptical conditioning.
                     </p>
 
                     <p className="font-mono text-xs uppercase tracking-widest text-neutral-400 pt-2">
@@ -463,7 +463,7 @@ export default function BlogV2Page() {
                     </div>
 
                     <div className="mb-12 rounded-2xl border border-neutral-800 bg-neutral-950/50 text-white p-6 md:p-8 overflow-hidden">
-                        <KnowledgeLibrary />
+                        <KnowledgeLibrary initialPosts={posts} />
                     </div>
                 </section>
 

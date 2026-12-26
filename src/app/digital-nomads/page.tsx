@@ -185,28 +185,28 @@ const articles = [
         title: 'Self-Discipline While Traveling',
         description:
             'How to maintain structure, consistency, and personal standards when your environment constantly changes.',
-        href: '/blog/posts/self-discipline-while-traveling/',
+        href: '/blog/posts/self-discipline-while-traveling',
     },
     {
         category: 'FITNESS',
         title: 'Fitness for Digital Nomads',
         description:
             'Build a portable approach to strength, conditioning, mobility, and fitness while traveling.',
-        href: '/blog/posts/fitness-for-digital-nomads/',
+        href: '/blog/posts/fitness-for-digital-nomads',
     },
     {
         category: 'YOGA',
         title: 'Yoga for Digital Nomads',
         description:
             'Movement, mobility, breath, and recovery practices for life on the road.',
-        href: '/blog/posts/yoga-for-digital-nomads/',
+        href: '/blog/posts/yoga-for-digital-nomads',
     },
     {
         category: 'MINDSET',
         title: 'Mental Clarity for Digital Nomads',
         description:
             'Build focus, adaptability, resilience, and mental clarity while living in constantly changing environments.',
-        href: '/blog/posts/mental-clarity-for-digital-nomads/',
+        href: '/blog/posts/mental-clarity-for-digital-nomads',
     },
     {
         category: 'FIELD GUIDE // FITNESS',

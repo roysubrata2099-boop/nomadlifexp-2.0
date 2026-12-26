@@ -5,8 +5,8 @@ import { usePathname } from "next/navigation";
 
 const pillarPages = [
     { label: "Discipline", href: "/blog/category/discipline" },
-    { label: "Fitness", href: "/blog/category/fitness" },
-    { label: "Mindset", href: "/blog/category/mindset" },
+    { label: "Fitness", href: "/fitness" },
+    { label: "Mindset", href: "/mindset" },
     { label: "Yoga", href: "/yoga" },
 ];
 

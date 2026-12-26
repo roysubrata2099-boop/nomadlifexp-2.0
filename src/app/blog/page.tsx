@@ -67,12 +67,6 @@ function slugify(value: unknown): string {
         .replace(/^-+|-+$/g, "");
 }
 
-function normalizeTitle(value: string): string {
-    return value
-        .normalize("NFKC")
-        .toLowerCase()
-        .replace(/[^\p{L}\p{N}]/gu, "");
-}
 
 function safeImage(value: unknown): string {
     if (typeof value !== "string") {
@@ -104,7 +98,6 @@ function normalizePosts(): SafePost[] {
         }
 
         const seen = new Set<string>();
-        const seenTitles = new Set<string>();
 
         return raw
             .map((post): SafePost | null => {
@@ -116,19 +109,11 @@ function normalizePosts(): SafePost[] {
                 const rawSlug = safeText(record.slug, title);
                 const slug = slugify(rawSlug);
 
-                const normalizedTitle = normalizeTitle(title);
-
-                if (
-                    !slug ||
-                    seen.has(slug) ||
-                    !normalizedTitle ||
-                    seenTitles.has(normalizedTitle)
-                ) {
+                if (!slug || seen.has(slug)) {
                     return null;
                 }
 
                 seen.add(slug);
-                seenTitles.add(normalizedTitle);
 
                 const categoryRaw = safeText(record.category, "general");
 

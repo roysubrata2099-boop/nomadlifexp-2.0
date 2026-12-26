@@ -1579,6 +1579,72 @@ export default function YogaPage() {
                     </div>
                 </section>
             </div>
+            <div className="relative mx-auto max-w-7xl px-6">
+                {/* Yoga for Digital Nomads & Mobility Cross-Links */}
+                <section
+                    data-yoga-nomad-links
+                    className="mb-24 border border-neutral-900 bg-neutral-950/70 p-8 md:p-12"
+                    aria-labelledby="yoga-nomad-links-heading"
+                >
+                    <h2
+                        id="yoga-nomad-links-heading"
+                        className="mb-2 font-mono text-xs uppercase tracking-[0.4em] text-cyan-400"
+                    >
+                        YOGA FOR DIGITAL NOMADS &amp; TRAVEL MOBILITY
+                    </h2>
+
+                    <p className="mb-8 max-w-3xl font-mono text-sm leading-relaxed text-neutral-400">
+                        Pair yoga for digital nomads and targeted mobility drills for digital nomads with low-impact stair climbing, elliptical, and swimming recovery across travel days.
+                    </p>
+
+                    <div className="grid gap-6 md:grid-cols-3">
+                        <Link
+                            href="/blog/posts/yoga-for-digital-nomads"
+                            className="block border border-neutral-800 bg-black p-6 transition-colors hover:border-cyan-500"
+                        >
+                            <span className="block font-mono text-[10px] uppercase tracking-widest text-cyan-400">
+                                YOGA GUIDE
+                            </span>
+                            <span className="mt-2 block font-bold uppercase text-white">
+                                Yoga for Digital Nomads
+                            </span>
+                            <span className="mt-2 block font-mono text-xs text-neutral-400">
+                                Portable routines for mobility, breath, and calm focus while traveling.
+                            </span>
+                        </Link>
+
+                        <Link
+                            href="/blog/posts/mobility-drills-for-digital-nomads"
+                            className="block border border-neutral-800 bg-black p-6 transition-colors hover:border-cyan-500"
+                        >
+                            <span className="block font-mono text-[10px] uppercase tracking-widest text-cyan-400">
+                                MOBILITY DRILLS
+                            </span>
+                            <span className="mt-2 block font-bold uppercase text-white">
+                                Mobility Drills for Digital Nomads
+                            </span>
+                            <span className="mt-2 block font-mono text-xs text-neutral-400">
+                                Joint resets before or after stair climbing, elliptical, or flights.
+                            </span>
+                        </Link>
+
+                        <Link
+                            href="/fitness"
+                            className="block border border-neutral-800 bg-black p-6 transition-colors hover:border-cyan-500"
+                        >
+                            <span className="block font-mono text-[10px] uppercase tracking-widest text-cyan-400">
+                                FITNESS &amp; CONDITIONING
+                            </span>
+                            <span className="mt-2 block font-bold uppercase text-white">
+                                Fitness &amp; Conditioning Hub
+                            </span>
+                            <span className="mt-2 block font-mono text-xs text-neutral-400">
+                                Strength, swimming, stair climbing, and elliptical progressions.
+                            </span>
+                        </Link>
+                    </div>
+                </section>
+            </div>
             <PillarHubLinksSection data={hubData} />
         </main>
     );

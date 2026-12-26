@@ -808,6 +808,86 @@ export default function FitnessPage() {
                     </div>
                 </section>
 
+                {/* Digital Nomad Conditioning & Mobility Guides */}
+                <section
+                    data-fitness-nomad-guides
+                    className="mb-24 border border-neutral-900 bg-neutral-950/70 p-8 md:p-12"
+                    aria-labelledby="fitness-nomad-guides-heading"
+                >
+                    <h2
+                        id="fitness-nomad-guides-heading"
+                        className="mb-2 font-mono text-xs uppercase tracking-[0.4em] text-cyan-400"
+                    >
+                        DIGITAL NOMAD CONDITIONING &amp; MOBILITY GUIDES
+                    </h2>
+
+                    <p className="mb-8 max-w-3xl font-mono text-sm leading-relaxed text-neutral-400">
+                        Combine strength and mobility drills for digital nomads with low-impact stair climbing, elliptical, and swimming routines alongside yoga for digital nomads across flights, coworking spaces, and new cities.
+                    </p>
+
+                    <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+                        <Link
+                            href="/blog/posts/mobility-drills-for-digital-nomads"
+                            className="block border border-neutral-800 bg-black p-6 transition-colors hover:border-cyan-500"
+                        >
+                            <span className="block font-mono text-[10px] uppercase tracking-widest text-cyan-400">
+                                MOBILITY DRILLS
+                            </span>
+                            <span className="mt-2 block font-bold uppercase text-white">
+                                Mobility Drills for Digital Nomads
+                            </span>
+                            <span className="mt-2 block font-mono text-xs text-neutral-400">
+                                Joint prep, posture resets, and recovery for travel and desk work.
+                            </span>
+                        </Link>
+
+                        <Link
+                            href="/blog/posts/swimming-for-digital-nomads"
+                            className="block border border-neutral-800 bg-black p-6 transition-colors hover:border-cyan-500"
+                        >
+                            <span className="block font-mono text-[10px] uppercase tracking-widest text-cyan-400">
+                                SWIMMING &amp; CARDIO
+                            </span>
+                            <span className="mt-2 block font-bold uppercase text-white">
+                                Swimming for Digital Nomads
+                            </span>
+                            <span className="mt-2 block font-mono text-xs text-neutral-400">
+                                Low-impact endurance paired with stair climbing and elliptical conditioning.
+                            </span>
+                        </Link>
+
+                        <Link
+                            href="/blog/posts/yoga-for-digital-nomads"
+                            className="block border border-neutral-800 bg-black p-6 transition-colors hover:border-cyan-500"
+                        >
+                            <span className="block font-mono text-[10px] uppercase tracking-widest text-cyan-400">
+                                YOGA &amp; RECOVERY
+                            </span>
+                            <span className="mt-2 block font-bold uppercase text-white">
+                                Yoga for Digital Nomads
+                            </span>
+                            <span className="mt-2 block font-mono text-xs text-neutral-400">
+                                Breath, mobility, and nervous-system recovery on the road.
+                            </span>
+                        </Link>
+
+                        <Link
+                            href="/digital-nomads"
+                            className="block border border-neutral-800 bg-black p-6 transition-colors hover:border-cyan-500"
+                        >
+                            <span className="block font-mono text-[10px] uppercase tracking-widest text-cyan-400">
+                                NOMAD HUB
+                            </span>
+                            <span className="mt-2 block font-bold uppercase text-white">
+                                Digital Nomad Lifestyle Hub
+                            </span>
+                            <span className="mt-2 block font-mono text-xs text-neutral-400">
+                                Full system for routines, mobility, conditioning, and focus.
+                            </span>
+                        </Link>
+                    </div>
+                </section>
+
                 {/* Cross-pillar navigation */}
                 <section className="border-t border-neutral-900 pt-10">
                     <h2 className="mb-2 font-mono text-xs uppercase tracking-[0.4em] text-neutral-500">

@@ -659,4 +659,28 @@ export const articleOntology: Record<
             "yoga-for-digital-nomads",
         ],
     },
-};
+    "mobility-drills-for-digital-nomads": {
+        id: "mobility-drills-for-digital-nomads",
+
+        slug: "mobility-drills-for-digital-nomads",
+
+        title: "Mobility Drills for Digital Nomads: 10-Minute Routines for Life on the Move",
+
+        primaryPillar: "yoga",
+
+        contexts: [
+            "digital-nomad",
+            "core",
+        ],
+
+        entities: [
+            "fitness",
+            "focus",
+        ],
+
+        relatedArticles: [
+            "yoga-for-digital-nomads",
+            "fitness-for-digital-nomads",
+            "swimming-for-digital-nomads",
+        ],
+    },};

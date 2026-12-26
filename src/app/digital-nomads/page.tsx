@@ -8,10 +8,10 @@ const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),
 
-    title: 'Digital Nomad Lifestyle & Human Optimization',
+    title: 'Digital Nomad Lifestyle: Fitness, Yoga, Mobility & Routines | NomadLifeXP',
 
     description:
-        'Build a sustainable digital nomad lifestyle with adaptable systems for discipline, fitness, yoga, mindset, health, and focus that work anywhere.',
+        'Build a sustainable digital nomad lifestyle with routines, mobility drills, yoga, swimming, conditioning, and focus that work anywhere.',
 
     keywords: [
         'digital nomad lifestyle',
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
     },
 
     openGraph: {
-        title: 'Digital Nomad Lifestyle & Human Optimization',
+        title: 'Digital Nomad Lifestyle: Fitness, Yoga, Mobility & Routines | NomadLifeXP',
         description:
-            'Build a sustainable digital nomad lifestyle with adaptable systems for discipline, fitness, yoga, mindset, health, and focus that work anywhere.',
+            'Build a sustainable digital nomad lifestyle with routines, mobility drills, yoga, swimming, conditioning, and focus that work anywhere.',
         type: 'website',
         images: [
             {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
 
     twitter: {
         card: 'summary_large_image',
-        title: 'Digital Nomad Lifestyle & Human Optimization',
+        title: 'Digital Nomad Lifestyle: Fitness, Yoga, Mobility & Routines | NomadLifeXP',
         description:
             'Live anywhere. Adapt anywhere. Build yourself everywhere.',
         images: ["/images/about/Digital-nomad.png"],
@@ -84,7 +84,7 @@ const pillars = [
         heading: 'Digital Nomad Fitness',
         description:
             'Build strength, conditioning, mobility, and physical capability without relying on a permanent gym or predictable training environment.',
-        href: '/blog/category/fitness',
+        href: '/fitness',
         cta: 'EXPLORE NOMAD FITNESS →',
     },
     {
@@ -248,7 +248,7 @@ function JsonLd() {
                 url: PAGE_URL,
                 name: 'Digital Nomad Lifestyle & Human Optimization | NomadLifeXP',
                 description:
-                    'Build a sustainable digital nomad lifestyle with adaptable systems for discipline, fitness, yoga, mindset, health, and focus that work anywhere.',
+                    'Build a sustainable digital nomad lifestyle with routines, mobility drills, yoga, swimming, conditioning, and focus that work anywhere.',
                 isPartOf: {
                     '@id': `${SITE_URL}/#website`,
                 },

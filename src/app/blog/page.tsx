@@ -221,13 +221,13 @@ export default function BlogV2Page() {
         {
             name: "Fitness",
             slug: "fitness",
-            description: "Build physical capability, strength, movement and sustainable exercise habits.",
+            description: "Build strength, mobility, swimming, and travel-friendly exercise habits that stick on the road.",
             count: getTopicCount("fitness"),
         },
         {
             name: "Yoga",
             slug: "yoga",
-            description: "Develop mobility, balance, breath awareness and mindful recovery.",
+            description: "Build daily mobility, posture relief, breath awareness, and recovery for life on the move.",
             count: getTopicCount("yoga"),
         },
     ];
@@ -304,7 +304,7 @@ export default function BlogV2Page() {
                     </p>
 
                     <p className="max-w-3xl text-neutral-400 text-sm md:text-base leading-relaxed font-light">
-                        Filter 23 practical guides across Discipline, Mindset, Fitness, and Yoga by topic, reading level, or keyword to find your next step.
+                        Filter 23 practical guides across Discipline, Mindset, Fitness, and Yoga—including mobility, travel conditioning, and recovery for digital nomads.
                     </p>
 
                     <p className="font-mono text-xs uppercase tracking-widest text-neutral-400 pt-2">
